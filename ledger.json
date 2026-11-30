@@ -139,391 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 3127.73,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "RVTY",
-    "name": "Revvity, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 10.2277,
-    "avgCost": 153.0165,
-    "costBasis": 1565.01,
-    "lastPrice": 154.575,
-    "lastPriceAt": "2026-11-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/RVTY/"
-    },
-    "marketValue": 1580.95,
-    "exposure": 1580.95,
-    "unrealized": 15.94,
-    "unrealizedPct": 1.02,
-    "openedAt": "2026-11-30",
-    "openedTs": "2026-11-30T09:35:00-05:00",
-    "lastAddDate": "2026-11-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 152.94000244140625,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): RVTY (Revvity, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%15,55, son 20 gün +%9,3, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.565,02 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 160.6673,
-    "exitDate": "2026-11-30",
-    "rank": 1,
-    "pick": {
-     "t": "RVTY",
-     "n": "Revvity, Inc.",
-     "ex": "N",
-     "cap": 16.89,
-     "dv": 269.2,
-     "prevClose": 181.2635,
-     "ref": 153.075,
-     "gap": -0.15551,
-     "mom": 0.0934,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.15551,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%15,55, son 20 gün +%9,3, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 79.05,
-    "lastBarTs": "2026-11-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "LFST",
-    "name": "LifeStance Health Group, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 113.4738,
-    "avgCost": 13.7919,
-    "costBasis": 1565.02,
-    "lastPrice": 13.965,
-    "lastPriceAt": "2026-11-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/LFST/"
-    },
-    "marketValue": 1584.66,
-    "exposure": 1584.66,
-    "unrealized": 19.64,
-    "unrealizedPct": 1.25,
-    "openedAt": "2026-11-30",
-    "openedTs": "2026-11-30T09:35:00-05:00",
-    "lastAddDate": "2026-11-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 13.78499984741211,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): LFST (LifeStance Health Group, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,00, son 20 gün +%10,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.565,02 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 14.4815,
-    "exitDate": "2026-11-30",
-    "rank": 2,
-    "pick": {
-     "t": "LFST",
-     "n": "LifeStance Health Group, Inc.",
-     "ex": "Q",
-     "cap": 5.55,
-     "dv": 105.0,
-     "prevClose": 15.0,
-     "ref": 14.1,
-     "gap": -0.06,
-     "mom": 0.10011,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%6,00, son 20 gün +%10,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 79.23,
-    "lastBarTs": "2026-11-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SEIC",
-    "name": "SEI Investments Company",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 14.9373,
-    "avgCost": 104.7724,
-    "costBasis": 1565.02,
-    "lastPrice": 105.18,
-    "lastPriceAt": "2026-11-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SEIC/"
-    },
-    "marketValue": 1571.11,
-    "exposure": 1571.11,
-    "unrealized": 6.09,
-    "unrealizedPct": 0.39,
-    "openedAt": "2026-11-30",
-    "openedTs": "2026-11-30T09:35:00-05:00",
-    "lastAddDate": "2026-11-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 104.72000122070312,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): SEIC (SEI Investments Company). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%4,63, son 20 gün +%0,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.565,02 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 110.011,
-    "exitDate": "2026-11-30",
-    "rank": 3,
-    "pick": {
-     "t": "SEIC",
-     "n": "SEI Investments Company",
-     "ex": "Q",
-     "cap": 12.42,
-     "dv": 65.9,
-     "prevClose": 104.76,
-     "ref": 99.91,
-     "gap": -0.0463,
-     "mom": 0.00029,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.0463,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%4,63, son 20 gün +%0,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 78.56,
-    "lastBarTs": "2026-11-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SMMT",
-    "name": "Summit Therapeutics Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 88.0654,
-    "avgCost": 17.7711,
-    "costBasis": 1565.02,
-    "lastPrice": 20.185,
-    "lastPriceAt": "2026-11-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SMMT/"
-    },
-    "marketValue": -1777.6,
-    "exposure": 1777.6,
-    "unrealized": -212.58,
-    "unrealizedPct": -13.58,
-    "openedAt": "2026-11-30",
-    "openedTs": "2026-11-30T09:30:00-05:00",
-    "lastAddDate": "2026-11-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 17.780000686645508,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): SMMT (Summit Therapeutics Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%59,79, son 20 gün −%34,1, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme. Büyüklük hesabın 0,50 katı (1.565,02 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 16.8825,
-    "exitDate": "2026-11-30",
-    "rank": 1,
-    "pick": {
-     "t": "SMMT",
-     "n": "Summit Therapeutics Inc.",
-     "ex": "Q",
-     "cap": 8.5,
-     "dv": 92.1,
-     "prevClose": 10.67,
-     "ref": 17.05,
-     "gap": 0.59794,
-     "mom": -0.34136,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.59794,
-     "headline": {
-      "title": "Summit Skyrockets 70% And Delivers A Blow To Merck; Here's What Happened",
-      "url": "https://www.investors.com/news/technology/summit-therapeutics-stock-lung-cancer-treatment-merck-keytruda/?src=A00220&yptr=yahoo",
-      "publisher": "Investor's Business Daily",
-      "at": "2026-11-30T14:18:50+00:00"
-     },
-     "cat": "FDA onayı / başarılı deneme",
-     "kind": "hard",
-     "why": "Açılış boşluk +%59,79, son 20 gün −%34,1, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 88.88,
-    "lastBarTs": "2026-11-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SLM",
-    "name": "SLM Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 91.8897,
-    "avgCost": 17.0315,
-    "costBasis": 1565.02,
-    "lastPrice": 16.345,
-    "lastPriceAt": "2026-11-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SLM/"
-    },
-    "marketValue": -1501.94,
-    "exposure": 1501.94,
-    "unrealized": 63.08,
-    "unrealizedPct": 4.03,
-    "openedAt": "2026-11-30",
-    "openedTs": "2026-11-30T09:35:00-05:00",
-    "lastAddDate": "2026-11-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 17.040000915527344,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): SLM (SLM Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%10,19, son 20 gün −%14,5, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.565,02 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 16.1799,
-    "exitDate": "2026-11-30",
-    "rank": 2,
-    "pick": {
-     "t": "SLM",
-     "n": "SLM Corporation",
-     "ex": "Q",
-     "cap": 3.16,
-     "dv": 56.2,
-     "prevClose": 15.6,
-     "ref": 17.19,
-     "gap": 0.10192,
-     "mom": -0.14521,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.10192,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%10,19, son 20 gün −%14,5, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 75.1,
-    "lastBarTs": "2026-11-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "YUMC",
-    "name": "Yum China Holdings, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 30.0538,
-    "avgCost": 52.0739,
-    "costBasis": 1565.02,
-    "lastPrice": 51.92,
-    "lastPriceAt": "2026-11-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/YUMC/"
-    },
-    "marketValue": -1560.39,
-    "exposure": 1560.39,
-    "unrealized": 4.63,
-    "unrealizedPct": 0.3,
-    "openedAt": "2026-11-30",
-    "openedTs": "2026-11-30T09:35:00-05:00",
-    "lastAddDate": "2026-11-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 52.099998474121094,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): YUMC (Yum China Holdings, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%8,71, son 20 gün +%6,6, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.565,02 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 49.4702,
-    "exitDate": "2026-11-30",
-    "rank": 3,
-    "pick": {
-     "t": "YUMC",
-     "n": "Yum China Holdings, Inc.",
-     "ex": "N",
-     "cap": 17.67,
-     "dv": 107.7,
-     "prevClose": 48.1713,
-     "ref": 52.3685,
-     "gap": 0.08713,
-     "mom": 0.06574,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.08713,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%8,71, son 20 gün +%6,6, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 78.02,
-    "lastBarTs": "2026-11-30T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": 132.32,
+  "cash": 3003.13,
+  "positions": [],
+  "realizedPL": 7.72,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 13.785,
-   "commission": 6.35,
-   "fees": 0.5,
+   "slippage": 18.5859,
+   "commission": 8.5,
+   "fees": 0.67,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 4736.71,
-  "shortValue": 4839.93,
-  "positionsValue": -103.22,
-  "totalValue": 3024.51,
-  "grossExposure": 9576.64,
-  "netExposure": -103.22,
-  "leverage": 3.166,
-  "maintenanceReq": 478.84,
-  "marginBuffer": 2545.67,
-  "regTInitialReq": 957.66,
-  "regTExcess": 2066.85,
-  "buyingPower": 20668.46,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 3003.13,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 3003.13,
+  "regTInitialReq": 0.0,
+  "regTExcess": 3003.13,
+  "buyingPower": 30031.3,
   "marginEligible": true,
-  "closeoutMovePct": 26.58,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": 24.51,
-  "totalPLPct": 0.82,
-  "twrPct": 0.82,
-  "asOf": "2026-11-30T15:45:41-05:00",
-  "benchmarkPrice": 734.69,
-  "benchmarkValue": 3040.31,
-  "benchmarkTwrPct": 1.34
+  "totalPL": 3.13,
+  "totalPLPct": 0.1,
+  "twrPct": 0.1,
+  "asOf": "2026-11-30T15:55:45-05:00",
+  "benchmarkPrice": 734.54,
+  "benchmarkValue": 3039.69,
+  "benchmarkTwrPct": 1.32
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -538,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 660.3,
-   "at": "2026-11-30T15:45:00-05:00",
-   "ddPct": -13.08,
+   "price": 659.79,
+   "at": "2026-11-30T15:55:00-05:00",
+   "ddPct": -13.15,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -567,7 +219,7 @@
     "2026-11-30"
    ]
   },
-  "lastRunAt": "2026-11-30T15:45:41-05:00",
+  "lastRunAt": "2026-11-30T15:55:45-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-11-30",
@@ -1682,6 +1334,246 @@
    "runId": "2026-11-30",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261130-07",
+   "ts": "2026-11-30T15:55:45-05:00",
+   "date": "2026-11-30",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "RVTY",
+   "name": "RVTY",
+   "kind": "Hisse",
+   "shares": 10.2277,
+   "quotePrice": 154.675,
+   "quoteAt": "2026-11-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 154.5977,
+   "value": 1581.18,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/RVTY/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: RVTY",
+     "url": "https://finance.yahoo.com/quote/RVTY/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-11-30",
+   "by": "bot",
+   "realizedPL": 15.77,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261130-08",
+   "ts": "2026-11-30T15:55:45-05:00",
+   "date": "2026-11-30",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "LFST",
+   "name": "LFST",
+   "kind": "Hisse",
+   "shares": 113.4738,
+   "quotePrice": 13.995,
+   "quoteAt": "2026-11-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 13.988,
+   "value": 1587.27,
+   "commission": 0.4,
+   "fees": 0.07,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/LFST/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: LFST",
+     "url": "https://finance.yahoo.com/quote/LFST/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-11-30",
+   "by": "bot",
+   "realizedPL": 21.78,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261130-09",
+   "ts": "2026-11-30T15:55:45-05:00",
+   "date": "2026-11-30",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SEIC",
+   "name": "SEIC",
+   "kind": "Hisse",
+   "shares": 14.9373,
+   "quotePrice": 105.15,
+   "quoteAt": "2026-11-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 105.0974,
+   "value": 1569.87,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SEIC/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SEIC",
+     "url": "https://finance.yahoo.com/quote/SEIC/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-11-30",
+   "by": "bot",
+   "realizedPL": 4.45,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261130-10",
+   "ts": "2026-11-30T15:55:45-05:00",
+   "date": "2026-11-30",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "SMMT",
+   "name": "SMMT",
+   "kind": "Hisse",
+   "shares": 88.0654,
+   "quotePrice": 20.435,
+   "quoteAt": "2026-11-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 20.4452,
+   "value": 1800.51,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SMMT/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SMMT",
+     "url": "https://finance.yahoo.com/quote/SMMT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-11-30",
+   "by": "bot",
+   "realizedPL": -235.85,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261130-11",
+   "ts": "2026-11-30T15:55:45-05:00",
+   "date": "2026-11-30",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "SLM",
+   "name": "SLM",
+   "kind": "Hisse",
+   "shares": 91.8897,
+   "quotePrice": 16.335,
+   "quoteAt": "2026-11-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 16.3432,
+   "value": 1501.77,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SLM/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SLM",
+     "url": "https://finance.yahoo.com/quote/SLM/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-11-30",
+   "by": "bot",
+   "realizedPL": 62.9,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261130-12",
+   "ts": "2026-11-30T15:55:45-05:00",
+   "date": "2026-11-30",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "YUMC",
+   "name": "YUMC",
+   "kind": "Hisse",
+   "shares": 30.0538,
+   "quotePrice": 51.825,
+   "quoteAt": "2026-11-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 51.8509,
+   "value": 1558.32,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/YUMC/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: YUMC",
+     "url": "https://finance.yahoo.com/quote/YUMC/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-11-30",
+   "by": "bot",
+   "realizedPL": 6.35,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -1702,61 +1594,18 @@
   },
   {
    "date": "2026-11-30",
-   "at": "2026-11-30T15:45:41-05:00",
-   "totalValue": 3024.51,
-   "cash": 3127.73,
-   "positionsValue": -103.22,
-   "plPct": 0.82,
-   "twrPct": 0.82,
+   "at": "2026-11-30T15:55:45-05:00",
+   "totalValue": 3003.13,
+   "cash": 3003.13,
+   "positionsValue": 0.0,
+   "plPct": 0.1,
+   "twrPct": 0.1,
    "netDeposits": 3000.0,
-   "leverage": 3.166,
-   "benchmarkPrice": 734.69,
-   "benchmarkValue": 3040.31,
-   "qqqPrice": 660.305,
-   "holdings": [
-    {
-     "ticker": "RVTY",
-     "side": "long",
-     "value": 1580.95,
-     "u": 15.94,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "LFST",
-     "side": "long",
-     "value": 1584.66,
-     "u": 19.64,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SEIC",
-     "side": "long",
-     "value": 1571.11,
-     "u": 6.09,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SMMT",
-     "side": "short",
-     "value": -1777.6,
-     "u": -212.58,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "SLM",
-     "side": "short",
-     "value": -1501.94,
-     "u": 63.08,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "YUMC",
-     "side": "short",
-     "value": -1560.39,
-     "u": 4.63,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 734.54,
+   "benchmarkValue": 3039.69,
+   "qqqPrice": 659.79,
+   "holdings": []
   }
  ],
  "checks": {
@@ -9237,6 +9086,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,17x, SPY +%0,87; işlem gerekmedi."
+   },
+   {
+    "at": "2026-11-30T15:50:44-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 734.79,
+    "spyChangePct": 0.89,
+    "qqqChangePct": 1.54,
+    "totalValue": 3014.61,
+    "benchmarkValue": 3040.72,
+    "leverage": 3.182,
+    "marginBuffer": 2535.0,
+    "positions": [
+     {
+      "ticker": "RVTY",
+      "side": "long",
+      "price": 154.75,
+      "dayChangePct": 2.3,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LFST",
+      "side": "long",
+      "price": 13.975,
+      "dayChangePct": -4.35,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SEIC",
+      "side": "long",
+      "price": 105.17,
+      "dayChangePct": 0.39,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SMMT",
+      "side": "short",
+      "price": 20.275,
+      "dayChangePct": 90.73,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SLM",
+      "side": "short",
+      "price": 16.4,
+      "dayChangePct": -5.2,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "YUMC",
+      "side": "short",
+      "price": 51.91,
+      "dayChangePct": -1.54,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,18x, SPY +%0,89; işlem gerekmedi."
+   },
+   {
+    "at": "2026-11-30T15:55:45-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 734.54,
+    "spyChangePct": 0.85,
+    "qqqChangePct": 1.35,
+    "totalValue": 3003.13,
+    "benchmarkValue": 3039.69,
+    "leverage": 0.0,
+    "marginBuffer": 3003.13,
+    "positions": [],
+    "actions": [
+     "RVTY long kapatıldı (1.581,18 $)",
+     "LFST long kapatıldı (1.587,27 $)",
+     "SEIC long kapatıldı (1.569,87 $)",
+     "SMMT short kapatıldı (1.800,51 $)",
+     "SLM short kapatıldı (1.501,77 $)",
+     "YUMC short kapatıldı (1.558,32 $)"
+    ]
    }
   ]
  },
@@ -9725,7 +9659,7 @@
    "date": "2026-11-30",
    "at": "2026-11-30T09:35:36-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −124,60 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -9735,7 +9669,8 @@
     "LONG SEIC 1.565,02 $, hedef 110,01 $ (Açılış boşluk −%4,63, son 20 gün +%0,0, 200 günlük ortalamanın üstünde).",
     "SHORT SMMT 1.565,02 $, hedef 16,88 $ (Açılış boşluk +%59,79, son 20 gün −%34,1, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme).",
     "SHORT SLM 1.565,02 $, hedef 16,18 $ (Açılış boşluk +%10,19, son 20 gün −%14,5, 200 günlük ortalamanın altında).",
-    "SHORT YUMC 1.565,02 $, hedef 49,47 $ (Açılış boşluk +%8,71, son 20 gün +%6,6, 200 günlük ortalamanın üstünde)."
+    "SHORT YUMC 1.565,02 $, hedef 49,47 $ (Açılış boşluk +%8,71, son 20 gün +%6,6, 200 günlük ortalamanın üstünde).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −124,60 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -10212,8 +10147,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 6.85,
-   "shortTermRealized": 132.32
+   "commissions": 9.17,
+   "shortTermRealized": 7.72
   }
  },
  "evalHistory": [
@@ -10481,27 +10416,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 3,
-   "wins": 3,
-   "pl": 151.9,
+   "closed": 6,
+   "wins": 6,
+   "pl": 193.9,
    "best": 73.81,
    "worst": 4.28,
-   "last": "2026-11-27"
+   "last": "2026-11-30"
   },
   "dayShort": {
-   "closed": 3,
-   "wins": 1,
-   "pl": -19.58,
-   "best": 33.45,
-   "worst": -42.3,
-   "last": "2026-11-27"
+   "closed": 6,
+   "wins": 3,
+   "pl": -186.18,
+   "best": 62.9,
+   "worst": -235.85,
+   "last": "2026-11-30"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-11-30T15:45:41-05:00",
+  "asOf": "2026-11-30T15:55:45-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -10603,27 +10538,27 @@
   "daysElapsed": 2,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": 0.82,
-  "spyReturnPct": 1.34,
-  "excessPct": -0.53,
+  "returnPct": 0.1,
+  "spyReturnPct": 1.32,
+  "excessPct": -1.22,
   "maxDrawdownPct": -7.38,
   "maxDrawdownAt": "2026-11-30T11:58:56-05:00",
-  "drawdownNowPct": -4.02,
+  "drawdownNowPct": -4.7,
   "trades": {
-   "closed": 6,
-   "wins": 4,
-   "winRatePct": 66.7,
-   "avgWin": 46.34,
-   "avgLoss": -26.52,
-   "profitFactor": 3.5,
-   "realizedPL": 132.32
+   "closed": 12,
+   "wins": 9,
+   "winRatePct": 75.0,
+   "avgWin": 32.96,
+   "avgLoss": -96.29,
+   "profitFactor": 1.03,
+   "realizedPL": 7.72
   },
   "monthly": [
    {
     "month": "2026-11",
-    "returnPct": 0.82,
-    "spyPct": 1.34,
-    "excessPct": -0.52
+    "returnPct": 0.1,
+    "spyPct": 1.32,
+    "excessPct": -1.22
    }
   ],
   "uptime": {
@@ -10639,7 +10574,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -0.53,
+    "value": -1.22,
     "unit": "pct"
    },
    {
