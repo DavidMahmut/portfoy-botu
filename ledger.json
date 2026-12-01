@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 3000.88,
+  "cash": 1573.33,
   "positions": [
    {
     "stopMode": "day",
@@ -151,16 +151,16 @@
     "shares": 27.3946,
     "avgCost": 54.8124,
     "costBasis": 1501.56,
-    "lastPrice": 49.48,
-    "lastPriceAt": "2026-12-01T13:25:00-05:00",
+    "lastPrice": 49.405,
+    "lastPriceAt": "2026-12-01T13:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:30 ET)",
      "url": "https://finance.yahoo.com/quote/PCVX/"
     },
-    "marketValue": 1355.48,
-    "exposure": 1355.48,
-    "unrealized": -146.08,
-    "unrealizedPct": -9.73,
+    "marketValue": 1353.43,
+    "exposure": 1353.43,
+    "unrealized": -148.13,
+    "unrealizedPct": -9.87,
     "openedAt": "2026-12-01",
     "openedTs": "2026-12-01T09:35:00-05:00",
     "lastAddDate": "2026-12-01",
@@ -200,8 +200,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 67.77,
-    "lastBarTs": "2026-12-01T13:25:00-05:00"
+    "maintReq": 67.67,
+    "lastBarTs": "2026-12-01T13:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -213,16 +213,16 @@
     "shares": 14.6865,
     "avgCost": 102.2411,
     "costBasis": 1501.56,
-    "lastPrice": 98.55,
-    "lastPriceAt": "2026-12-01T13:25:00-05:00",
+    "lastPrice": 98.68,
+    "lastPriceAt": "2026-12-01T13:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:30 ET)",
      "url": "https://finance.yahoo.com/quote/RBRK/"
     },
-    "marketValue": 1447.35,
-    "exposure": 1447.35,
-    "unrealized": -54.21,
-    "unrealizedPct": -3.61,
+    "marketValue": 1449.26,
+    "exposure": 1449.26,
+    "unrealized": -52.3,
+    "unrealizedPct": -3.48,
     "openedAt": "2026-12-01",
     "openedTs": "2026-12-01T09:35:00-05:00",
     "lastAddDate": "2026-12-01",
@@ -262,8 +262,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 72.37,
-    "lastBarTs": "2026-12-01T13:25:00-05:00"
+    "maintReq": 72.46,
+    "lastBarTs": "2026-12-01T13:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -275,16 +275,16 @@
     "shares": 48.7435,
     "avgCost": 30.8054,
     "costBasis": 1501.56,
-    "lastPrice": 31.225,
-    "lastPriceAt": "2026-12-01T13:25:00-05:00",
+    "lastPrice": 31.175,
+    "lastPriceAt": "2026-12-01T13:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:30 ET)",
      "url": "https://finance.yahoo.com/quote/CPRT/"
     },
-    "marketValue": 1522.02,
-    "exposure": 1522.02,
-    "unrealized": 20.46,
-    "unrealizedPct": 1.36,
+    "marketValue": 1519.58,
+    "exposure": 1519.58,
+    "unrealized": 18.02,
+    "unrealizedPct": 1.2,
     "openedAt": "2026-12-01",
     "openedTs": "2026-12-01T09:35:00-05:00",
     "lastAddDate": "2026-12-01",
@@ -324,70 +324,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 76.1,
-    "lastBarTs": "2026-12-01T13:25:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "VICR",
-    "name": "Vicor Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 9.7316,
-    "avgCost": 154.2978,
-    "costBasis": 1501.56,
-    "lastPrice": 147.6,
-    "lastPriceAt": "2026-12-01T13:25:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:25 ET)",
-     "url": "https://finance.yahoo.com/quote/VICR/"
-    },
-    "marketValue": -1436.38,
-    "exposure": 1436.38,
-    "unrealized": 65.18,
-    "unrealizedPct": 4.34,
-    "openedAt": "2026-12-01",
-    "openedTs": "2026-12-01T09:35:00-05:00",
-    "lastAddDate": "2026-12-01",
-    "stopPrice": null,
-    "extremeSinceEntry": 154.375,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): VICR (Vicor Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%11,81, son 20 gün −%27,6, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık. Büyüklük hesabın 0,50 katı (1.501,56 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 146.5829,
-    "exitDate": "2026-12-01",
-    "rank": 1,
-    "pick": {
-     "t": "VICR",
-     "n": "Vicor Corporation",
-     "ex": "Q",
-     "cap": 4.76,
-     "dv": 112.3,
-     "prevClose": 138.41,
-     "ref": 154.76,
-     "gap": 0.11813,
-     "mom": -0.27568,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.11813,
-     "headline": {
-      "title": "Why Vicor’s Patent Agreement Could Put AI Chip Rivals on the Defensive",
-      "url": "https://www.barrons.com/articles/vicor-stock-hyperscaler-patent-ai-c58627b0?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "at": "2026-12-01T13:15:00+00:00"
-     },
-     "cat": "Büyük sözleşme / ortaklık",
-     "kind": "hard",
-     "why": "Açılış boşluk +%11,81, son 20 gün −%27,6, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 71.82,
-    "lastBarTs": "2026-12-01T13:25:00-05:00"
+    "maintReq": 75.98,
+    "lastBarTs": "2026-12-01T13:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -399,16 +337,16 @@
     "shares": 24.1724,
     "avgCost": 62.1189,
     "costBasis": 1501.56,
-    "lastPrice": 65.295,
-    "lastPriceAt": "2026-12-01T13:25:00-05:00",
+    "lastPrice": 65.415,
+    "lastPriceAt": "2026-12-01T13:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:30 ET)",
      "url": "https://finance.yahoo.com/quote/HUT/"
     },
-    "marketValue": -1578.34,
-    "exposure": 1578.34,
-    "unrealized": -76.78,
-    "unrealizedPct": -5.11,
+    "marketValue": -1581.24,
+    "exposure": 1581.24,
+    "unrealized": -79.68,
+    "unrealizedPct": -5.31,
     "openedAt": "2026-12-01",
     "openedTs": "2026-12-01T09:35:00-05:00",
     "lastAddDate": "2026-12-01",
@@ -448,8 +386,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 78.92,
-    "lastBarTs": "2026-12-01T13:25:00-05:00"
+    "maintReq": 79.06,
+    "lastBarTs": "2026-12-01T13:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -461,16 +399,16 @@
     "shares": 6.9566,
     "avgCost": 215.847,
     "costBasis": 1501.56,
-    "lastPrice": 227.06,
-    "lastPriceAt": "2026-12-01T13:25:00-05:00",
+    "lastPrice": 227.5,
+    "lastPriceAt": "2026-12-01T13:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:30 ET)",
      "url": "https://finance.yahoo.com/quote/BE/"
     },
-    "marketValue": -1579.57,
-    "exposure": 1579.57,
-    "unrealized": -78.01,
-    "unrealizedPct": -5.2,
+    "marketValue": -1582.63,
+    "exposure": 1582.63,
+    "unrealized": -81.07,
+    "unrealizedPct": -5.4,
     "openedAt": "2026-12-01",
     "openedTs": "2026-12-01T09:35:00-05:00",
     "lastAddDate": "2026-12-01",
@@ -505,45 +443,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 78.98,
-    "lastBarTs": "2026-12-01T13:25:00-05:00"
+    "maintReq": 79.13,
+    "lastBarTs": "2026-12-01T13:30:00-05:00"
    }
   ],
-  "realizedPL": 7.72,
+  "realizedPL": 81.73,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 23.0919,
-   "commission": 10.6,
+   "slippage": 23.8052,
+   "commission": 10.95,
    "fees": 0.82,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 4324.86,
-  "shortValue": 4594.29,
-  "positionsValue": -269.43,
-  "totalValue": 2731.45,
-  "grossExposure": 8919.14,
-  "netExposure": -269.43,
-  "leverage": 3.265,
-  "maintenanceReq": 445.96,
-  "marginBuffer": 2285.49,
-  "regTInitialReq": 891.91,
-  "regTExcess": 1839.54,
-  "buyingPower": 18395.36,
+  "longValue": 4322.27,
+  "shortValue": 3163.86,
+  "positionsValue": 1158.41,
+  "totalValue": 2731.74,
+  "grossExposure": 7486.14,
+  "netExposure": 1158.41,
+  "leverage": 2.74,
+  "maintenanceReq": 374.3,
+  "marginBuffer": 2357.44,
+  "regTInitialReq": 748.61,
+  "regTExcess": 1983.13,
+  "buyingPower": 19831.26,
   "marginEligible": true,
-  "closeoutMovePct": 25.62,
+  "closeoutMovePct": 31.49,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -268.55,
-  "totalPLPct": -8.95,
-  "twrPct": -8.95,
-  "asOf": "2026-12-01T13:28:54-05:00",
-  "benchmarkPrice": 738.24,
-  "benchmarkValue": 3055.0,
-  "benchmarkTwrPct": 1.83
+  "totalPL": -268.26,
+  "totalPLPct": -8.94,
+  "twrPct": -8.94,
+  "asOf": "2026-12-01T13:33:57-05:00",
+  "benchmarkPrice": 738.37,
+  "benchmarkValue": 3055.53,
+  "benchmarkTwrPct": 1.85
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -558,9 +496,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 667.51,
-   "at": "2026-12-01T13:25:00-05:00",
-   "ddPct": -12.13,
+   "price": 667.67,
+   "at": "2026-12-01T13:30:00-05:00",
+   "ddPct": -12.11,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -588,7 +526,7 @@
     "2026-12-01"
    ]
   },
-  "lastRunAt": "2026-12-01T13:28:54-05:00",
+  "lastRunAt": "2026-12-01T13:33:57-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-01",
@@ -2202,6 +2140,46 @@
    "runId": "2026-12-01",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261201-07",
+   "ts": "2026-12-01T13:33:57-05:00",
+   "date": "2026-12-01",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "VICR",
+   "name": "VICR",
+   "kind": "Hisse",
+   "shares": 9.7316,
+   "quotePrice": 146.5829,
+   "quoteAt": "2026-12-01T13:25:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 146.6562,
+   "value": 1427.2,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (13:25 ET)",
+    "url": "https://finance.yahoo.com/quote/VICR/"
+   },
+   "reason": "Kâr hedefi: VICR girişten %5 düştü (154,30 $ → 146,58 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: VICR",
+     "url": "https://finance.yahoo.com/quote/VICR/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-01",
+   "by": "bot",
+   "realizedPL": 74.01,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -2237,58 +2215,51 @@
   },
   {
    "date": "2026-12-01",
-   "at": "2026-12-01T13:28:54-05:00",
-   "totalValue": 2731.45,
-   "cash": 3000.88,
-   "positionsValue": -269.43,
-   "plPct": -8.95,
-   "twrPct": -8.95,
+   "at": "2026-12-01T13:33:57-05:00",
+   "totalValue": 2731.74,
+   "cash": 1573.33,
+   "positionsValue": 1158.41,
+   "plPct": -8.94,
+   "twrPct": -8.94,
    "netDeposits": 3000.0,
-   "leverage": 3.265,
-   "benchmarkPrice": 738.24,
-   "benchmarkValue": 3055.0,
-   "qqqPrice": 667.51,
+   "leverage": 2.74,
+   "benchmarkPrice": 738.37,
+   "benchmarkValue": 3055.53,
+   "qqqPrice": 667.67,
    "holdings": [
     {
      "ticker": "PCVX",
      "side": "long",
-     "value": 1355.48,
-     "u": -146.08,
+     "value": 1353.43,
+     "u": -148.13,
      "play": "dayLong"
     },
     {
      "ticker": "RBRK",
      "side": "long",
-     "value": 1447.35,
-     "u": -54.21,
+     "value": 1449.26,
+     "u": -52.3,
      "play": "dayLong"
     },
     {
      "ticker": "CPRT",
      "side": "long",
-     "value": 1522.02,
-     "u": 20.46,
+     "value": 1519.58,
+     "u": 18.02,
      "play": "dayLong"
-    },
-    {
-     "ticker": "VICR",
-     "side": "short",
-     "value": -1436.38,
-     "u": 65.18,
-     "play": "dayShort"
     },
     {
      "ticker": "HUT",
      "side": "short",
-     "value": -1578.34,
-     "u": -76.78,
+     "value": -1581.24,
+     "u": -79.68,
      "play": "dayShort"
     },
     {
      "ticker": "BE",
      "side": "short",
-     "value": -1579.57,
-     "u": -78.01,
+     "value": -1582.63,
+     "u": -81.07,
      "play": "dayShort"
     }
    ]
@@ -12918,6 +12889,63 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,27x, SPY +%0,73; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-01T13:33:57-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 738.37,
+    "spyChangePct": 0.74,
+    "qqqChangePct": 1.45,
+    "totalValue": 2731.74,
+    "benchmarkValue": 3055.53,
+    "leverage": 2.74,
+    "marginBuffer": 2357.44,
+    "positions": [
+     {
+      "ticker": "PCVX",
+      "side": "long",
+      "price": 49.405,
+      "dayChangePct": -24.04,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "RBRK",
+      "side": "long",
+      "price": 98.68,
+      "dayChangePct": -15.46,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CPRT",
+      "side": "long",
+      "price": 31.175,
+      "dayChangePct": -2.43,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HUT",
+      "side": "short",
+      "price": 65.415,
+      "dayChangePct": 16.09,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BE",
+      "side": "short",
+      "price": 227.5,
+      "dayChangePct": 18.23,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "VICR short kapatıldı (1.427,20 $)"
+    ]
    }
   ]
  },
@@ -14392,8 +14420,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 11.42,
-   "shortTermRealized": 7.72
+   "commissions": 11.77,
+   "shortTermRealized": 81.73
   }
  },
  "evalHistory": [
@@ -14669,19 +14697,19 @@
    "last": "2026-11-30"
   },
   "dayShort": {
-   "closed": 6,
-   "wins": 3,
-   "pl": -186.18,
-   "best": 62.9,
+   "closed": 7,
+   "wins": 4,
+   "pl": -112.17,
+   "best": 74.01,
    "worst": -235.85,
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-01T13:28:54-05:00",
+  "asOf": "2026-12-01T13:33:57-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -14783,20 +14811,20 @@
   "daysElapsed": 3,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -8.95,
-  "spyReturnPct": 1.83,
-  "excessPct": -10.78,
+  "returnPct": -8.94,
+  "spyReturnPct": 1.85,
+  "excessPct": -10.79,
   "maxDrawdownPct": -14.12,
   "maxDrawdownAt": "2026-12-01T11:58:06-05:00",
-  "drawdownNowPct": -13.32,
+  "drawdownNowPct": -13.31,
   "trades": {
-   "closed": 12,
-   "wins": 9,
-   "winRatePct": 75.0,
-   "avgWin": 32.96,
+   "closed": 13,
+   "wins": 10,
+   "winRatePct": 76.9,
+   "avgWin": 37.06,
    "avgLoss": -96.29,
-   "profitFactor": 1.03,
-   "realizedPL": 7.72
+   "profitFactor": 1.28,
+   "realizedPL": 81.73
   },
   "monthly": [
    {
@@ -14807,8 +14835,8 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -9.04,
-    "spyPct": 0.85,
+    "returnPct": -9.03,
+    "spyPct": 0.86,
     "excessPct": -9.89
    }
   ],
@@ -14825,7 +14853,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -10.78,
+    "value": -10.79,
     "unit": "pct"
    },
    {
