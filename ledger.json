@@ -139,349 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 1573.33,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "PCVX",
-    "name": "Vaxcyte, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 27.3946,
-    "avgCost": 54.8124,
-    "costBasis": 1501.56,
-    "lastPrice": 49.9691,
-    "lastPriceAt": "2026-12-01T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/PCVX/"
-    },
-    "marketValue": 1368.88,
-    "exposure": 1368.88,
-    "unrealized": -132.68,
-    "unrealizedPct": -8.84,
-    "openedAt": "2026-12-01",
-    "openedTs": "2026-12-01T09:35:00-05:00",
-    "lastAddDate": "2026-12-01",
-    "stopPrice": null,
-    "extremeSinceEntry": 54.78499984741211,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): PCVX (Vaxcyte, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%15,85, son 20 gün +%4,7, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.501,56 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 57.553,
-    "exitDate": "2026-12-01",
-    "rank": 1,
-    "pick": {
-     "t": "PCVX",
-     "n": "Vaxcyte, Inc.",
-     "ex": "Q",
-     "cap": 10.3,
-     "dv": 84.6,
-     "prevClose": 64.95,
-     "ref": 54.655,
-     "gap": -0.15851,
-     "mom": 0.04707,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.15851,
-     "headline": {
-      "title": "Vaxcyte’s Bid to Outdo Pfizer’s Pneumonia Vaccine Hits a Setback",
-      "url": "https://www.barrons.com/articles/vaxcyte-stock-infant-pneumonia-vaccine-pfizer-d6edd222?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "at": "2026-12-01T13:38:00+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%15,85, son 20 gün +%4,7, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 68.44,
-    "lastBarTs": "2026-12-01T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "RBRK",
-    "name": "Rubrik, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 14.6865,
-    "avgCost": 102.2411,
-    "costBasis": 1501.56,
-    "lastPrice": 100.885,
-    "lastPriceAt": "2026-12-01T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/RBRK/"
-    },
-    "marketValue": 1481.65,
-    "exposure": 1481.65,
-    "unrealized": -19.91,
-    "unrealizedPct": -1.33,
-    "openedAt": "2026-12-01",
-    "openedTs": "2026-12-01T09:35:00-05:00",
-    "lastAddDate": "2026-12-01",
-    "stopPrice": null,
-    "extremeSinceEntry": 102.19000244140625,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): RBRK (Rubrik, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%15,63, son 20 gün −%5,8, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.501,56 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 107.3532,
-    "exitDate": "2026-12-01",
-    "rank": 2,
-    "pick": {
-     "t": "RBRK",
-     "n": "Rubrik, Inc.",
-     "ex": "N",
-     "cap": 18.79,
-     "dv": 313.8,
-     "prevClose": 116.89,
-     "ref": 98.625,
-     "gap": -0.15626,
-     "mom": -0.05848,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.15626,
-     "headline": {
-      "title": "Rubrik shares slide 17% in pre-market trading as slower ARR growth overshadows earnings beat",
-      "url": "https://www.proactiveinvestors.com/companies/news/1102732/rubrik-shares-slide-17-as-slower-arr-growth-overshadows-earnings-beat-1102732.html",
-      "publisher": "Proactive",
-      "at": "2026-12-01T13:31:00+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%15,63, son 20 gün −%5,8, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 74.08,
-    "lastBarTs": "2026-12-01T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CPRT",
-    "name": "Copart, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 48.7435,
-    "avgCost": 30.8054,
-    "costBasis": 1501.56,
-    "lastPrice": 30.495,
-    "lastPriceAt": "2026-12-01T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CPRT/"
-    },
-    "marketValue": 1486.43,
-    "exposure": 1486.43,
-    "unrealized": -15.13,
-    "unrealizedPct": -1.01,
-    "openedAt": "2026-12-01",
-    "openedTs": "2026-12-01T09:35:00-05:00",
-    "lastAddDate": "2026-12-01",
-    "stopPrice": null,
-    "extremeSinceEntry": 30.790000915527344,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): CPRT (Copart, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,06, son 20 gün +%6,2, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.501,56 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 32.3457,
-    "exitDate": "2026-12-01",
-    "rank": 3,
-    "pick": {
-     "t": "CPRT",
-     "n": "Copart, Inc.",
-     "ex": "Q",
-     "cap": 29.6,
-     "dv": 328.4,
-     "prevClose": 31.99,
-     "ref": 30.37,
-     "gap": -0.05064,
-     "mom": 0.06173,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.05064,
-     "headline": {
-      "title": "Copart Shares Fall 7.5% as First-Quarter Earnings Miss Estimates Despite 4.8% Revenue Growth",
-      "url": "https://investorshub.advfn.com/market-news/article/40993/copart-shares-fall-7-5-as-first-quarter-earnings-miss-estimates-despite-4-8-revenue-growth",
-      "publisher": "InvestorsHub",
-      "at": "2026-12-01T13:32:48+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%5,06, son 20 gün +%6,2, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 74.32,
-    "lastBarTs": "2026-12-01T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "HUT",
-    "name": "Hut 8 Corp.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 24.1724,
-    "avgCost": 62.1189,
-    "costBasis": 1501.56,
-    "lastPrice": 65.825,
-    "lastPriceAt": "2026-12-01T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/HUT/"
-    },
-    "marketValue": -1591.15,
-    "exposure": 1591.15,
-    "unrealized": -89.59,
-    "unrealizedPct": -5.97,
-    "openedAt": "2026-12-01",
-    "openedTs": "2026-12-01T09:35:00-05:00",
-    "lastAddDate": "2026-12-01",
-    "stopPrice": null,
-    "extremeSinceEntry": 62.150001525878906,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): HUT (Hut 8 Corp.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%10,13, son 20 gün −%5,1, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık. Büyüklük hesabın 0,50 katı (1.501,56 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 59.013,
-    "exitDate": "2026-12-01",
-    "rank": 2,
-    "pick": {
-     "t": "HUT",
-     "n": "Hut 8 Corp.",
-     "ex": "Q",
-     "cap": 6.76,
-     "dv": 377.7,
-     "prevClose": 56.39,
-     "ref": 62.1,
-     "gap": 0.10126,
-     "mom": -0.05067,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.10126,
-     "headline": {
-      "title": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease",
-      "url": "https://www.investors.com/news/hut-8-ai-data-center-lease-american-bitcoin-deal-miner-ai-stocks-hut/?src=A00220&yptr=yahoo",
-      "publisher": "Investor's Business Daily",
-      "at": "2026-12-01T14:26:50+00:00"
-     },
-     "cat": "Büyük sözleşme / ortaklık",
-     "kind": "hard",
-     "why": "Açılış boşluk +%10,13, son 20 gün −%5,1, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 79.56,
-    "lastBarTs": "2026-12-01T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "BE",
-    "name": "Bloom Energy Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 6.9566,
-    "avgCost": 215.847,
-    "costBasis": 1501.56,
-    "lastPrice": 230.18,
-    "lastPriceAt": "2026-12-01T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/BE/"
-    },
-    "marketValue": -1601.27,
-    "exposure": 1601.27,
-    "unrealized": -99.71,
-    "unrealizedPct": -6.64,
-    "openedAt": "2026-12-01",
-    "openedTs": "2026-12-01T09:35:00-05:00",
-    "lastAddDate": "2026-12-01",
-    "stopPrice": null,
-    "extremeSinceEntry": 215.9550018310547,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): BE (Bloom Energy Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%9,15, son 20 gün −%4,8, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.501,56 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 205.0547,
-    "exitDate": "2026-12-01",
-    "rank": 3,
-    "pick": {
-     "t": "BE",
-     "n": "Bloom Energy Corporation",
-     "ex": "N",
-     "cap": 56.89,
-     "dv": 3223.2,
-     "prevClose": 193.35,
-     "ref": 211.05,
-     "gap": 0.09154,
-     "mom": -0.04833,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.09154,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%9,15, son 20 gün −%4,8, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 80.06,
-    "lastBarTs": "2026-12-01T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": 81.73,
+  "cash": 2725.61,
+  "positions": [],
+  "realizedPL": -267.55,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 23.8052,
-   "commission": 10.95,
-   "fees": 0.82,
+   "slippage": 27.5362,
+   "commission": 12.7,
+   "fees": 0.96,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 4336.96,
-  "shortValue": 3192.42,
-  "positionsValue": 1144.55,
-  "totalValue": 2717.88,
-  "grossExposure": 7529.38,
-  "netExposure": 1144.55,
-  "leverage": 2.77,
-  "maintenanceReq": 376.46,
-  "marginBuffer": 2341.42,
-  "regTInitialReq": 752.94,
-  "regTExcess": 1964.94,
-  "buyingPower": 19649.42,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2725.61,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2725.61,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2725.61,
+  "buyingPower": 27256.1,
   "marginEligible": true,
-  "closeoutMovePct": 31.1,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -282.12,
-  "totalPLPct": -9.4,
-  "twrPct": -9.4,
-  "asOf": "2026-12-01T15:45:45-05:00",
-  "benchmarkPrice": 739.84,
-  "benchmarkValue": 3061.62,
-  "benchmarkTwrPct": 2.05
+  "totalPL": -274.39,
+  "totalPLPct": -9.15,
+  "twrPct": -9.15,
+  "asOf": "2026-12-01T15:55:50-05:00",
+  "benchmarkPrice": 738.95,
+  "benchmarkValue": 3057.93,
+  "benchmarkTwrPct": 1.93
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -496,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 670.72,
-   "at": "2026-12-01T15:45:00-05:00",
-   "ddPct": -11.71,
+   "price": 669.75,
+   "at": "2026-12-01T15:55:00-05:00",
+   "ddPct": -11.84,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -526,7 +220,7 @@
     "2026-12-01"
    ]
   },
-  "lastRunAt": "2026-12-01T15:45:45-05:00",
+  "lastRunAt": "2026-12-01T15:55:50-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-01",
@@ -2180,6 +1874,206 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261201-08",
+   "ts": "2026-12-01T15:55:50-05:00",
+   "date": "2026-12-01",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "PCVX",
+   "name": "PCVX",
+   "kind": "Hisse",
+   "shares": 27.3946,
+   "quotePrice": 49.89,
+   "quoteAt": "2026-12-01T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 49.8651,
+   "value": 1366.03,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/PCVX/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: PCVX",
+     "url": "https://finance.yahoo.com/quote/PCVX/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-01",
+   "by": "bot",
+   "realizedPL": -135.92,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261201-09",
+   "ts": "2026-12-01T15:55:50-05:00",
+   "date": "2026-12-01",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "RBRK",
+   "name": "RBRK",
+   "kind": "Hisse",
+   "shares": 14.6865,
+   "quotePrice": 100.24,
+   "quoteAt": "2026-12-01T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 100.1899,
+   "value": 1471.44,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/RBRK/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: RBRK",
+     "url": "https://finance.yahoo.com/quote/RBRK/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-01",
+   "by": "bot",
+   "realizedPL": -30.52,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261201-10",
+   "ts": "2026-12-01T15:55:50-05:00",
+   "date": "2026-12-01",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "CPRT",
+   "name": "CPRT",
+   "kind": "Hisse",
+   "shares": 48.7435,
+   "quotePrice": 30.245,
+   "quoteAt": "2026-12-01T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 30.2299,
+   "value": 1473.51,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CPRT/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CPRT",
+     "url": "https://finance.yahoo.com/quote/CPRT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-01",
+   "by": "bot",
+   "realizedPL": -28.45,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261201-11",
+   "ts": "2026-12-01T15:55:50-05:00",
+   "date": "2026-12-01",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "HUT",
+   "name": "HUT",
+   "kind": "Hisse",
+   "shares": 24.1724,
+   "quotePrice": 64.835,
+   "quoteAt": "2026-12-01T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 64.8674,
+   "value": 1568.0,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/HUT/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: HUT",
+     "url": "https://finance.yahoo.com/quote/HUT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-01",
+   "by": "bot",
+   "realizedPL": -66.79,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261201-12",
+   "ts": "2026-12-01T15:55:50-05:00",
+   "date": "2026-12-01",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "BE",
+   "name": "BE",
+   "kind": "Hisse",
+   "shares": 6.9566,
+   "quotePrice": 228.275,
+   "quoteAt": "2026-12-01T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 228.3891,
+   "value": 1588.81,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/BE/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: BE",
+     "url": "https://finance.yahoo.com/quote/BE/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-01",
+   "by": "bot",
+   "realizedPL": -87.6,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -2215,54 +2109,18 @@
   },
   {
    "date": "2026-12-01",
-   "at": "2026-12-01T15:45:45-05:00",
-   "totalValue": 2717.88,
-   "cash": 1573.33,
-   "positionsValue": 1144.55,
-   "plPct": -9.4,
-   "twrPct": -9.4,
+   "at": "2026-12-01T15:55:50-05:00",
+   "totalValue": 2725.61,
+   "cash": 2725.61,
+   "positionsValue": 0.0,
+   "plPct": -9.15,
+   "twrPct": -9.15,
    "netDeposits": 3000.0,
-   "leverage": 2.77,
-   "benchmarkPrice": 739.84,
-   "benchmarkValue": 3061.62,
-   "qqqPrice": 670.72,
-   "holdings": [
-    {
-     "ticker": "PCVX",
-     "side": "long",
-     "value": 1368.88,
-     "u": -132.68,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "RBRK",
-     "side": "long",
-     "value": 1481.65,
-     "u": -19.91,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CPRT",
-     "side": "long",
-     "value": 1486.43,
-     "u": -15.13,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "HUT",
-     "side": "short",
-     "value": -1591.15,
-     "u": -89.59,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "BE",
-     "side": "short",
-     "value": -1601.27,
-     "u": -99.71,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 738.95,
+   "benchmarkValue": 3057.93,
+   "qqqPrice": 669.75,
+   "holdings": []
   }
  ],
  "checks": {
@@ -14346,6 +14204,82 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,77x, SPY +%0,94; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-01T15:50:49-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 739.47,
+    "spyChangePct": 0.89,
+    "qqqChangePct": 1.84,
+    "totalValue": 2732.48,
+    "benchmarkValue": 3060.11,
+    "leverage": 2.755,
+    "marginBuffer": 2356.02,
+    "positions": [
+     {
+      "ticker": "PCVX",
+      "side": "long",
+      "price": 50.015,
+      "dayChangePct": -23.1,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "RBRK",
+      "side": "long",
+      "price": 101.685,
+      "dayChangePct": -12.89,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CPRT",
+      "side": "long",
+      "price": 30.375,
+      "dayChangePct": -4.93,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HUT",
+      "side": "short",
+      "price": 65.75,
+      "dayChangePct": 16.68,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BE",
+      "side": "short",
+      "price": 229.37,
+      "dayChangePct": 19.2,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,75x, SPY +%0,89; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-01T15:55:50-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 738.95,
+    "spyChangePct": 0.82,
+    "qqqChangePct": 1.76,
+    "totalValue": 2725.61,
+    "benchmarkValue": 3057.93,
+    "leverage": 0.0,
+    "marginBuffer": 2725.61,
+    "positions": [],
+    "actions": [
+     "PCVX long kapatıldı (1.366,03 $)",
+     "RBRK long kapatıldı (1.471,44 $)",
+     "CPRT long kapatıldı (1.473,51 $)",
+     "HUT short kapatıldı (1.568,00 $)",
+     "BE short kapatıldı (1.588,81 $)"
+    ]
    }
   ]
  },
@@ -15313,7 +15247,7 @@
    "date": "2026-12-01",
    "at": "2026-12-01T09:35:33-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −275,27 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -15323,7 +15257,8 @@
     "LONG CPRT 1.501,56 $, hedef 32,35 $ (Açılış boşluk −%5,06, son 20 gün +%6,2, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço).",
     "SHORT VICR 1.501,56 $, hedef 146,58 $ (Açılış boşluk +%11,81, son 20 gün −%27,6, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık).",
     "SHORT HUT 1.501,56 $, hedef 59,01 $ (Açılış boşluk +%10,13, son 20 gün −%5,1, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık).",
-    "SHORT BE 1.501,56 $, hedef 205,05 $ (Açılış boşluk +%9,15, son 20 gün −%4,8, 200 günlük ortalamanın altında)."
+    "SHORT BE 1.501,56 $, hedef 205,05 $ (Açılış boşluk +%9,15, son 20 gün −%4,8, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu −275,27 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -15820,8 +15755,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 11.77,
-   "shortTermRealized": 81.73
+   "commissions": 13.66,
+   "shortTermRealized": -267.55
   }
  },
  "evalHistory": [
@@ -16089,17 +16024,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 6,
+   "closed": 9,
    "wins": 6,
-   "pl": 193.9,
+   "pl": -0.99,
    "best": 73.81,
-   "worst": 4.28,
-   "last": "2026-11-30"
+   "worst": -135.92,
+   "last": "2026-12-01"
   },
   "dayShort": {
-   "closed": 7,
+   "closed": 9,
    "wins": 4,
-   "pl": -112.17,
+   "pl": -266.56,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-01"
@@ -16109,7 +16044,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-01T15:45:45-05:00",
+  "asOf": "2026-12-01T15:55:50-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -16211,20 +16146,20 @@
   "daysElapsed": 3,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -9.4,
-  "spyReturnPct": 2.05,
-  "excessPct": -11.46,
+  "returnPct": -9.15,
+  "spyReturnPct": 1.93,
+  "excessPct": -11.08,
   "maxDrawdownPct": -16.83,
   "maxDrawdownAt": "2026-12-01T14:34:27-05:00",
-  "drawdownNowPct": -13.75,
+  "drawdownNowPct": -13.5,
   "trades": {
-   "closed": 13,
+   "closed": 18,
    "wins": 10,
-   "winRatePct": 76.9,
+   "winRatePct": 55.6,
    "avgWin": 37.06,
-   "avgLoss": -96.29,
-   "profitFactor": 1.28,
-   "realizedPL": 81.73
+   "avgLoss": -79.77,
+   "profitFactor": 0.58,
+   "realizedPL": -267.55
   },
   "monthly": [
    {
@@ -16235,9 +16170,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -9.49,
-    "spyPct": 1.06,
-    "excessPct": -10.55
+    "returnPct": -9.24,
+    "spyPct": 0.94,
+    "excessPct": -10.18
    }
   ],
   "uptime": {
@@ -16253,7 +16188,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -11.46,
+    "value": -11.08,
     "unit": "pct"
    },
    {
