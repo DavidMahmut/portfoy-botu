@@ -139,354 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 1427.68,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 4.8097,
-    "avgCost": 283.3416,
-    "costBasis": 1362.79,
-    "lastPrice": 275.06,
-    "lastPriceAt": "2026-12-02T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MDB/"
-    },
-    "marketValue": 1322.96,
-    "exposure": 1322.96,
-    "unrealized": -39.83,
-    "unrealizedPct": -2.92,
-    "openedAt": "2026-12-02",
-    "openedTs": "2026-12-02T09:35:00-05:00",
-    "lastAddDate": "2026-12-02",
-    "stopPrice": null,
-    "extremeSinceEntry": 283.20001220703125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): MDB (MongoDB, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%12,21, son 20 gün +%1,8, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.362,81 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 297.5087,
-    "exitDate": "2026-12-02",
-    "rank": 1,
-    "pick": {
-     "t": "MDB",
-     "n": "MongoDB, Inc.",
-     "ex": "Q",
-     "cap": 27.07,
-     "dv": 382.0,
-     "prevClose": 336.51,
-     "ref": 295.41,
-     "gap": -0.12214,
-     "mom": 0.0184,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.12214,
-     "headline": {
-      "title": "MongoDB’s ‘Unexpected Softness’ In New Customers Signals Wider Software Pressure, Citi Says",
-      "url": "https://stocktwits.com/news-articles/markets/equity/mongo-db-unexpected-softness-in-new-customers-signals-wider-software-pressure-citi-says/cN5TKx1R9pQ",
-      "publisher": "Stocktwits",
-      "at": "2026-12-02T12:14:34+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%12,21, son 20 gün +%1,8, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.15,
-    "lastBarTs": "2026-12-02T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 8.0814,
-    "avgCost": 168.6343,
-    "costBasis": 1362.8,
-    "lastPrice": 165.485,
-    "lastPriceAt": "2026-12-02T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/NTAP/"
-    },
-    "marketValue": 1337.35,
-    "exposure": 1337.35,
-    "unrealized": -25.45,
-    "unrealizedPct": -1.87,
-    "openedAt": "2026-12-02",
-    "openedTs": "2026-12-02T09:35:00-05:00",
-    "lastAddDate": "2026-12-02",
-    "stopPrice": null,
-    "extremeSinceEntry": 168.5500030517578,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): NTAP (NetApp, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,59, son 20 gün −%3,0, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.362,81 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 177.066,
-    "exitDate": "2026-12-02",
-    "rank": 2,
-    "pick": {
-     "t": "NTAP",
-     "n": "NetApp, Inc.",
-     "ex": "Q",
-     "cap": 35.3,
-     "dv": 339.6,
-     "prevClose": 179.79,
-     "ref": 167.95,
-     "gap": -0.06585,
-     "mom": -0.02953,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.06585,
-     "headline": {
-      "title": "NetApp Is Raising Prices to Fight Chip Costs, but Margins Are Still Shrinking",
-      "url": "https://www.barrons.com/articles/netapp-earnings-stock-price-fec89885?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "at": "2026-12-01T22:23:00+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%6,59, son 20 gün −%3,0, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.87,
-    "lastBarTs": "2026-12-02T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "M",
-    "name": "Macy's Inc",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 60.8362,
-    "avgCost": 22.4012,
-    "costBasis": 1362.8,
-    "lastPrice": 21.0199,
-    "lastPriceAt": "2026-12-02T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/M/"
-    },
-    "marketValue": 1278.77,
-    "exposure": 1278.77,
-    "unrealized": -84.03,
-    "unrealizedPct": -6.17,
-    "openedAt": "2026-12-02",
-    "openedTs": "2026-12-02T09:35:00-05:00",
-    "lastAddDate": "2026-12-02",
-    "stopPrice": null,
-    "extremeSinceEntry": 22.389999389648438,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): M (Macy's Inc). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,01, son 20 gün +%1,9, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.362,81 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 23.5213,
-    "exitDate": "2026-12-02",
-    "rank": 3,
-    "pick": {
-     "t": "M",
-     "n": "Macy's Inc",
-     "ex": "N",
-     "cap": 6.48,
-     "dv": 151.0,
-     "prevClose": 24.8,
-     "ref": 23.31,
-     "gap": -0.06008,
-     "mom": 0.01932,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06008,
-     "headline": {
-      "title": "Macy's (M) Reports Q3 Loss, Misses Revenue Estimates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/macys-m-reports-q3-loss-120502239.html",
-      "publisher": "Zacks",
-      "at": "2026-12-02T12:05:02+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%6,01, son 20 gün +%1,9, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.94,
-    "lastBarTs": "2026-12-02T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ARGX",
-    "name": "argenx SE",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 1.1922,
-    "avgCost": 1143.0482,
-    "costBasis": 1362.74,
-    "lastPrice": 1148.27,
-    "lastPriceAt": "2026-12-02T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ARGX/"
-    },
-    "marketValue": -1368.97,
-    "exposure": 1368.97,
-    "unrealized": -6.23,
-    "unrealizedPct": -0.46,
-    "openedAt": "2026-12-02",
-    "openedTs": "2026-12-02T09:35:00-05:00",
-    "lastAddDate": "2026-12-02",
-    "stopPrice": null,
-    "extremeSinceEntry": 1143.6199951171875,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): ARGX (argenx SE). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%13,69, son 20 gün +%12,8, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme. Büyüklük hesabın 0,50 katı (1.362,81 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 1085.8958,
-    "exitDate": "2026-12-02",
-    "rank": 2,
-    "pick": {
-     "t": "ARGX",
-     "n": "argenx SE",
-     "ex": "Q",
-     "cap": 62.05,
-     "dv": 346.4,
-     "prevClose": 986.64,
-     "ref": 1121.6899,
-     "gap": 0.13688,
-     "mom": 0.12763,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.13688,
-     "headline": {
-      "title": "Argenx hits record high after study meets main goal in neuromuscular disease",
-      "url": "https://finance.yahoo.com/healthcare/articles/argenx-hits-record-high-study-085408947.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-02T08:54:08+00:00"
-     },
-     "cat": "FDA onayı / başarılı deneme",
-     "kind": "hard",
-     "why": "Açılış boşluk +%13,69, son 20 gün +%12,8, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 68.45,
-    "lastBarTs": "2026-12-02T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "DCI",
-    "name": "Donaldson Company, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 14.6706,
-    "avgCost": 92.8935,
-    "costBasis": 1362.8,
-    "lastPrice": 90.01,
-    "lastPriceAt": "2026-12-02T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/DCI/"
-    },
-    "marketValue": -1320.5,
-    "exposure": 1320.5,
-    "unrealized": 42.3,
-    "unrealizedPct": 3.1,
-    "openedAt": "2026-12-02",
-    "openedTs": "2026-12-02T09:35:00-05:00",
-    "lastAddDate": "2026-12-02",
-    "stopPrice": null,
-    "extremeSinceEntry": 92.94000244140625,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): DCI (Donaldson Company, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%8,84, son 20 gün +%0,2, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.362,81 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 88.2488,
-    "exitDate": "2026-12-02",
-    "rank": 3,
-    "pick": {
-     "t": "DCI",
-     "n": "Donaldson Company, Inc.",
-     "ex": "N",
-     "cap": 9.9,
-     "dv": 58.4,
-     "prevClose": 85.54,
-     "ref": 93.1,
-     "gap": 0.08838,
-     "mom": 0.00246,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.08838,
-     "headline": {
-      "title": "Donaldson (DCI) Q1 Earnings and Revenues Top Estimates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/donaldson-dci-q1-earnings-revenues-111001107.html",
-      "publisher": "Zacks",
-      "at": "2026-12-02T11:10:01+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%8,84, son 20 gün +%0,2, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.03,
-    "lastBarTs": "2026-12-02T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -200.41,
+  "cash": 2669.37,
+  "positions": [],
+  "realizedPL": -321.57,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 32.2734,
-   "commission": 15.15,
-   "fees": 1.08,
+   "slippage": 35.5927,
+   "commission": 16.9,
+   "fees": 1.21,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3939.08,
-  "shortValue": 2689.47,
-  "positionsValue": 1249.61,
-  "totalValue": 2677.29,
-  "grossExposure": 6628.55,
-  "netExposure": 1249.61,
-  "leverage": 2.476,
-  "maintenanceReq": 331.44,
-  "marginBuffer": 2345.85,
-  "regTInitialReq": 662.85,
-  "regTExcess": 2014.44,
-  "buyingPower": 20144.35,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2669.37,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2669.37,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2669.37,
+  "buyingPower": 26693.7,
   "marginEligible": true,
-  "closeoutMovePct": 35.39,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -322.71,
-  "totalPLPct": -10.76,
-  "twrPct": -10.76,
-  "asOf": "2026-12-02T15:45:37-05:00",
-  "benchmarkPrice": 740.14,
-  "benchmarkValue": 3062.84,
-  "benchmarkTwrPct": 2.09
+  "totalPL": -330.63,
+  "totalPLPct": -11.02,
+  "twrPct": -11.02,
+  "asOf": "2026-12-02T15:55:43-05:00",
+  "benchmarkPrice": 739.27,
+  "benchmarkValue": 3059.24,
+  "benchmarkTwrPct": 1.97
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -501,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 668.2,
-   "at": "2026-12-02T15:45:00-05:00",
-   "ddPct": -12.04,
+   "price": 666.93,
+   "at": "2026-12-02T15:55:00-05:00",
+   "ddPct": -12.21,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -532,7 +221,7 @@
     "2026-12-02"
    ]
   },
-  "lastRunAt": "2026-12-02T15:45:37-05:00",
+  "lastRunAt": "2026-12-02T15:55:43-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-02",
@@ -2684,6 +2373,206 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261202-08",
+   "ts": "2026-12-02T15:55:43-05:00",
+   "date": "2026-12-02",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "MDB",
+   "name": "MDB",
+   "kind": "Hisse",
+   "shares": 4.8097,
+   "quotePrice": 272.6001,
+   "quoteAt": "2026-12-02T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 272.4638,
+   "value": 1310.47,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MDB/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MDB",
+     "url": "https://finance.yahoo.com/quote/MDB/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-02",
+   "by": "bot",
+   "realizedPL": -52.71,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261202-09",
+   "ts": "2026-12-02T15:55:43-05:00",
+   "date": "2026-12-02",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "NTAP",
+   "name": "NTAP",
+   "kind": "Hisse",
+   "shares": 8.0814,
+   "quotePrice": 167.41,
+   "quoteAt": "2026-12-02T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 167.3263,
+   "value": 1352.23,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/NTAP/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NTAP",
+     "url": "https://finance.yahoo.com/quote/NTAP/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-02",
+   "by": "bot",
+   "realizedPL": -10.96,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261202-10",
+   "ts": "2026-12-02T15:55:43-05:00",
+   "date": "2026-12-02",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "M",
+   "name": "M",
+   "kind": "Hisse",
+   "shares": 60.8362,
+   "quotePrice": 21.025,
+   "quoteAt": "2026-12-02T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 21.0145,
+   "value": 1278.44,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/M/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: M",
+     "url": "https://finance.yahoo.com/quote/M/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-02",
+   "by": "bot",
+   "realizedPL": -84.76,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261202-11",
+   "ts": "2026-12-02T15:55:43-05:00",
+   "date": "2026-12-02",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "ARGX",
+   "name": "ARGX",
+   "kind": "Hisse",
+   "shares": 1.1922,
+   "quotePrice": 1149.75,
+   "quoteAt": "2026-12-02T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 1150.3249,
+   "value": 1371.42,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ARGX/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ARGX",
+     "url": "https://finance.yahoo.com/quote/ARGX/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-02",
+   "by": "bot",
+   "realizedPL": -9.03,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261202-12",
+   "ts": "2026-12-02T15:55:43-05:00",
+   "date": "2026-12-02",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "DCI",
+   "name": "DCI",
+   "kind": "Hisse",
+   "shares": 14.6706,
+   "quotePrice": 90.35,
+   "quoteAt": "2026-12-02T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 90.3952,
+   "value": 1326.15,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/DCI/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: DCI",
+     "url": "https://finance.yahoo.com/quote/DCI/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-02",
+   "by": "bot",
+   "realizedPL": 36.3,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -2734,54 +2623,18 @@
   },
   {
    "date": "2026-12-02",
-   "at": "2026-12-02T15:45:37-05:00",
-   "totalValue": 2677.29,
-   "cash": 1427.68,
-   "positionsValue": 1249.61,
-   "plPct": -10.76,
-   "twrPct": -10.76,
+   "at": "2026-12-02T15:55:43-05:00",
+   "totalValue": 2669.37,
+   "cash": 2669.37,
+   "positionsValue": 0.0,
+   "plPct": -11.02,
+   "twrPct": -11.02,
    "netDeposits": 3000.0,
-   "leverage": 2.476,
-   "benchmarkPrice": 740.14,
-   "benchmarkValue": 3062.84,
-   "qqqPrice": 668.2,
-   "holdings": [
-    {
-     "ticker": "MDB",
-     "side": "long",
-     "value": 1322.96,
-     "u": -39.83,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "NTAP",
-     "side": "long",
-     "value": 1337.35,
-     "u": -25.45,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "M",
-     "side": "long",
-     "value": 1278.77,
-     "u": -84.03,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "ARGX",
-     "side": "short",
-     "value": -1368.97,
-     "u": -6.23,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "DCI",
-     "side": "short",
-     "value": -1320.5,
-     "u": 42.3,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 739.27,
+   "benchmarkValue": 3059.24,
+   "qqqPrice": 666.93,
+   "holdings": []
   }
  ],
  "checks": {
@@ -19075,6 +18928,82 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,48x, SPY +%0,15; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-02T15:50:42-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 739.92,
+    "spyChangePct": 0.12,
+    "qqqChangePct": -0.27,
+    "totalValue": 2686.63,
+    "benchmarkValue": 3061.95,
+    "leverage": 2.47,
+    "marginBuffer": 2354.8,
+    "positions": [
+     {
+      "ticker": "MDB",
+      "side": "long",
+      "price": 274.765,
+      "dayChangePct": -18.22,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NTAP",
+      "side": "long",
+      "price": 166.78,
+      "dayChangePct": -7.21,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "M",
+      "side": "long",
+      "price": 21.015,
+      "dayChangePct": -15.19,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ARGX",
+      "side": "short",
+      "price": 1146.79,
+      "dayChangePct": 16.22,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DCI",
+      "side": "short",
+      "price": 90.09,
+      "dayChangePct": 5.36,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,47x, SPY +%0,12; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-02T15:55:43-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 739.27,
+    "spyChangePct": 0.03,
+    "qqqChangePct": -0.46,
+    "totalValue": 2669.37,
+    "benchmarkValue": 3059.24,
+    "leverage": 0.0,
+    "marginBuffer": 2669.37,
+    "positions": [],
+    "actions": [
+     "MDB long kapatıldı (1.310,47 $)",
+     "NTAP long kapatıldı (1.352,23 $)",
+     "M long kapatıldı (1.278,44 $)",
+     "ARGX short kapatıldı (1.371,42 $)",
+     "DCI short kapatıldı (1.326,15 $)"
+    ]
    }
   ]
  },
@@ -20541,7 +20470,7 @@
    "date": "2026-12-02",
    "at": "2026-12-02T09:35:36-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −54,02 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -20551,7 +20480,8 @@
     "LONG M 1.362,81 $, hedef 23,52 $ (Açılış boşluk −%6,01, son 20 gün +%1,9, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço).",
     "SHORT GTLB 1.362,81 $, hedef 51,80 $ (Açılış boşluk +%22,71, son 20 gün −%8,8, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT ARGX 1.362,81 $, hedef 1.085,90 $ (Açılış boşluk +%13,69, son 20 gün +%12,8, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme).",
-    "SHORT DCI 1.362,81 $, hedef 88,25 $ (Açılış boşluk +%8,84, son 20 gün +%0,2, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço)."
+    "SHORT DCI 1.362,81 $, hedef 88,25 $ (Açılış boşluk +%8,84, son 20 gün +%0,2, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu −54,02 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -21063,8 +20993,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 16.23,
-   "shortTermRealized": -200.41
+   "commissions": 18.11,
+   "shortTermRealized": -321.57
   }
  },
  "evalHistory": [
@@ -21332,17 +21262,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 9,
+   "closed": 12,
    "wins": 6,
-   "pl": -0.99,
+   "pl": -149.42,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "dayShort": {
-   "closed": 10,
-   "wins": 5,
-   "pl": -199.42,
+   "closed": 12,
+   "wins": 6,
+   "pl": -172.15,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-02"
@@ -21352,7 +21282,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-02T15:45:37-05:00",
+  "asOf": "2026-12-02T15:55:43-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -21454,20 +21384,20 @@
   "daysElapsed": 4,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -10.76,
-  "spyReturnPct": 2.09,
-  "excessPct": -12.85,
+  "returnPct": -11.02,
+  "spyReturnPct": 1.97,
+  "excessPct": -13.0,
   "maxDrawdownPct": -16.83,
   "maxDrawdownAt": "2026-12-01T14:34:27-05:00",
-  "drawdownNowPct": -15.04,
+  "drawdownNowPct": -15.29,
   "trades": {
-   "closed": 19,
-   "wins": 11,
-   "winRatePct": 57.9,
-   "avgWin": 39.8,
-   "avgLoss": -79.77,
-   "profitFactor": 0.69,
-   "realizedPL": -200.41
+   "closed": 24,
+   "wins": 12,
+   "winRatePct": 50.0,
+   "avgWin": 39.5,
+   "avgLoss": -66.3,
+   "profitFactor": 0.6,
+   "realizedPL": -321.57
   },
   "monthly": [
    {
@@ -21478,9 +21408,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -10.85,
-    "spyPct": 1.11,
-    "excessPct": -11.96
+    "returnPct": -11.11,
+    "spyPct": 0.99,
+    "excessPct": -12.1
    }
   ],
   "uptime": {
@@ -21496,7 +21426,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -12.85,
+    "value": -13.0,
     "unit": "pct"
    },
    {
