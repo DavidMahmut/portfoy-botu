@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T17:11-05:00",
+ "asOf": "2026-12-02T17:41-05:00",
  "week": {
   "start": "2026-11-30",
   "end": "2026-12-04",
@@ -200,11 +200,11 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 104.844,
+   "price": 104.829,
    "prev": 104.72,
    "date": "2026-12-02",
-   "d1": 0.12,
-   "w1": 1.0,
+   "d1": 0.1,
+   "w1": 0.98,
    "chgUnit": "%",
    "spark": [
     102.91,
@@ -221,7 +221,7 @@
     104.01,
     104.39,
     104.72,
-    104.844
+    104.829
    ]
   },
   {
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 59247.5898,
+   "price": 59178.7109,
    "prev": 59621.582,
    "date": "2026-12-02",
-   "d1": -0.63,
-   "w1": -1.03,
+   "d1": -0.74,
+   "w1": -1.15,
    "chgUnit": "%",
    "spark": [
     62987.2656,
@@ -407,7 +407,7 @@
     59959.4844,
     59535.6602,
     59621.582,
-    59247.5898
+    59178.7109
    ]
   },
   {
@@ -417,11 +417,11 @@
    "unit": "",
    "dec": 4,
    "why": "Doların avroya karşı değeri.",
-   "price": 1.0841,
+   "price": 1.0844,
    "prev": 1.0883,
    "date": "2026-12-02",
-   "d1": -0.38,
-   "w1": -1.1,
+   "d1": -0.36,
+   "w1": -1.08,
    "chgUnit": "%",
    "spark": [
     1.1095,
@@ -438,7 +438,7 @@
     1.0972,
     1.0933,
     1.0883,
-    1.0841
+    1.0844
    ]
   },
   {
@@ -448,11 +448,11 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 50.8472,
+   "price": 50.8626,
    "prev": 50.8289,
    "date": "2026-12-02",
-   "d1": 0.04,
-   "w1": 0.36,
+   "d1": 0.07,
+   "w1": 0.39,
    "chgUnit": "%",
    "spark": [
     50.2539,
@@ -469,11 +469,11 @@
     50.7738,
     50.7932,
     50.8289,
-    50.8472
+    50.8626
    ]
   }
  ],
- "marketsAt": "2026-12-02T17:11-05:00",
+ "marketsAt": "2026-12-02T17:41-05:00",
  "econ": [
   {
    "at": "2026-11-30T09:45-05:00",
@@ -1070,7 +1070,7 @@
    ]
   }
  ],
- "econAt": "2026-12-02T17:11-05:00",
+ "econAt": "2026-12-02T17:41-05:00",
  "earnings": [
   {
    "t": "NTAP",
@@ -1161,17 +1161,6 @@
    "surprisePct": 5.96
   },
   {
-   "t": "CRM",
-   "name": "Salesforce, Inc.",
-   "capB": 158.1,
-   "day": "2026-12-02",
-   "when": "kapanıştan sonra",
-   "event": "Q3 2027 Earnings Announcement",
-   "epsEst": 3.45,
-   "epsActual": null,
-   "surprisePct": null
-  },
-  {
    "t": "BMO",
    "name": "Bank of Montreal",
    "capB": 113.2,
@@ -1181,17 +1170,6 @@
    "epsEst": 3.72,
    "epsActual": 3.74,
    "surprisePct": 0.64
-  },
-  {
-   "t": "SNOW",
-   "name": "Snowflake Inc.",
-   "capB": 105.7,
-   "day": "2026-12-02",
-   "when": "kapanıştan sonra",
-   "event": "Q3 2027 Earnings Announcement",
-   "epsEst": 0.6,
-   "epsActual": null,
-   "surprisePct": null
   },
   {
    "t": "TCOM",
@@ -1304,7 +1282,7 @@
    "surprisePct": null
   }
  ],
- "earningsAt": "2026-12-02T17:11-05:00",
+ "earningsAt": "2026-12-02T17:41-05:00",
  "ipos": [
   {
    "t": "AGXI",
@@ -1385,7 +1363,7 @@
    "sizeM": null
   }
  ],
- "iposAt": "2026-12-02T17:11-05:00",
+ "iposAt": "2026-12-02T17:41-05:00",
  "special": [],
  "errors": [],
  "source": {
