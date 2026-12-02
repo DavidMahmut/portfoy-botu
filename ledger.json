@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 2723.34,
+  "cash": 1427.68,
   "positions": [
    {
     "stopMode": "day",
@@ -151,16 +151,16 @@
     "shares": 4.8097,
     "avgCost": 283.3416,
     "costBasis": 1362.79,
-    "lastPrice": 285.511,
-    "lastPriceAt": "2026-12-02T09:55:00-05:00",
+    "lastPrice": 279.2,
+    "lastPriceAt": "2026-12-02T10:05:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:55 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:05 ET)",
      "url": "https://finance.yahoo.com/quote/MDB/"
     },
-    "marketValue": 1373.22,
-    "exposure": 1373.22,
-    "unrealized": 10.43,
-    "unrealizedPct": 0.77,
+    "marketValue": 1342.87,
+    "exposure": 1342.87,
+    "unrealized": -19.92,
+    "unrealizedPct": -1.46,
     "openedAt": "2026-12-02",
     "openedTs": "2026-12-02T09:35:00-05:00",
     "lastAddDate": "2026-12-02",
@@ -200,8 +200,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 68.66,
-    "lastBarTs": "2026-12-02T09:55:00-05:00"
+    "maintReq": 67.14,
+    "lastBarTs": "2026-12-02T10:05:00-05:00"
    },
    {
     "stopMode": "day",
@@ -213,16 +213,16 @@
     "shares": 8.0814,
     "avgCost": 168.6343,
     "costBasis": 1362.8,
-    "lastPrice": 172.99,
-    "lastPriceAt": "2026-12-02T09:55:00-05:00",
+    "lastPrice": 173.405,
+    "lastPriceAt": "2026-12-02T10:05:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:55 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:05 ET)",
      "url": "https://finance.yahoo.com/quote/NTAP/"
     },
-    "marketValue": 1398.0,
-    "exposure": 1398.0,
-    "unrealized": 35.2,
-    "unrealizedPct": 2.58,
+    "marketValue": 1401.36,
+    "exposure": 1401.36,
+    "unrealized": 38.56,
+    "unrealizedPct": 2.83,
     "openedAt": "2026-12-02",
     "openedTs": "2026-12-02T09:35:00-05:00",
     "lastAddDate": "2026-12-02",
@@ -262,8 +262,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 69.9,
-    "lastBarTs": "2026-12-02T09:55:00-05:00"
+    "maintReq": 70.07,
+    "lastBarTs": "2026-12-02T10:05:00-05:00"
    },
    {
     "stopMode": "day",
@@ -275,16 +275,16 @@
     "shares": 60.8362,
     "avgCost": 22.4012,
     "costBasis": 1362.8,
-    "lastPrice": 22.01,
-    "lastPriceAt": "2026-12-02T09:55:00-05:00",
+    "lastPrice": 21.515,
+    "lastPriceAt": "2026-12-02T10:05:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:55 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:05 ET)",
      "url": "https://finance.yahoo.com/quote/M/"
     },
-    "marketValue": 1339.0,
-    "exposure": 1339.0,
-    "unrealized": -23.8,
-    "unrealizedPct": -1.75,
+    "marketValue": 1308.89,
+    "exposure": 1308.89,
+    "unrealized": -53.91,
+    "unrealizedPct": -3.96,
     "openedAt": "2026-12-02",
     "openedTs": "2026-12-02T09:35:00-05:00",
     "lastAddDate": "2026-12-02",
@@ -324,70 +324,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 66.95,
-    "lastBarTs": "2026-12-02T09:55:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "GTLB",
-    "name": "GitLab Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 24.9951,
-    "avgCost": 54.5227,
-    "costBasis": 1362.8,
-    "lastPrice": 53.2775,
-    "lastPriceAt": "2026-12-02T09:55:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:55 ET)",
-     "url": "https://finance.yahoo.com/quote/GTLB/"
-    },
-    "marketValue": -1331.68,
-    "exposure": 1331.68,
-    "unrealized": 31.12,
-    "unrealizedPct": 2.28,
-    "openedAt": "2026-12-02",
-    "openedTs": "2026-12-02T09:35:00-05:00",
-    "lastAddDate": "2026-12-02",
-    "stopPrice": null,
-    "extremeSinceEntry": 54.54999923706055,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): GTLB (GitLab Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%22,71, son 20 gün −%8,8, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.362,81 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 51.7966,
-    "exitDate": "2026-12-02",
-    "rank": 1,
-    "pick": {
-     "t": "GTLB",
-     "n": "GitLab Inc.",
-     "ex": "Q",
-     "cap": 7.87,
-     "dv": 124.6,
-     "prevClose": 47.55,
-     "ref": 58.35,
-     "gap": 0.22713,
-     "mom": -0.08751,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.22713,
-     "headline": {
-      "title": "GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-stock-time-profit-taking-134749045.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-02T13:47:49+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%22,71, son 20 gün −%8,8, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.58,
-    "lastBarTs": "2026-12-02T09:55:00-05:00"
+    "maintReq": 65.44,
+    "lastBarTs": "2026-12-02T10:05:00-05:00"
    },
    {
     "stopMode": "day",
@@ -399,16 +337,16 @@
     "shares": 1.1922,
     "avgCost": 1143.0482,
     "costBasis": 1362.74,
-    "lastPrice": 1147.16,
-    "lastPriceAt": "2026-12-02T09:55:00-05:00",
+    "lastPrice": 1153.5875,
+    "lastPriceAt": "2026-12-02T10:05:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:55 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:05 ET)",
      "url": "https://finance.yahoo.com/quote/ARGX/"
     },
-    "marketValue": -1367.64,
-    "exposure": 1367.64,
-    "unrealized": -4.9,
-    "unrealizedPct": -0.36,
+    "marketValue": -1375.31,
+    "exposure": 1375.31,
+    "unrealized": -12.57,
+    "unrealizedPct": -0.92,
     "openedAt": "2026-12-02",
     "openedTs": "2026-12-02T09:35:00-05:00",
     "lastAddDate": "2026-12-02",
@@ -448,8 +386,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 68.38,
-    "lastBarTs": "2026-12-02T09:55:00-05:00"
+    "maintReq": 68.77,
+    "lastBarTs": "2026-12-02T10:05:00-05:00"
    },
    {
     "stopMode": "day",
@@ -461,16 +399,16 @@
     "shares": 14.6706,
     "avgCost": 92.8935,
     "costBasis": 1362.8,
-    "lastPrice": 89.39,
-    "lastPriceAt": "2026-12-02T09:55:00-05:00",
+    "lastPrice": 89.8,
+    "lastPriceAt": "2026-12-02T10:05:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:55 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:05 ET)",
      "url": "https://finance.yahoo.com/quote/DCI/"
     },
-    "marketValue": -1311.4,
-    "exposure": 1311.4,
-    "unrealized": 51.4,
-    "unrealizedPct": 3.77,
+    "marketValue": -1317.42,
+    "exposure": 1317.42,
+    "unrealized": 45.38,
+    "unrealizedPct": 3.33,
     "openedAt": "2026-12-02",
     "openedTs": "2026-12-02T09:35:00-05:00",
     "lastAddDate": "2026-12-02",
@@ -510,45 +448,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 65.57,
-    "lastBarTs": "2026-12-02T09:55:00-05:00"
+    "maintReq": 65.87,
+    "lastBarTs": "2026-12-02T10:05:00-05:00"
    }
   ],
-  "realizedPL": -267.55,
+  "realizedPL": -200.41,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 31.626,
-   "commission": 14.8,
+   "slippage": 32.2734,
+   "commission": 15.15,
    "fees": 1.08,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 4110.23,
-  "shortValue": 4010.73,
-  "positionsValue": 99.5,
-  "totalValue": 2822.84,
-  "grossExposure": 8120.95,
-  "netExposure": 99.5,
-  "leverage": 2.877,
-  "maintenanceReq": 406.04,
-  "marginBuffer": 2416.8,
-  "regTInitialReq": 812.1,
-  "regTExcess": 2010.74,
-  "buyingPower": 20107.45,
+  "longValue": 4053.11,
+  "shortValue": 2692.73,
+  "positionsValue": 1360.39,
+  "totalValue": 2788.07,
+  "grossExposure": 6745.84,
+  "netExposure": 1360.39,
+  "leverage": 2.42,
+  "maintenanceReq": 337.29,
+  "marginBuffer": 2450.78,
+  "regTInitialReq": 674.58,
+  "regTExcess": 2113.49,
+  "buyingPower": 21134.86,
   "marginEligible": true,
-  "closeoutMovePct": 29.76,
+  "closeoutMovePct": 36.33,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -177.16,
-  "totalPLPct": -5.91,
-  "twrPct": -5.91,
-  "asOf": "2026-12-02T09:57:28-05:00",
-  "benchmarkPrice": 741.08,
-  "benchmarkValue": 3066.75,
-  "benchmarkTwrPct": 2.22
+  "totalPL": -211.93,
+  "totalPLPct": -7.06,
+  "twrPct": -7.06,
+  "asOf": "2026-12-02T10:07:33-05:00",
+  "benchmarkPrice": 739.62,
+  "benchmarkValue": 3060.72,
+  "benchmarkTwrPct": 2.02
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -563,9 +501,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 669.25,
-   "at": "2026-12-02T09:55:00-05:00",
-   "ddPct": -11.9,
+   "price": 666.2,
+   "at": "2026-12-02T10:05:00-05:00",
+   "ddPct": -12.3,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -594,7 +532,7 @@
     "2026-12-02"
    ]
   },
-  "lastRunAt": "2026-12-02T09:57:28-05:00",
+  "lastRunAt": "2026-12-02T10:07:33-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-02",
@@ -2706,6 +2644,46 @@
    "runId": "2026-12-02",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261202-07",
+   "ts": "2026-12-02T10:07:33-05:00",
+   "date": "2026-12-02",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "GTLB",
+   "name": "GTLB",
+   "kind": "Hisse",
+   "shares": 24.9951,
+   "quotePrice": 51.7966,
+   "quoteAt": "2026-12-02T10:00:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 51.8225,
+   "value": 1295.31,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (10:00 ET)",
+    "url": "https://finance.yahoo.com/quote/GTLB/"
+   },
+   "reason": "Kâr hedefi: GTLB girişten %5 düştü (54,52 $ → 51,80 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: GTLB",
+     "url": "https://finance.yahoo.com/quote/GTLB/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-02",
+   "by": "bot",
+   "realizedPL": 67.14,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -2756,58 +2734,51 @@
   },
   {
    "date": "2026-12-02",
-   "at": "2026-12-02T09:57:28-05:00",
-   "totalValue": 2822.84,
-   "cash": 2723.34,
-   "positionsValue": 99.5,
-   "plPct": -5.91,
-   "twrPct": -5.91,
+   "at": "2026-12-02T10:07:33-05:00",
+   "totalValue": 2788.07,
+   "cash": 1427.68,
+   "positionsValue": 1360.39,
+   "plPct": -7.06,
+   "twrPct": -7.06,
    "netDeposits": 3000.0,
-   "leverage": 2.877,
-   "benchmarkPrice": 741.08,
-   "benchmarkValue": 3066.75,
-   "qqqPrice": 669.25,
+   "leverage": 2.42,
+   "benchmarkPrice": 739.62,
+   "benchmarkValue": 3060.72,
+   "qqqPrice": 666.2,
    "holdings": [
     {
      "ticker": "MDB",
      "side": "long",
-     "value": 1373.22,
-     "u": 10.43,
+     "value": 1342.87,
+     "u": -19.92,
      "play": "dayLong"
     },
     {
      "ticker": "NTAP",
      "side": "long",
-     "value": 1398.0,
-     "u": 35.2,
+     "value": 1401.36,
+     "u": 38.56,
      "play": "dayLong"
     },
     {
      "ticker": "M",
      "side": "long",
-     "value": 1339.0,
-     "u": -23.8,
+     "value": 1308.89,
+     "u": -53.91,
      "play": "dayLong"
-    },
-    {
-     "ticker": "GTLB",
-     "side": "short",
-     "value": -1331.68,
-     "u": 31.12,
-     "play": "dayShort"
     },
     {
      "ticker": "ARGX",
      "side": "short",
-     "value": -1367.64,
-     "u": -4.9,
+     "value": -1375.31,
+     "u": -12.57,
      "play": "dayShort"
     },
     {
      "ticker": "DCI",
      "side": "short",
-     "value": -1311.4,
-     "u": 51.4,
+     "value": -1317.42,
+     "u": 45.38,
      "play": "dayShort"
     }
    ]
@@ -15343,6 +15314,127 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,88x, SPY +%0,27; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-02T10:02:32-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 739.97,
+    "spyChangePct": 0.12,
+    "qqqChangePct": -0.5,
+    "totalValue": 2819.05,
+    "benchmarkValue": 3062.16,
+    "leverage": 2.862,
+    "marginBuffer": 2415.57,
+    "positions": [
+     {
+      "ticker": "MDB",
+      "side": "long",
+      "price": 282.41,
+      "dayChangePct": -15.95,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NTAP",
+      "side": "long",
+      "price": 172.205,
+      "dayChangePct": -4.19,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "M",
+      "side": "long",
+      "price": 21.905,
+      "dayChangePct": -11.6,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GTLB",
+      "side": "short",
+      "price": 51.9881,
+      "dayChangePct": 9.29,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ARGX",
+      "side": "short",
+      "price": 1150.0656,
+      "dayChangePct": 16.55,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DCI",
+      "side": "short",
+      "price": 89.725,
+      "dayChangePct": 4.93,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,86x, SPY +%0,12; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-02T10:07:33-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 739.62,
+    "spyChangePct": 0.08,
+    "qqqChangePct": -0.57,
+    "totalValue": 2788.07,
+    "benchmarkValue": 3060.72,
+    "leverage": 2.42,
+    "marginBuffer": 2450.78,
+    "positions": [
+     {
+      "ticker": "MDB",
+      "side": "long",
+      "price": 279.2,
+      "dayChangePct": -16.9,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NTAP",
+      "side": "long",
+      "price": 173.405,
+      "dayChangePct": -3.52,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "M",
+      "side": "long",
+      "price": 21.515,
+      "dayChangePct": -13.18,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ARGX",
+      "side": "short",
+      "price": 1153.5875,
+      "dayChangePct": 16.9,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DCI",
+      "side": "short",
+      "price": 89.8,
+      "dayChangePct": 5.02,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "GTLB short kapatıldı (1.295,31 $)"
+    ]
    }
   ]
  },
@@ -17331,8 +17423,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 15.88,
-   "shortTermRealized": -267.55
+   "commissions": 16.23,
+   "shortTermRealized": -200.41
   }
  },
  "evalHistory": [
@@ -17608,19 +17700,19 @@
    "last": "2026-12-01"
   },
   "dayShort": {
-   "closed": 9,
-   "wins": 4,
-   "pl": -266.56,
+   "closed": 10,
+   "wins": 5,
+   "pl": -199.42,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-02T09:57:28-05:00",
+  "asOf": "2026-12-02T10:07:33-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -17722,20 +17814,20 @@
   "daysElapsed": 4,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -5.91,
-  "spyReturnPct": 2.22,
-  "excessPct": -8.13,
+  "returnPct": -7.06,
+  "spyReturnPct": 2.02,
+  "excessPct": -9.09,
   "maxDrawdownPct": -16.83,
   "maxDrawdownAt": "2026-12-01T14:34:27-05:00",
-  "drawdownNowPct": -10.42,
+  "drawdownNowPct": -11.52,
   "trades": {
-   "closed": 18,
-   "wins": 10,
-   "winRatePct": 55.6,
-   "avgWin": 37.06,
+   "closed": 19,
+   "wins": 11,
+   "winRatePct": 57.9,
+   "avgWin": 39.8,
    "avgLoss": -79.77,
-   "profitFactor": 0.58,
-   "realizedPL": -267.55
+   "profitFactor": 0.69,
+   "realizedPL": -200.41
   },
   "monthly": [
    {
@@ -17746,9 +17838,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -6.0,
-    "spyPct": 1.23,
-    "excessPct": -7.23
+    "returnPct": -7.15,
+    "spyPct": 1.03,
+    "excessPct": -8.18
    }
   ],
   "uptime": {
@@ -17764,7 +17856,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -8.13,
+    "value": -9.09,
     "unit": "pct"
    },
    {
