@@ -172,7 +172,7 @@
   "totalPL": -330.63,
   "totalPLPct": -11.02,
   "twrPct": -11.02,
-  "asOf": "2026-12-02T16:05:49-05:00",
+  "asOf": "2026-12-03T09:30:30-05:00",
   "benchmarkPrice": 738.82,
   "benchmarkValue": 3057.4,
   "benchmarkTwrPct": 1.91
@@ -221,7 +221,7 @@
     "2026-12-02"
    ]
   },
-  "lastRunAt": "2026-12-02T16:05:49-05:00",
+  "lastRunAt": "2026-12-03T09:30:30-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-02",
@@ -19034,6 +19034,23 @@
     "positions": [],
     "actions": [],
     "note": "Normal: SPY −%0,03; işlem gerekmedi."
+   }
+  ],
+  "2026-12-03": [
+   {
+    "at": "2026-12-03T09:30:30-05:00",
+    "kind": "guard",
+    "status": "uyari",
+    "spyPrice": null,
+    "spyChangePct": null,
+    "qqqChangePct": -0.28,
+    "totalValue": 2669.37,
+    "benchmarkValue": 3057.4,
+    "leverage": 0.0,
+    "marginBuffer": 2669.37,
+    "positions": [],
+    "actions": [],
+    "note": "SPY: güncel veri alınamadı; SPY verisi alınamadı; bu çalışmada işlem yapılmadı"
    }
   ]
  },
