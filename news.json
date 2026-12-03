@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-03T15:11:09-05:00",
+ "asOf": "2026-12-03T15:25:51-05:00",
  "sections": [
   {
    "ticker": "VSXY",
    "name": "Victorias Secret & Co.",
    "role": "long",
-   "dayChangePct": -27.49,
+   "dayChangePct": null,
    "unrealizedPct": -9.24,
    "items": [
     {
@@ -54,8 +54,8 @@
    "ticker": "DXCM",
    "name": "DexCom, Inc.",
    "role": "long",
-   "dayChangePct": -15.23,
-   "unrealizedPct": 0.03,
+   "dayChangePct": -15.5,
+   "unrealizedPct": -0.29,
    "items": [
     {
      "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage — For Some.",
@@ -101,8 +101,8 @@
    "ticker": "AEO",
    "name": "American Eagle Outfitters, Inc.",
    "role": "long",
-   "dayChangePct": -2.55,
-   "unrealizedPct": -0.0,
+   "dayChangePct": -1.64,
+   "unrealizedPct": 0.93,
    "items": [
     {
      "title": "American Eagle shares fall 5% as flagship brand weakness overshadows earnings beat",
@@ -150,9 +150,20 @@
    "ticker": "LSCC",
    "name": "Lattice Semiconductor Corporation",
    "role": "short",
-   "dayChangePct": 17.9,
-   "unrealizedPct": -0.93,
+   "dayChangePct": 16.95,
+   "unrealizedPct": -0.12,
    "items": [
+    {
+     "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+     "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break …",
+     "publisher": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+     "at": "2026-12-03T15:11-05:00",
+     "tags": [
+      "Policy & politics",
+      "AI & chips"
+     ]
+    },
     {
      "title": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”",
      "summary": "Key TakeawaysLattice Semiconductor jumped 16% on an NSA encryption warning that also lifted Quantinuum, IonQ and Netskope and sank Strategy. Lattice already sells chips built to the NSA’s own post-quantum standard, which a forced encryption upgrade needs.",
@@ -184,16 +195,6 @@
      "tags": [
       "Earnings"
      ]
-    },
-    {
-     "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
-     "summary": "When a stock breaks out above the 200-day simple moving average, good things could be on the horizon. How should investors react?",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-just-overtook-133002960.html",
-     "at": "2026-12-02T08:30-05:00",
-     "tags": [
-      "AI & chips"
-     ]
     }
    ]
   },
@@ -201,8 +202,8 @@
    "ticker": "NTSK",
    "name": "Netskope, Inc.",
    "role": "short",
-   "dayChangePct": 28.99,
-   "unrealizedPct": -4.51,
+   "dayChangePct": 29.2,
+   "unrealizedPct": -4.69,
    "items": [
     {
      "title": "Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns “Do Not Ignore This”",
@@ -249,8 +250,8 @@
    "ticker": "NET",
    "name": "Cloudflare, Inc.",
    "role": "short",
-   "dayChangePct": 15.27,
-   "unrealizedPct": -1.39,
+   "dayChangePct": 14.99,
+   "unrealizedPct": -1.14,
    "items": [
     {
      "title": "Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption",
@@ -272,6 +273,16 @@
      "tags": []
     },
     {
+     "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
+     "summary": "Bitcoin fell almost $10,000 last night after the NSA to Elon Musk fudded Bitcoin",
+     "publisher": "Moby",
+     "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+     "at": "2026-12-03T14:34-05:00",
+     "tags": [
+      "Corporate"
+     ]
+    },
+    {
      "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
      "summary": "Cloudflare’s CEO says he was briefed on something big, but won’t say what.",
      "publisher": "TheStreet",
@@ -281,14 +292,6 @@
       "Policy & politics",
       "Corporate"
      ]
-    },
-    {
-     "title": "Cloudflare and Cyber Stocks Could Win Big From Their Own Encryption Warnings",
-     "summary": "Cloudflare stock, CrowdStrike, Palo Alto and other cybersecurity companies surge after a warning by the NSA over encryption standards.",
-     "publisher": "Barrons.com",
-     "url": "https://www.barrons.com/articles/cloudflare-stock-price-crowdstrike-palo-alto-b10d8d6e?siteid=yhoof2&yptr=yahoo",
-     "at": "2026-12-03T14:01-05:00",
-     "tags": []
     }
    ]
   },
@@ -417,6 +420,14 @@
    "unrealizedPct": null,
    "items": [
     {
+     "title": "Cloudflare and Cyber Stocks Could Win Big From Their Own Encryption Warnings",
+     "summary": "Cloudflare stock, CrowdStrike, Palo Alto and other cybersecurity companies surge after a warning by the NSA over encryption standards.",
+     "publisher": "Barrons.com",
+     "url": "https://www.barrons.com/articles/cloudflare-stock-price-crowdstrike-palo-alto-b10d8d6e?siteid=yhoof2&yptr=yahoo",
+     "at": "2026-12-03T14:01-05:00",
+     "tags": []
+    },
+    {
      "title": "Investors Are Betting AI Will Make Cybersecurity Obsolete—and Overpaying for the Fix",
      "summary": "Bitcoin is down, but gold, cybersecurity, and AI stocks are climbing. Valuations suggest investors should proceed with.",
      "publisher": "Barrons.com",
@@ -441,16 +452,6 @@
      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
      "at": "2026-12-03T13:15-05:00",
      "tags": []
-    },
-    {
-     "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
-     "summary": "It's a stock picker's market and investors are on the hunt for winners after U.S. government warnings about encryption risks.",
-     "publisher": "Barrons.com",
-     "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo",
-     "at": "2026-12-03T13:12-05:00",
-     "tags": [
-      "Policy & politics"
-     ]
     }
    ]
   },
@@ -677,7 +678,7 @@
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-03T15:11:09-05:00",
+  "asOf": "2026-12-03T15:25:51-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -687,6 +688,49 @@
    "Tüm yazılar": 25
   },
   "market": [
+   {
+    "title": "Sector rally lifts SEALSQ by 25%",
+    "url": "https://seekingalpha.com/news/4679287-sector-rally-lifts-sealsq-by-25",
+    "at": "2026-12-03T15:23-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Nebius Group climbs 11%, renewing its recent rebound",
+    "url": "https://seekingalpha.com/news/4679285-nebius-group-climbs-11-renewing-its-recent-rebound",
+    "at": "2026-12-03T15:15-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "My 2 Long-Distance Personal Encounters With Warren Buffett",
+    "url": "https://seekingalpha.com/article/4974599-my-two-long-distance-personal-encounters-with-warren-buffett",
+    "at": "2026-12-03T15:12-05:00",
+    "kind": "analysis",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Waste Management, Inc. (WM) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript",
+    "url": "https://seekingalpha.com/article/4974609-waste-management-inc-wm-presents-at-goldman-sachs-industrials-and-materials-conference-2026",
+    "at": "2026-12-03T15:11-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "WM",
+     "WAST:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "Cisco Systems renews upswing with 8% gain",
+    "url": "https://seekingalpha.com/news/4679284-cisco-systems-renews-upswing-with-8-gain",
+    "at": "2026-12-03T15:10-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
    {
     "title": "Sandisk advances 11% as volatile trading continues",
     "url": "https://seekingalpha.com/news/4679283-sandisk-advances-11-as-volatile-trading-continues",
@@ -783,30 +827,6 @@
     "author": null
    },
    {
-    "title": "Quantum eMotion advances 35% as sector continues recent surge",
-    "url": "https://seekingalpha.com/news/4679280-quantum-emotion-advances-35-as-sector-continues-recent-surge",
-    "at": "2026-12-03T14:58-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Cleveland-Cliffs upgraded to Buy at Jefferies on steel strength",
-    "url": "https://seekingalpha.com/news/4679276-cleveland-cliffs-upgraded-to-buy-at-jefferies-on-steel-strength",
-    "at": "2026-12-03T14:57-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "CoreWeave cuts interest rate on $4.3B loan offering amid strong demand: report",
-    "url": "https://seekingalpha.com/news/4679281-coreweave-cuts-interest-rate-on-4_3b-loan-offering-amid-strong-demand-report",
-    "at": "2026-12-03T14:56-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "EWY: An Appealing Alternative For A Semiconductor Recovery",
     "url": "https://seekingalpha.com/article/4974594-ewy-an-appealing-alternative-for-semiconductor-recovery",
     "at": "2026-12-03T14:50-05:00",
@@ -845,26 +865,6 @@
      "ARDEX",
      "ARIDX",
      "ARZDX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Dropbox, Inc. (DBX) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
-    "url": "https://seekingalpha.com/article/4974562-dropbox-inc-dbx-presents-at-30th-annual-ubs-global-technology-and-ai-conference-transcript",
-    "at": "2026-12-03T14:21-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "DBX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Stanley Black & Decker, Inc. (SWK) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript",
-    "url": "https://seekingalpha.com/article/4974591-stanley-black-and-decker-inc-swk-presents-at-goldman-sachs-industrials-and-materials",
-    "at": "2026-12-03T14:21-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SWK"
     ],
     "author": null
    }
@@ -1144,28 +1144,28 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-03T15:11:09-05:00"
+  "lastGood": "2026-12-03T15:25:51-05:00"
  },
  "digest": {
   "date": "2026-12-03",
   "title": "Daily brief — Thursday, December 3, 2026",
-  "generatedAt": "2026-12-03T15:11-05:00",
+  "generatedAt": "2026-12-03T15:25-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 +0.02%, Nasdaq 100 +0.96%, Dow -0.20%, Russell 2000 -0.17%. VIX 19.0; 10-yr yield 5.06% (-1 bp); WTI $84.35 (-3.03%); gold $3,782 (+2.77%). Tech led the market."
+    "text": "S&P 500 -0.03%, Nasdaq 100 +0.89%, Dow -0.28%, Russell 2000 -0.18%. VIX 18.7; 10-yr yield 5.08% (-0 bp); WTI $84.35 (-3.03%); gold $3,780 (+2.73%). Tech led the market."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $738.99) is 0.7% above its 200-day average ($734.17). Basket rule: the momentum basket stays invested."
+    "text": "The S&P 500 (SPY $738.65) is 0.6% above its 200-day average ($734.17). Basket rule: the momentum basket stays invested."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,453.08 (-8.10% vs the previous close); cash $2,667.15; 6 positions, leverage 3.25x. Best holding today: NTSK +28.99%; weakest: VSXY -27.49%."
+    "text": "Net value $2,473.10 (-7.35% vs the previous close); cash $2,667.15; 6 positions, leverage 3.22x. Best holding today: NTSK +29.20%; weakest: DXCM -15.50%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Earnings (15), AI & chips (14), Policy & politics (11), Corporate (10)."
+    "text": "AI & chips (15), Earnings (15), Policy & politics (11), Corporate (11)."
    },
    {
     "head": "Upcoming earnings (next 3 weeks)",
@@ -1218,24 +1218,24 @@
   "movers": [
    {
     "ticker": "NTSK",
-    "changePct": 28.99,
+    "changePct": 29.2,
     "title": "Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns “Do Not Ignore This”",
     "url": "https://www.tikr.com/blog/okta-soars-15-as-big-tech-urges-post-quantum-switch-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-4v5wqg3f",
     "publisher": "TIKR"
    },
    {
-    "ticker": "VSXY",
-    "changePct": -27.49,
-    "title": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
-    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-    "publisher": "Investor's Business Daily"
+    "ticker": "LSCC",
+    "changePct": 16.95,
+    "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+    "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+    "publisher": "Yahoo Finance Video"
    },
    {
-    "ticker": "LSCC",
-    "changePct": 17.9,
-    "title": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”",
-    "url": "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-j6vq4j63",
-    "publisher": "TIKR"
+    "ticker": "DXCM",
+    "changePct": -15.5,
+    "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage — For Some.",
+    "url": "https://www.investors.com/news/technology/abbott-stock-dexcom-stock-cgm-medicare-type-2-diabetes/?src=A00220&yptr=yahoo",
+    "publisher": "Investor's Business Daily"
    }
   ],
   "note": "Generated automatically from market data, the bot's ledger and the headline feeds (rule-based, no AI). Not investment advice."
