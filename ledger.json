@@ -139,406 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2667.15,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "VSXY",
-    "name": "Victorias Secret & Co.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 17.2889,
-    "avgCost": 77.1986,
-    "costBasis": 1334.68,
-    "lastPrice": 69.3099,
-    "lastPriceAt": "2026-12-03T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/VSXY/"
-    },
-    "marketValue": 1198.29,
-    "exposure": 1198.29,
-    "unrealized": -136.39,
-    "unrealizedPct": -10.22,
-    "openedAt": "2026-12-03",
-    "openedTs": "2026-12-03T09:35:00-05:00",
-    "lastAddDate": "2026-12-03",
-    "stopPrice": null,
-    "extremeSinceEntry": 77.16000366210938,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): VSXY (Victorias Secret & Co.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%18,77, son 20 gün −%3,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.334,68 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 81.0585,
-    "exitDate": "2026-12-03",
-    "rank": 1,
-    "pick": {
-     "t": "VSXY",
-     "n": "Victorias Secret & Co.",
-     "ex": "N",
-     "cap": 7.7,
-     "dv": 148.7,
-     "prevClose": 96.64,
-     "ref": 78.505,
-     "gap": -0.18766,
-     "mom": -0.03869,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.18766,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%18,77, son 20 gün −%3,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.91,
-    "lastBarTs": "2026-12-03T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "DXCM",
-    "name": "DexCom, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 18.51,
-    "avgCost": 72.106,
-    "costBasis": 1334.68,
-    "lastPrice": 71.51,
-    "lastPriceAt": "2026-12-03T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/DXCM/"
-    },
-    "marketValue": 1323.65,
-    "exposure": 1323.65,
-    "unrealized": -11.03,
-    "unrealizedPct": -0.83,
-    "openedAt": "2026-12-03",
-    "openedTs": "2026-12-03T09:35:00-05:00",
-    "lastAddDate": "2026-12-03",
-    "stopPrice": null,
-    "extremeSinceEntry": 72.06999969482422,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): DXCM (DexCom, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%14,20, son 20 gün +%2,6, 200 günlük ortalamanın üstünde; haber: Ürün sorunu / veri ihlali. Büyüklük hesabın 0,50 katı (1.334,68 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 75.7113,
-    "exitDate": "2026-12-03",
-    "rank": 2,
-    "pick": {
-     "t": "DXCM",
-     "n": "DexCom, Inc.",
-     "ex": "Q",
-     "cap": 31.73,
-     "dv": 321.4,
-     "prevClose": 85.12,
-     "ref": 73.03,
-     "gap": -0.14203,
-     "mom": 0.02591,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.14203,
-     "headline": {
-      "title": "DexCom (DXCM) Stock Still Looks Undervalued On Its 39% Five Year Decline",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dexcom-dxcm-stock-still-looks-071425616.html",
-      "publisher": "Simply Wall St.",
-      "at": "2026-12-02T07:14:25+00:00"
-     },
-     "cat": "Ürün sorunu / veri ihlali",
-     "kind": "soft",
-     "why": "Açılış boşluk −%14,20, son 20 gün +%2,6, 200 günlük ortalamanın üstünde; haber: Ürün sorunu / veri ihlali",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.18,
-    "lastBarTs": "2026-12-03T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AEO",
-    "name": "American Eagle Outfitters, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 65.1854,
-    "avgCost": 20.4752,
-    "costBasis": 1334.68,
-    "lastPrice": 20.355,
-    "lastPriceAt": "2026-12-03T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AEO/"
-    },
-    "marketValue": 1326.85,
-    "exposure": 1326.85,
-    "unrealized": -7.83,
-    "unrealizedPct": -0.59,
-    "openedAt": "2026-12-03",
-    "openedTs": "2026-12-03T09:35:00-05:00",
-    "lastAddDate": "2026-12-03",
-    "stopPrice": null,
-    "extremeSinceEntry": 20.46500015258789,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): AEO (American Eagle Outfitters, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,24, son 20 gün +%7,5, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.334,68 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 21.499,
-    "exitDate": "2026-12-03",
-    "rank": 3,
-    "pick": {
-     "t": "AEO",
-     "n": "American Eagle Outfitters, Inc.",
-     "ex": "N",
-     "cap": 3.52,
-     "dv": 98.0,
-     "prevClose": 21.01,
-     "ref": 19.7,
-     "gap": -0.06235,
-     "mom": 0.07523,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06235,
-     "headline": {
-      "title": "AEO Stock Slumps 9% Overnight After Q3 Miss: American Eagle Bets On Aerie And Offline To Drive Holiday Sales",
-      "url": "https://stocktwits.com/news-articles/markets/equity/aeo-stock-slumps-overnight-after-q3-miss-american-eagle-bets-on-aerie-and-offline-to-drive-holiday-sales/cN55KbPR9ql",
-      "publisher": "Stocktwits",
-      "at": "2026-12-03T07:13:12+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%6,24, son 20 gün +%7,5, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.34,
-    "lastBarTs": "2026-12-03T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "LSCC",
-    "name": "Lattice Semiconductor Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 9.3715,
-    "avgCost": 142.4188,
-    "costBasis": 1334.68,
-    "lastPrice": 144.438,
-    "lastPriceAt": "2026-12-03T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/LSCC/"
-    },
-    "marketValue": -1353.6,
-    "exposure": 1353.6,
-    "unrealized": -18.92,
-    "unrealizedPct": -1.42,
-    "openedAt": "2026-12-03",
-    "openedTs": "2026-12-03T09:35:00-05:00",
-    "lastAddDate": "2026-12-03",
-    "stopPrice": null,
-    "extremeSinceEntry": 142.49000549316406,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): LSCC (Lattice Semiconductor Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%13,49, son 20 gün +%15,1, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.334,68 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 135.2979,
-    "exitDate": "2026-12-03",
-    "rank": 1,
-    "pick": {
-     "t": "LSCC",
-     "n": "Lattice Semiconductor Corporation",
-     "ex": "Q",
-     "cap": 17.34,
-     "dv": 318.7,
-     "prevClose": 121.89,
-     "ref": 138.33,
-     "gap": 0.13488,
-     "mom": 0.15077,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.13488,
-     "headline": {
-      "title": "Lattice Semiconductor Stock After Earnings Beat And AMI Deal",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stock-earnings-beat-031222424.html",
-      "publisher": "Simply Wall St.",
-      "at": "2026-12-02T03:12:22+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%13,49, son 20 gün +%15,1, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 67.68,
-    "lastBarTs": "2026-12-03T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "NTSK",
-    "name": "Netskope, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 38.1856,
-    "avgCost": 34.9525,
-    "costBasis": 1334.68,
-    "lastPrice": 36.77,
-    "lastPriceAt": "2026-12-03T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/NTSK/"
-    },
-    "marketValue": -1404.08,
-    "exposure": 1404.08,
-    "unrealized": -69.4,
-    "unrealizedPct": -5.2,
-    "openedAt": "2026-12-03",
-    "openedTs": "2026-12-03T09:35:00-05:00",
-    "lastAddDate": "2026-12-03",
-    "stopPrice": null,
-    "extremeSinceEntry": 34.970001220703125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): NTSK (Netskope, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%11,38, son 20 gün +%29,5, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.334,68 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 33.2049,
-    "exitDate": "2026-12-03",
-    "rank": 2,
-    "pick": {
-     "t": "NTSK",
-     "n": "Netskope, Inc.",
-     "ex": "Q",
-     "cap": 7.57,
-     "dv": 157.7,
-     "prevClose": 28.29,
-     "ref": 31.51,
-     "gap": 0.11382,
-     "mom": 0.29533,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.11382,
-     "headline": {
-      "title": "Netskope (NTSK) Shares Jumped, What Is Behind The Latest Attention?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-shares-jumped-behind-121312887.html",
-      "publisher": "Simply Wall St.",
-      "at": "2026-12-03T12:13:12+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%11,38, son 20 gün +%29,5, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 70.2,
-    "lastBarTs": "2026-12-03T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "NET",
-    "name": "Cloudflare, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 3.5576,
-    "avgCost": 375.1623,
-    "costBasis": 1334.68,
-    "lastPrice": 375.55,
-    "lastPriceAt": "2026-12-03T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/NET/"
-    },
-    "marketValue": -1336.06,
-    "exposure": 1336.06,
-    "unrealized": -1.38,
-    "unrealizedPct": -0.1,
-    "openedAt": "2026-12-03",
-    "openedTs": "2026-12-03T09:35:00-05:00",
-    "lastAddDate": "2026-12-03",
-    "stopPrice": null,
-    "extremeSinceEntry": 375.3500061035156,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): NET (Cloudflare, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%11,37, son 20 gün +%20,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.334,68 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 356.4042,
-    "exitDate": "2026-12-03",
-    "rank": 3,
-    "pick": {
-     "t": "NET",
-     "n": "Cloudflare, Inc.",
-     "ex": "N",
-     "cap": 107.22,
-     "dv": 1272.1,
-     "prevClose": 329.8,
-     "ref": 367.3,
-     "gap": 0.11371,
-     "mom": 0.20532,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.11371,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%11,37, son 20 gün +%20,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.8,
-    "lastBarTs": "2026-12-03T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -321.57,
+  "cash": 2429.03,
+  "positions": [],
+  "realizedPL": -559.71,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 39.5947,
-   "commission": 19.0,
-   "fees": 1.33,
+   "slippage": 43.5597,
+   "commission": 21.1,
+   "fees": 1.46,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3848.79,
-  "shortValue": 4093.74,
-  "positionsValue": -244.95,
-  "totalValue": 2422.2,
-  "grossExposure": 7942.53,
-  "netExposure": -244.95,
-  "leverage": 3.279,
-  "maintenanceReq": 397.11,
-  "marginBuffer": 2025.09,
-  "regTInitialReq": 794.25,
-  "regTExcess": 1627.95,
-  "buyingPower": 16279.47,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2429.03,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2429.03,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2429.03,
+  "buyingPower": 24290.3,
   "marginEligible": true,
-  "closeoutMovePct": 25.5,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -577.8,
-  "totalPLPct": -19.26,
-  "twrPct": -19.26,
-  "asOf": "2026-12-03T15:45:44-05:00",
-  "benchmarkPrice": 738.62,
-  "benchmarkValue": 3056.57,
-  "benchmarkTwrPct": 1.89
+  "totalPL": -570.97,
+  "totalPLPct": -19.03,
+  "twrPct": -19.03,
+  "asOf": "2026-12-03T15:55:48-05:00",
+  "benchmarkPrice": 738.88,
+  "benchmarkValue": 3057.65,
+  "benchmarkTwrPct": 1.92
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -553,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 671.49,
-   "at": "2026-12-03T15:45:00-05:00",
-   "ddPct": -11.61,
+   "price": 671.42,
+   "at": "2026-12-03T15:55:00-05:00",
+   "ddPct": -11.62,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -585,7 +222,7 @@
     "2026-12-03"
    ]
   },
-  "lastRunAt": "2026-12-03T15:45:44-05:00",
+  "lastRunAt": "2026-12-03T15:55:48-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-03",
@@ -3167,6 +2804,246 @@
    "runId": "2026-12-03",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261203-07",
+   "ts": "2026-12-03T15:55:48-05:00",
+   "date": "2026-12-03",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "VSXY",
+   "name": "VSXY",
+   "kind": "Hisse",
+   "shares": 17.2889,
+   "quotePrice": 69.5393,
+   "quoteAt": "2026-12-03T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 69.5045,
+   "value": 1201.66,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/VSXY/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: VSXY",
+     "url": "https://finance.yahoo.com/quote/VSXY/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-03",
+   "by": "bot",
+   "realizedPL": -133.41,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261203-08",
+   "ts": "2026-12-03T15:55:48-05:00",
+   "date": "2026-12-03",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "DXCM",
+   "name": "DXCM",
+   "kind": "Hisse",
+   "shares": 18.51,
+   "quotePrice": 71.105,
+   "quoteAt": "2026-12-03T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 71.0695,
+   "value": 1315.5,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/DXCM/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: DXCM",
+     "url": "https://finance.yahoo.com/quote/DXCM/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-03",
+   "by": "bot",
+   "realizedPL": -19.58,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261203-09",
+   "ts": "2026-12-03T15:55:48-05:00",
+   "date": "2026-12-03",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "AEO",
+   "name": "AEO",
+   "kind": "Hisse",
+   "shares": 65.1854,
+   "quotePrice": 20.46,
+   "quoteAt": "2026-12-03T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 20.4498,
+   "value": 1333.03,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AEO/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AEO",
+     "url": "https://finance.yahoo.com/quote/AEO/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-03",
+   "by": "bot",
+   "realizedPL": -2.06,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261203-10",
+   "ts": "2026-12-03T15:55:48-05:00",
+   "date": "2026-12-03",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "LSCC",
+   "name": "LSCC",
+   "kind": "Hisse",
+   "shares": 9.3715,
+   "quotePrice": 143.72,
+   "quoteAt": "2026-12-03T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 143.7919,
+   "value": 1347.55,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/LSCC/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: LSCC",
+     "url": "https://finance.yahoo.com/quote/LSCC/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-03",
+   "by": "bot",
+   "realizedPL": -13.22,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261203-11",
+   "ts": "2026-12-03T15:55:48-05:00",
+   "date": "2026-12-03",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "NTSK",
+   "name": "NTSK",
+   "kind": "Hisse",
+   "shares": 38.1856,
+   "quotePrice": 36.855,
+   "quoteAt": "2026-12-03T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 36.8734,
+   "value": 1408.03,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/NTSK/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NTSK",
+     "url": "https://finance.yahoo.com/quote/NTSK/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-03",
+   "by": "bot",
+   "realizedPL": -73.7,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261203-12",
+   "ts": "2026-12-03T15:55:48-05:00",
+   "date": "2026-12-03",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "NET",
+   "name": "Cloudflare",
+   "kind": "Hisse",
+   "shares": 3.5576,
+   "quotePrice": 373.8,
+   "quoteAt": "2026-12-03T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 373.9869,
+   "value": 1330.5,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/NET/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NET",
+     "url": "https://finance.yahoo.com/quote/NET/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-03",
+   "by": "bot",
+   "realizedPL": 3.83,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -3232,61 +3109,18 @@
   },
   {
    "date": "2026-12-03",
-   "at": "2026-12-03T15:45:44-05:00",
-   "totalValue": 2422.2,
-   "cash": 2667.15,
-   "positionsValue": -244.95,
-   "plPct": -19.26,
-   "twrPct": -19.26,
+   "at": "2026-12-03T15:55:48-05:00",
+   "totalValue": 2429.03,
+   "cash": 2429.03,
+   "positionsValue": 0.0,
+   "plPct": -19.03,
+   "twrPct": -19.03,
    "netDeposits": 3000.0,
-   "leverage": 3.279,
-   "benchmarkPrice": 738.62,
-   "benchmarkValue": 3056.57,
-   "qqqPrice": 671.49,
-   "holdings": [
-    {
-     "ticker": "VSXY",
-     "side": "long",
-     "value": 1198.29,
-     "u": -136.39,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "DXCM",
-     "side": "long",
-     "value": 1323.65,
-     "u": -11.03,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "AEO",
-     "side": "long",
-     "value": 1326.85,
-     "u": -7.83,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "LSCC",
-     "side": "short",
-     "value": -1353.6,
-     "u": -18.92,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "NTSK",
-     "side": "short",
-     "value": -1404.08,
-     "u": -69.4,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "NET",
-     "side": "short",
-     "value": -1336.06,
-     "u": -1.38,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 738.88,
+   "benchmarkValue": 3057.65,
+   "qqqPrice": 671.42,
+   "holdings": []
   }
  ],
  "checks": {
@@ -24317,6 +24151,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,28x, SPY −%0,03; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-03T15:50:47-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 738.17,
+    "spyChangePct": -0.09,
+    "qqqChangePct": 0.65,
+    "totalValue": 2422.54,
+    "benchmarkValue": 3054.71,
+    "leverage": 3.265,
+    "marginBuffer": 2027.11,
+    "positions": [
+     {
+      "ticker": "VSXY",
+      "side": "long",
+      "price": 68.8,
+      "dayChangePct": -28.8,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DXCM",
+      "side": "long",
+      "price": 71.31,
+      "dayChangePct": -16.19,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AEO",
+      "side": "long",
+      "price": 20.29,
+      "dayChangePct": -3.43,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LSCC",
+      "side": "short",
+      "price": 143.75,
+      "dayChangePct": 17.91,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NTSK",
+      "side": "short",
+      "price": 36.655,
+      "dayChangePct": 29.43,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NET",
+      "side": "short",
+      "price": 373.79,
+      "dayChangePct": 13.28,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,27x, SPY −%0,09; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-03T15:55:48-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 738.88,
+    "spyChangePct": 0.0,
+    "qqqChangePct": 0.77,
+    "totalValue": 2429.03,
+    "benchmarkValue": 3057.65,
+    "leverage": 0.0,
+    "marginBuffer": 2429.03,
+    "positions": [],
+    "actions": [
+     "VSXY long kapatıldı (1.201,66 $)",
+     "DXCM long kapatıldı (1.315,50 $)",
+     "AEO long kapatıldı (1.333,03 $)",
+     "LSCC short kapatıldı (1.347,55 $)",
+     "NTSK short kapatıldı (1.408,03 $)",
+     "NET short kapatıldı (1.330,50 $)"
+    ]
    }
   ]
  },
@@ -26297,7 +26216,7 @@
    "date": "2026-12-03",
    "at": "2026-12-03T09:35:35-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −238,14 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -26307,7 +26226,8 @@
     "LONG AEO 1.334,68 $, hedef 21,50 $ (Açılış boşluk −%6,24, son 20 gün +%7,5, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço).",
     "SHORT LSCC 1.334,68 $, hedef 135,30 $ (Açılış boşluk +%13,49, son 20 gün +%15,1, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT NTSK 1.334,68 $, hedef 33,20 $ (Açılış boşluk +%11,38, son 20 gün +%29,5, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
-    "SHORT NET 1.334,68 $, hedef 356,40 $ (Açılış boşluk +%11,37, son 20 gün +%20,5, 200 günlük ortalamanın üstünde)."
+    "SHORT NET 1.334,68 $, hedef 356,40 $ (Açılış boşluk +%11,37, son 20 gün +%20,5, 200 günlük ortalamanın üstünde).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −238,14 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -26814,8 +26734,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 20.33,
-   "shortTermRealized": -321.57
+   "commissions": 22.56,
+   "shortTermRealized": -559.71
   }
  },
  "evalHistory": [
@@ -27083,27 +27003,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 12,
+   "closed": 15,
    "wins": 6,
-   "pl": -149.42,
+   "pl": -304.47,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "dayShort": {
-   "closed": 12,
-   "wins": 6,
-   "pl": -172.15,
+   "closed": 15,
+   "wins": 7,
+   "pl": -255.24,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-03T15:45:44-05:00",
+  "asOf": "2026-12-03T15:55:48-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -27205,20 +27125,20 @@
   "daysElapsed": 5,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -19.26,
-  "spyReturnPct": 1.89,
-  "excessPct": -21.15,
+  "returnPct": -19.03,
+  "spyReturnPct": 1.92,
+  "excessPct": -20.95,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -23.13,
+  "drawdownNowPct": -22.92,
   "trades": {
-   "closed": 24,
-   "wins": 12,
-   "winRatePct": 50.0,
-   "avgWin": 39.5,
-   "avgLoss": -66.3,
-   "profitFactor": 0.6,
-   "realizedPL": -321.57
+   "closed": 30,
+   "wins": 13,
+   "winRatePct": 43.3,
+   "avgWin": 36.76,
+   "avgLoss": -61.03,
+   "profitFactor": 0.46,
+   "realizedPL": -559.71
   },
   "monthly": [
    {
@@ -27229,9 +27149,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -19.34,
-    "spyPct": 0.9,
-    "excessPct": -20.24
+    "returnPct": -19.11,
+    "spyPct": 0.93,
+    "excessPct": -20.04
    }
   ],
   "uptime": {
@@ -27247,7 +27167,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -21.15,
+    "value": -20.95,
     "unit": "pct"
    },
    {
