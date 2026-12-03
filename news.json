@@ -1,19 +1,19 @@
 {
- "asOf": "2026-12-03T15:25:51-05:00",
+ "asOf": "2026-12-03T15:41:02-05:00",
  "sections": [
   {
    "ticker": "VSXY",
    "name": "Victorias Secret & Co.",
    "role": "long",
-   "dayChangePct": null,
-   "unrealizedPct": -9.24,
+   "dayChangePct": -26.86,
+   "unrealizedPct": -8.45,
    "items": [
     {
-     "title": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
+     "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
      "summary": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
      "publisher": "Investor's Business Daily",
      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-     "at": "2026-12-03T13:42-05:00",
+     "at": "2026-12-03T15:23-05:00",
      "tags": [
       "Policy & politics",
       "AI & chips",
@@ -54,8 +54,8 @@
    "ticker": "DXCM",
    "name": "DexCom, Inc.",
    "role": "long",
-   "dayChangePct": -15.5,
-   "unrealizedPct": -0.29,
+   "dayChangePct": -16.05,
+   "unrealizedPct": -0.93,
    "items": [
     {
      "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage — For Some.",
@@ -101,8 +101,8 @@
    "ticker": "AEO",
    "name": "American Eagle Outfitters, Inc.",
    "role": "long",
-   "dayChangePct": -1.64,
-   "unrealizedPct": 0.93,
+   "dayChangePct": -1.98,
+   "unrealizedPct": 0.59,
    "items": [
     {
      "title": "American Eagle shares fall 5% as flagship brand weakness overshadows earnings beat",
@@ -150,8 +150,8 @@
    "ticker": "LSCC",
    "name": "Lattice Semiconductor Corporation",
    "role": "short",
-   "dayChangePct": 16.95,
-   "unrealizedPct": -0.12,
+   "dayChangePct": 16.67,
+   "unrealizedPct": 0.12,
    "items": [
     {
      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
@@ -202,8 +202,8 @@
    "ticker": "NTSK",
    "name": "Netskope, Inc.",
    "role": "short",
-   "dayChangePct": 29.2,
-   "unrealizedPct": -4.69,
+   "dayChangePct": 30.28,
+   "unrealizedPct": -5.56,
    "items": [
     {
      "title": "Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns “Do Not Ignore This”",
@@ -250,9 +250,17 @@
    "ticker": "NET",
    "name": "Cloudflare, Inc.",
    "role": "short",
-   "dayChangePct": 14.99,
-   "unrealizedPct": -1.14,
+   "dayChangePct": 14.93,
+   "unrealizedPct": -1.09,
    "items": [
+    {
+     "title": "Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%",
+     "summary": "One tweet from Elon Musk about aging cryptography sent Bitcoin's biggest corporate holder tumbling while quantum stocks surged. Federal agencies insist the threat is overblown, so who is right, and who is trading on fear?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/03/elon-musk-calls-the-encryption-push-very-important-as-strategy-plunges-17-rigetti-jumps-15-d-wave-rallies-13/",
+     "at": "2026-12-03T15:13-05:00",
+     "tags": []
+    },
     {
      "title": "Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption",
      "summary": "Cathie Wood bet on Bitcoin as the shield against AI hackers, then a government warning hit the market and put her thesis to its first real test. Which side did investors pick, and what does it mean for anyone holding the stock?",
@@ -273,24 +281,13 @@
      "tags": []
     },
     {
-     "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
-     "summary": "Bitcoin fell almost $10,000 last night after the NSA to Elon Musk fudded Bitcoin",
-     "publisher": "Moby",
-     "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
-     "at": "2026-12-03T14:34-05:00",
+     "title": "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
+     "summary": "Bitcoin plunged as much as 13% to the low $50Ks, and $2.37 billion was liquidated after the NSA told government systems to switch to quantum-proof encryption now. Scott Melker, host of The Daily Wolf on Yahoo Finance, walks through what the NSA actually said, …",
+     "publisher": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html",
+     "at": "2026-12-03T13:22-05:00",
      "tags": [
-      "Corporate"
-     ]
-    },
-    {
-     "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
-     "summary": "Cloudflare’s CEO says he was briefed on something big, but won’t say what.",
-     "publisher": "TheStreet",
-     "url": "https://www.thestreet.com/crypto/markets/crypto-billionaire-presses-cloudflare-ceo-over-mysterious-government-briefing",
-     "at": "2026-12-03T14:10-05:00",
-     "tags": [
-      "Policy & politics",
-      "Corporate"
+      "Policy & politics"
      ]
     }
    ]
@@ -563,17 +560,6 @@
    ]
   },
   {
-   "title": "Update: US Equity Indexes Mixed as Huang Testifies in Senate Hearing, ISM Services Grows More Than Forecast",
-   "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
-   "publisher": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-huang-190408632.html",
-   "at": "2026-12-03T14:04-05:00",
-   "tags": [
-    "Policy & politics",
-    "Earnings"
-   ]
-  },
-  {
    "title": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
    "summary": "By Siddharth Cavale NEW YORK, Dec 3 (Reuters) - Brent crude futures fell by almost $2 on Thursday as a build-up in US inventories and record output offset concerns about the impact of Iranian attacks",
    "publisher": "Reuters",
@@ -675,10 +661,20 @@
    "tags": [
     "Fed & rates"
    ]
+  },
+  {
+   "title": "Trump’s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
+   "summary": "You pay tax on gains that were never real, and the White House wants to change that. The catch: a 1992 legal opinion stands in the way, and one version of the fix would mostly reward the richest households.",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/03/trumps-team-is-weighing-an-investor-tax-break-that-could-cost-1-trillion/",
+   "at": "2026-12-03T07:12-05:00",
+   "tags": [
+    "Policy & politics"
+   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-03T15:25:51-05:00",
+  "asOf": "2026-12-03T15:41:02-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -688,6 +684,63 @@
    "Tüm yazılar": 25
   },
   "market": [
+   {
+    "title": "Intel CFO says some foundry clients considering equity investment",
+    "url": "https://seekingalpha.com/news/4679289-intel-cfo-says-some-foundry-clients-considering-equity-investment",
+    "at": "2026-12-03T15:32-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "LyondellBasell Industries N.V. (LYB) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript",
+    "url": "https://seekingalpha.com/article/4974611-lyondellbasell-industries-n-v-lyb-presents-at-goldman-sachs-industrials-and-materials",
+    "at": "2026-12-03T15:31-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "LYB"
+    ],
+    "author": null
+   },
+   {
+    "title": "Waymo in talks for $140B valuation in tender offer  - Bloomberg",
+    "url": "https://seekingalpha.com/news/4679290-waymo-in-talks-for-140b-valuation-in-tender-offer-bloomberg",
+    "at": "2026-12-03T15:30-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Oklo tops most-shorted utilities over $2B market cap",
+    "url": "https://seekingalpha.com/news/4679241-oklo-tops-most-shorted-utilities-over-2b-market-cap",
+    "at": "2026-12-03T15:30-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "JAKKS Pacific's Impressive Rise Isn't Over Yet",
+    "url": "https://seekingalpha.com/article/4974601-jakks-pacifics-impressive-rise-isnt-over-yet",
+    "at": "2026-12-03T15:30-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "JAKK"
+    ],
+    "author": null
+   },
+   {
+    "title": "Crescent Biopharma: A Buy On CR-001's NSCLC Potential And More",
+    "url": "https://seekingalpha.com/article/4974600-crescent-biopharma-a-buy-on-cr-001-nsclc-potential-and-more",
+    "at": "2026-12-03T15:25-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SMMT",
+     "MRK",
+     "MRK:CA",
+     "CBIO"
+    ],
+    "author": null
+   },
    {
     "title": "Sector rally lifts SEALSQ by 25%",
     "url": "https://seekingalpha.com/news/4679287-sector-rally-lifts-sealsq-by-25",
@@ -748,22 +801,6 @@
     "author": null
    },
    {
-    "title": "Tesla faces potential millions in damages over racial bias at California plant",
-    "url": "https://seekingalpha.com/news/4679286-tesla-faces-potential-millions-in-damages-over-racial-bias-at-california-plant",
-    "at": "2026-12-03T15:05-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Intercontinental Exchange November ADV slips 0.4% M/M as energy trading moderates",
-    "url": "https://seekingalpha.com/news/4679277-intercontinental-exchange-november-adv-slips-04-mm-as-energy-trading-moderates",
-    "at": "2026-12-03T15:04-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "Blue Bird: Sell-Off Is Too Big, But Concerns Are Real (Rating Upgrade)",
     "url": "https://seekingalpha.com/article/4974596-blue-bird-sell-off-too-big-but-concerns-real",
     "at": "2026-12-03T15:04-05:00",
@@ -804,14 +841,6 @@
     "author": null
    },
    {
-    "title": "Teamshares craters 29% amid mandatory warrant exchange",
-    "url": "https://seekingalpha.com/news/4679282-teamshares-craters-29-percent-amid-mandatory-warrant-exchange",
-    "at": "2026-12-03T15:00-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "The Year Of AI: Smarter, Bigger, Riskier - And About To Break The Locks Of The Internet?",
     "url": "https://seekingalpha.com/article/4974607-year-of-ai-smarter-bigger-riskier-about-to-break-locks-of-internet",
     "at": "2026-12-03T15:00-05:00",
@@ -833,38 +862,6 @@
     "kind": "analysis",
     "symbols": [
      "EWY"
-    ],
-    "author": null
-   },
-   {
-    "title": "Curtiss-Wright: The Hunt For The Next Compounder",
-    "url": "https://seekingalpha.com/article/4974593-curtiss-wright-the-hunt-for-the-next-compounder",
-    "at": "2026-12-03T14:47-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "CW"
-    ],
-    "author": null
-   },
-   {
-    "title": "Acadia Pharmaceuticals: Commercial Performance Merits Upgrade Despite Pipeline Woes",
-    "url": "https://seekingalpha.com/article/4974592-acadia-pharmaceuticals-commercial-performance-merits-upgrade-despite-pipeline-woes",
-    "at": "2026-12-03T14:43-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "ACAD"
-    ],
-    "author": null
-   },
-   {
-    "title": "AMG River Road Dividend All Cap Value Fund Q3 2026 Commentary",
-    "url": "https://seekingalpha.com/article/4974589-amg-river-road-dividend-all-cap-value-fund-q3-2026-commentary",
-    "at": "2026-12-03T14:28-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "ARDEX",
-     "ARIDX",
-     "ARZDX"
     ],
     "author": null
    }
@@ -1144,28 +1141,28 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-03T15:25:51-05:00"
+  "lastGood": "2026-12-03T15:41:02-05:00"
  },
  "digest": {
   "date": "2026-12-03",
   "title": "Daily brief — Thursday, December 3, 2026",
-  "generatedAt": "2026-12-03T15:25-05:00",
+  "generatedAt": "2026-12-03T15:41-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -0.03%, Nasdaq 100 +0.89%, Dow -0.28%, Russell 2000 -0.18%. VIX 18.7; 10-yr yield 5.08% (-0 bp); WTI $84.35 (-3.03%); gold $3,780 (+2.73%). Tech led the market."
+    "text": "S&P 500 -0.01%, Nasdaq 100 +0.85%, Dow -0.22%, Russell 2000 -0.07%. VIX 18.8; 10-yr yield 5.08% (-0 bp); gold $3,775 (+2.58%). Tech led the market."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $738.65) is 0.6% above its 200-day average ($734.17). Basket rule: the momentum basket stays invested."
+    "text": "The S&P 500 (SPY $738.79) is 0.6% above its 200-day average ($734.17). Basket rule: the momentum basket stays invested."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,473.10 (-7.35% vs the previous close); cash $2,667.15; 6 positions, leverage 3.22x. Best holding today: NTSK +29.20%; weakest: DXCM -15.50%."
+    "text": "Net value $2,462.69 (-7.74% vs the previous close); cash $2,667.15; 6 positions, leverage 3.24x. Best holding today: NTSK +30.28%; weakest: VSXY -26.86%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "AI & chips (15), Earnings (15), Policy & politics (11), Corporate (11)."
+    "text": "AI & chips (15), Earnings (14), Policy & politics (11), Corporate (9)."
    },
    {
     "head": "Upcoming earnings (next 3 weeks)",
@@ -1181,17 +1178,6 @@
     "summary": "NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Thursday:Open High Low Settle Chg.'s open int 1,859,800 down 18,696 HEATING OIL 42,000 gal, cents per gal Jan 27 375.",
     "tags": [
      "Energy"
-    ]
-   },
-   {
-    "title": "Update: US Equity Indexes Mixed as Huang Testifies in Senate Hearing, ISM Services Grows More Than Forecast",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-huang-190408632.html",
-    "publisher": "MT Newswires",
-    "at": "2026-12-03T14:04-05:00",
-    "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
-    "tags": [
-     "Policy & politics",
-     "Earnings"
     ]
    },
    {
@@ -1213,29 +1199,39 @@
     "tags": [
      "Energy"
     ]
+   },
+   {
+    "title": "3 Oil Infrastructure Stocks Retail Investors Are Researching As Shipping Risk Returns",
+    "url": "https://finance.yahoo.com/energy/articles/3-oil-infrastructure-stocks-retail-181127998.html",
+    "publisher": "Simply Wall St.",
+    "at": "2026-12-03T13:11-05:00",
+    "summary": "Oil is back in the geopolitical spotlight, with attacks on tankers near the Strait of Hormuz reminding investors that energy flows can change quickly when supply routes look fragile.",
+    "tags": [
+     "Energy"
+    ]
    }
   ],
   "movers": [
    {
     "ticker": "NTSK",
-    "changePct": 29.2,
+    "changePct": 30.28,
     "title": "Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns “Do Not Ignore This”",
     "url": "https://www.tikr.com/blog/okta-soars-15-as-big-tech-urges-post-quantum-switch-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-4v5wqg3f",
     "publisher": "TIKR"
    },
    {
+    "ticker": "VSXY",
+    "changePct": -26.86,
+    "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
+    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
+    "publisher": "Investor's Business Daily"
+   },
+   {
     "ticker": "LSCC",
-    "changePct": 16.95,
+    "changePct": 16.67,
     "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
     "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
     "publisher": "Yahoo Finance Video"
-   },
-   {
-    "ticker": "DXCM",
-    "changePct": -15.5,
-    "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage — For Some.",
-    "url": "https://www.investors.com/news/technology/abbott-stock-dexcom-stock-cgm-medicare-type-2-diabetes/?src=A00220&yptr=yahoo",
-    "publisher": "Investor's Business Daily"
    }
   ],
   "note": "Generated automatically from market data, the bot's ledger and the headline feeds (rule-based, no AI). Not investment advice."
