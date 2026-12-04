@@ -139,225 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": -1037.33,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "VEEV",
-    "name": "Veeva Systems Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 4.5492,
-    "avgCost": 266.9684,
-    "costBasis": 1214.49,
-    "lastPrice": 274.96,
-    "lastPriceAt": "2026-12-04T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/VEEV/"
-    },
-    "marketValue": 1250.85,
-    "exposure": 1250.85,
-    "unrealized": 36.36,
-    "unrealizedPct": 2.99,
-    "openedAt": "2026-12-04",
-    "openedTs": "2026-12-04T09:35:00-05:00",
-    "lastAddDate": "2026-12-04",
-    "stopPrice": null,
-    "extremeSinceEntry": 266.8349914550781,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): VEEV (Veeva Systems Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%8,79, son 20 gün −%14,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.214,52 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 280.3168,
-    "exitDate": "2026-12-04",
-    "rank": 1,
-    "pick": {
-     "t": "VEEV",
-     "n": "Veeva Systems Inc.",
-     "ex": "N",
-     "cap": 43.31,
-     "dv": 423.5,
-     "prevClose": 267.25,
-     "ref": 243.77,
-     "gap": -0.08786,
-     "mom": -0.13965,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.08786,
-     "headline": {
-      "title": "Veeva Systems Inc (VEEV) Q3 2027 Earnings Call Highlights: Revenue Tops $953 Million as AI and ...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/veeva-systems-inc-veev-q3-002037173.html",
-      "publisher": "GuruFocus.com",
-      "at": "2026-12-04T00:20:37+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%8,79, son 20 gün −%14,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.54,
-    "lastBarTs": "2026-12-04T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ENTG",
-    "name": "Entegris, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 7.6815,
-    "avgCost": 158.109,
-    "costBasis": 1214.51,
-    "lastPrice": 159.755,
-    "lastPriceAt": "2026-12-04T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ENTG/"
-    },
-    "marketValue": 1227.16,
-    "exposure": 1227.16,
-    "unrealized": 12.65,
-    "unrealizedPct": 1.04,
-    "openedAt": "2026-12-04",
-    "openedTs": "2026-12-04T09:35:00-05:00",
-    "lastAddDate": "2026-12-04",
-    "stopPrice": null,
-    "extremeSinceEntry": 158.02999877929688,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): ENTG (Entegris, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,29, son 20 gün +%19,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.214,52 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 166.0145,
-    "exitDate": "2026-12-04",
-    "rank": 2,
-    "pick": {
-     "t": "ENTG",
-     "n": "Entegris, Inc.",
-     "ex": "Q",
-     "cap": 26.1,
-     "dv": 499.0,
-     "prevClose": 170.79,
-     "ref": 160.04,
-     "gap": -0.06294,
-     "mom": 0.19542,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06294,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%6,29, son 20 gün +%19,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.36,
-    "lastBarTs": "2026-12-04T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "GWRE",
-    "name": "Guidewire Software, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 8.1333,
-    "avgCost": 149.3245,
-    "costBasis": 1214.5,
-    "lastPrice": 139.5799,
-    "lastPriceAt": "2026-12-04T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/GWRE/"
-    },
-    "marketValue": 1135.25,
-    "exposure": 1135.25,
-    "unrealized": -79.25,
-    "unrealizedPct": -6.53,
-    "openedAt": "2026-12-04",
-    "openedTs": "2026-12-04T09:35:00-05:00",
-    "lastAddDate": "2026-12-04",
-    "stopPrice": null,
-    "extremeSinceEntry": 149.24989318847656,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): GWRE (Guidewire Software, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,63, son 20 gün −%11,3, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.214,52 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 156.7907,
-    "exitDate": "2026-12-04",
-    "rank": 3,
-    "pick": {
-     "t": "GWRE",
-     "n": "Guidewire Software, Inc.",
-     "ex": "N",
-     "cap": 12.49,
-     "dv": 152.9,
-     "prevClose": 151.38,
-     "ref": 142.85,
-     "gap": -0.05635,
-     "mom": -0.11277,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.05635,
-     "headline": {
-      "title": "Guidewire Stock Plunges 12% After Hours on a Soft Forecast",
-      "url": "https://247wallst.com/investing/2026/12/04/guidewire-stock-plunges-12-after-hours-on-a-soft-forecast/",
-      "publisher": "24/7 Wall St.",
-      "at": "2026-12-04T13:13:51+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%5,63, son 20 gün −%11,3, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 56.76,
-    "lastBarTs": "2026-12-04T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -380.31,
+  "cash": 2576.49,
+  "positions": [],
+  "realizedPL": -409.99,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 48.9392,
-   "commission": 24.25,
-   "fees": 1.59,
+   "slippage": 50.7473,
+   "commission": 25.3,
+   "fees": 1.71,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3613.25,
+  "longValue": 0.0,
   "shortValue": 0.0,
-  "positionsValue": 3613.25,
-  "totalValue": 2575.92,
-  "grossExposure": 3613.25,
-  "netExposure": 3613.25,
-  "leverage": 1.403,
-  "maintenanceReq": 180.66,
-  "marginBuffer": 2395.26,
-  "regTInitialReq": 361.33,
-  "regTExcess": 2214.59,
-  "buyingPower": 22145.95,
+  "positionsValue": 0.0,
+  "totalValue": 2576.49,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2576.49,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2576.49,
+  "buyingPower": 25764.9,
   "marginEligible": true,
-  "closeoutMovePct": 66.29,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -424.08,
-  "totalPLPct": -14.14,
-  "twrPct": -14.14,
-  "asOf": "2026-12-04T15:45:45-05:00",
-  "benchmarkPrice": 728.02,
-  "benchmarkValue": 3012.7,
-  "benchmarkTwrPct": 0.42
+  "totalPL": -423.51,
+  "totalPLPct": -14.12,
+  "twrPct": -14.12,
+  "asOf": "2026-12-04T15:55:48-05:00",
+  "benchmarkPrice": 728.68,
+  "benchmarkValue": 3015.44,
+  "benchmarkTwrPct": 0.51
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -372,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 654.42,
-   "at": "2026-12-04T15:45:00-05:00",
-   "ddPct": -13.85,
+   "price": 655.18,
+   "at": "2026-12-04T15:55:00-05:00",
+   "ddPct": -13.75,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -405,7 +223,7 @@
     "2026-12-04"
    ]
   },
-  "lastRunAt": "2026-12-04T15:45:45-05:00",
+  "lastRunAt": "2026-12-04T15:55:48-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-04",
@@ -3596,6 +3414,126 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261204-10",
+   "ts": "2026-12-04T15:55:48-05:00",
+   "date": "2026-12-04",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "VEEV",
+   "name": "VEEV",
+   "kind": "Hisse",
+   "shares": 4.5492,
+   "quotePrice": 274.87,
+   "quoteAt": "2026-12-04T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 274.7326,
+   "value": 1249.81,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/VEEV/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: VEEV",
+     "url": "https://finance.yahoo.com/quote/VEEV/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-04",
+   "by": "bot",
+   "realizedPL": 34.93,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261204-11",
+   "ts": "2026-12-04T15:55:48-05:00",
+   "date": "2026-12-04",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "ENTG",
+   "name": "ENTG",
+   "kind": "Hisse",
+   "shares": 7.6815,
+   "quotePrice": 159.89,
+   "quoteAt": "2026-12-04T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 159.8101,
+   "value": 1227.58,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ENTG/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ENTG",
+     "url": "https://finance.yahoo.com/quote/ENTG/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-04",
+   "by": "bot",
+   "realizedPL": 12.68,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261204-12",
+   "ts": "2026-12-04T15:55:48-05:00",
+   "date": "2026-12-04",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "GWRE",
+   "name": "GWRE",
+   "kind": "Hisse",
+   "shares": 8.1333,
+   "quotePrice": 139.94,
+   "quoteAt": "2026-12-04T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 139.87,
+   "value": 1137.6,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/GWRE/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: GWRE",
+     "url": "https://finance.yahoo.com/quote/GWRE/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-04",
+   "by": "bot",
+   "realizedPL": -77.29,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
   }
  ],
  "snapshots": [
@@ -3676,40 +3614,18 @@
   },
   {
    "date": "2026-12-04",
-   "at": "2026-12-04T15:45:45-05:00",
-   "totalValue": 2575.92,
-   "cash": -1037.33,
-   "positionsValue": 3613.25,
-   "plPct": -14.14,
-   "twrPct": -14.14,
+   "at": "2026-12-04T15:55:48-05:00",
+   "totalValue": 2576.49,
+   "cash": 2576.49,
+   "positionsValue": 0.0,
+   "plPct": -14.12,
+   "twrPct": -14.12,
    "netDeposits": 3000.0,
-   "leverage": 1.403,
-   "benchmarkPrice": 728.02,
-   "benchmarkValue": 3012.7,
-   "qqqPrice": 654.42,
-   "holdings": [
-    {
-     "ticker": "VEEV",
-     "side": "long",
-     "value": 1250.85,
-     "u": 36.36,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "ENTG",
-     "side": "long",
-     "value": 1227.16,
-     "u": 12.65,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "GWRE",
-     "side": "long",
-     "value": 1135.25,
-     "u": -79.25,
-     "play": "dayLong"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 728.68,
+   "benchmarkValue": 3015.44,
+   "qqqPrice": 655.18,
+   "holdings": []
   }
  ],
  "checks": {
@@ -25505,6 +25421,64 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 1,40x, SPY −%1,51; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-04T15:50:48-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 728.67,
+    "spyChangePct": -1.42,
+    "qqqChangePct": -2.5,
+    "totalValue": 2577.67,
+    "benchmarkValue": 3015.39,
+    "leverage": 1.402,
+    "marginBuffer": 2396.92,
+    "positions": [
+     {
+      "ticker": "VEEV",
+      "side": "long",
+      "price": 274.495,
+      "dayChangePct": 2.62,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 159.845,
+      "dayChangePct": -6.4,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GWRE",
+      "side": "long",
+      "price": 139.97,
+      "dayChangePct": -7.37,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 1,40x, SPY −%1,42; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-04T15:55:48-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 728.68,
+    "spyChangePct": -1.42,
+    "qqqChangePct": -2.53,
+    "totalValue": 2576.49,
+    "benchmarkValue": 3015.44,
+    "leverage": 0.0,
+    "marginBuffer": 2576.49,
+    "positions": [],
+    "actions": [
+     "VEEV long kapatıldı (1.249,81 $)",
+     "ENTG long kapatıldı (1.227,58 $)",
+     "GWRE long kapatıldı (1.137,60 $)"
+    ]
    }
   ]
  },
@@ -27994,7 +27968,7 @@
    "date": "2026-12-04",
    "at": "2026-12-04T09:35:43-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 149,72 $ · 3/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -28004,7 +27978,8 @@
     "LONG GWRE 1.214,52 $, hedef 156,79 $ (Açılış boşluk −%5,63, son 20 gün −%11,3, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço).",
     "SHORT DOCU 1.214,52 $, hedef 88,26 $ (Açılış boşluk +%12,43, son 20 gün −%4,7, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT S 1.214,52 $, hedef 29,93 $ (Açılış boşluk +%10,09, son 20 gün +%13,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
-    "SHORT TTD 1.214,52 $, hedef 15,35 $ (Açılış boşluk +%9,92, son 20 gün +%11,6, 200 günlük ortalamanın altında; haber: Geri alım / temettü)."
+    "SHORT TTD 1.214,52 $, hedef 15,35 $ (Açılış boşluk +%9,92, son 20 gün +%11,6, 200 günlük ortalamanın altında; haber: Geri alım / temettü).",
+    "Gün sonu: 6 pozisyon kapandı (3 tanesi kâr hedefinde, 3 tanesi kapanışta); günlük işlemlerin sonucu 149,72 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -28521,8 +28496,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 25.84,
-   "shortTermRealized": -380.31
+   "commissions": 27.01,
+   "shortTermRealized": -409.99
   }
  },
  "evalHistory": [
@@ -28790,12 +28765,12 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 15,
-   "wins": 6,
-   "pl": -304.47,
+   "closed": 18,
+   "wins": 8,
+   "pl": -334.15,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-03"
+   "last": "2026-12-04"
   },
   "dayShort": {
    "closed": 18,
@@ -28810,7 +28785,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-04T15:45:45-05:00",
+  "asOf": "2026-12-04T15:55:48-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -28912,20 +28887,20 @@
   "daysElapsed": 6,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -14.14,
-  "spyReturnPct": 0.42,
-  "excessPct": -14.56,
+  "returnPct": -14.12,
+  "spyReturnPct": 0.51,
+  "excessPct": -14.63,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -18.25,
+  "drawdownNowPct": -18.24,
   "trades": {
-   "closed": 33,
-   "wins": 16,
-   "winRatePct": 48.5,
-   "avgWin": 41.08,
-   "avgLoss": -61.03,
+   "closed": 36,
+   "wins": 18,
+   "winRatePct": 50.0,
+   "avgWin": 39.16,
+   "avgLoss": -61.94,
    "profitFactor": 0.63,
-   "realizedPL": -380.31
+   "realizedPL": -409.99
   },
   "monthly": [
    {
@@ -28936,9 +28911,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -14.23,
-    "spyPct": -0.55,
-    "excessPct": -13.68
+    "returnPct": -14.21,
+    "spyPct": -0.46,
+    "excessPct": -13.75
    }
   ],
   "uptime": {
@@ -28954,7 +28929,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -14.56,
+    "value": -14.63,
     "unit": "pct"
    },
    {
