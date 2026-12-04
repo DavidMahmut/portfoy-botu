@@ -151,16 +151,16 @@
     "shares": 4.5492,
     "avgCost": 266.9684,
     "costBasis": 1214.49,
-    "lastPrice": 271.93,
-    "lastPriceAt": "2026-12-04T14:30:00-05:00",
+    "lastPrice": 272.19,
+    "lastPriceAt": "2026-12-04T14:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (14:30 ET)",
+     "title": "Yahoo Finance 5 dk mum (14:40 ET)",
      "url": "https://finance.yahoo.com/quote/VEEV/"
     },
-    "marketValue": 1237.06,
-    "exposure": 1237.06,
-    "unrealized": 22.57,
-    "unrealizedPct": 1.86,
+    "marketValue": 1238.25,
+    "exposure": 1238.25,
+    "unrealized": 23.76,
+    "unrealizedPct": 1.96,
     "openedAt": "2026-12-04",
     "openedTs": "2026-12-04T09:35:00-05:00",
     "lastAddDate": "2026-12-04",
@@ -200,8 +200,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.85,
-    "lastBarTs": "2026-12-04T14:30:00-05:00"
+    "maintReq": 61.91,
+    "lastBarTs": "2026-12-04T14:40:00-05:00"
    },
    {
     "stopMode": "day",
@@ -213,16 +213,16 @@
     "shares": 7.6815,
     "avgCost": 158.109,
     "costBasis": 1214.51,
-    "lastPrice": 161.915,
-    "lastPriceAt": "2026-12-04T14:30:00-05:00",
+    "lastPrice": 161.59,
+    "lastPriceAt": "2026-12-04T14:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (14:30 ET)",
+     "title": "Yahoo Finance 5 dk mum (14:40 ET)",
      "url": "https://finance.yahoo.com/quote/ENTG/"
     },
-    "marketValue": 1243.75,
-    "exposure": 1243.75,
-    "unrealized": 29.24,
-    "unrealizedPct": 2.41,
+    "marketValue": 1241.25,
+    "exposure": 1241.25,
+    "unrealized": 26.74,
+    "unrealizedPct": 2.2,
     "openedAt": "2026-12-04",
     "openedTs": "2026-12-04T09:35:00-05:00",
     "lastAddDate": "2026-12-04",
@@ -257,8 +257,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 62.19,
-    "lastBarTs": "2026-12-04T14:30:00-05:00"
+    "maintReq": 62.06,
+    "lastBarTs": "2026-12-04T14:40:00-05:00"
    },
    {
     "stopMode": "day",
@@ -270,16 +270,16 @@
     "shares": 8.1333,
     "avgCost": 149.3245,
     "costBasis": 1214.5,
-    "lastPrice": 136.63,
-    "lastPriceAt": "2026-12-04T14:30:00-05:00",
+    "lastPrice": 135.775,
+    "lastPriceAt": "2026-12-04T14:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (14:30 ET)",
+     "title": "Yahoo Finance 5 dk mum (14:40 ET)",
      "url": "https://finance.yahoo.com/quote/GWRE/"
     },
-    "marketValue": 1111.25,
-    "exposure": 1111.25,
-    "unrealized": -103.25,
-    "unrealizedPct": -8.5,
+    "marketValue": 1104.3,
+    "exposure": 1104.3,
+    "unrealized": -110.2,
+    "unrealizedPct": -9.07,
     "openedAt": "2026-12-04",
     "openedTs": "2026-12-04T09:35:00-05:00",
     "lastAddDate": "2026-12-04",
@@ -319,8 +319,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 55.56,
-    "lastBarTs": "2026-12-04T14:30:00-05:00"
+    "maintReq": 55.21,
+    "lastBarTs": "2026-12-04T14:40:00-05:00"
    }
   ],
   "realizedPL": -380.31,
@@ -334,30 +334,30 @@
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3592.07,
+  "longValue": 3583.8,
   "shortValue": 0.0,
-  "positionsValue": 3592.07,
-  "totalValue": 2554.74,
-  "grossExposure": 3592.07,
-  "netExposure": 3592.07,
-  "leverage": 1.406,
-  "maintenanceReq": 179.6,
-  "marginBuffer": 2375.14,
-  "regTInitialReq": 359.21,
-  "regTExcess": 2195.53,
-  "buyingPower": 21955.33,
+  "positionsValue": 3583.8,
+  "totalValue": 2546.47,
+  "grossExposure": 3583.8,
+  "netExposure": 3583.8,
+  "leverage": 1.407,
+  "maintenanceReq": 179.18,
+  "marginBuffer": 2367.29,
+  "regTInitialReq": 358.38,
+  "regTExcess": 2188.09,
+  "buyingPower": 21880.9,
   "marginEligible": true,
-  "closeoutMovePct": 66.12,
+  "closeoutMovePct": 66.06,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -445.26,
-  "totalPLPct": -14.84,
-  "twrPct": -14.84,
-  "asOf": "2026-12-04T14:34:12-05:00",
-  "benchmarkPrice": 729.83,
-  "benchmarkValue": 3020.17,
-  "benchmarkTwrPct": 0.67
+  "totalPL": -453.53,
+  "totalPLPct": -15.12,
+  "twrPct": -15.12,
+  "asOf": "2026-12-04T14:44:17-05:00",
+  "benchmarkPrice": 729.46,
+  "benchmarkValue": 3018.64,
+  "benchmarkTwrPct": 0.62
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -372,9 +372,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 657.87,
-   "at": "2026-12-04T14:30:00-05:00",
-   "ddPct": -13.4,
+   "price": 657.17,
+   "at": "2026-12-04T14:40:00-05:00",
+   "ddPct": -13.49,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -405,7 +405,7 @@
     "2026-12-04"
    ]
   },
-  "lastRunAt": "2026-12-04T14:34:12-05:00",
+  "lastRunAt": "2026-12-04T14:44:17-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-04",
@@ -3676,37 +3676,37 @@
   },
   {
    "date": "2026-12-04",
-   "at": "2026-12-04T14:34:12-05:00",
-   "totalValue": 2554.74,
+   "at": "2026-12-04T14:44:17-05:00",
+   "totalValue": 2546.47,
    "cash": -1037.33,
-   "positionsValue": 3592.07,
-   "plPct": -14.84,
-   "twrPct": -14.84,
+   "positionsValue": 3583.8,
+   "plPct": -15.12,
+   "twrPct": -15.12,
    "netDeposits": 3000.0,
-   "leverage": 1.406,
-   "benchmarkPrice": 729.83,
-   "benchmarkValue": 3020.17,
-   "qqqPrice": 657.87,
+   "leverage": 1.407,
+   "benchmarkPrice": 729.46,
+   "benchmarkValue": 3018.64,
+   "qqqPrice": 657.17,
    "holdings": [
     {
      "ticker": "VEEV",
      "side": "long",
-     "value": 1237.06,
-     "u": 22.57,
+     "value": 1238.25,
+     "u": 23.76,
      "play": "dayLong"
     },
     {
      "ticker": "ENTG",
      "side": "long",
-     "value": 1243.75,
-     "u": 29.24,
+     "value": 1241.25,
+     "u": 26.74,
      "play": "dayLong"
     },
     {
      "ticker": "GWRE",
      "side": "long",
-     "value": 1111.25,
-     "u": -103.25,
+     "value": 1104.3,
+     "u": -110.2,
      "play": "dayLong"
     }
    ]
@@ -24985,6 +24985,86 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 1,41x, SPY −%1,27; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-04T14:39:15-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 729.75,
+    "spyChangePct": -1.28,
+    "qqqChangePct": -2.17,
+    "totalValue": 2557.41,
+    "benchmarkValue": 3019.86,
+    "leverage": 1.406,
+    "marginBuffer": 2377.68,
+    "positions": [
+     {
+      "ticker": "VEEV",
+      "side": "long",
+      "price": 272.77,
+      "dayChangePct": 1.98,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 161.93,
+      "dayChangePct": -5.18,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GWRE",
+      "side": "long",
+      "price": 136.475,
+      "dayChangePct": -9.68,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 1,41x, SPY −%1,28; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-04T14:44:17-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 729.46,
+    "spyChangePct": -1.32,
+    "qqqChangePct": -2.23,
+    "totalValue": 2546.47,
+    "benchmarkValue": 3018.64,
+    "leverage": 1.407,
+    "marginBuffer": 2367.29,
+    "positions": [
+     {
+      "ticker": "VEEV",
+      "side": "long",
+      "price": 272.19,
+      "dayChangePct": 1.76,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 161.59,
+      "dayChangePct": -5.38,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GWRE",
+      "side": "long",
+      "price": 135.775,
+      "dayChangePct": -10.14,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 1,41x, SPY −%1,32; işlem gerekmedi."
    }
   ]
  },
@@ -28290,7 +28370,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-04T14:34:12-05:00",
+  "asOf": "2026-12-04T14:44:17-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -28392,12 +28472,12 @@
   "daysElapsed": 6,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -14.84,
-  "spyReturnPct": 0.67,
-  "excessPct": -15.51,
+  "returnPct": -15.12,
+  "spyReturnPct": 0.62,
+  "excessPct": -15.74,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -18.93,
+  "drawdownNowPct": -19.19,
   "trades": {
    "closed": 33,
    "wins": 16,
@@ -28416,9 +28496,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -14.93,
-    "spyPct": -0.3,
-    "excessPct": -14.63
+    "returnPct": -15.2,
+    "spyPct": -0.35,
+    "excessPct": -14.85
    }
   ],
   "uptime": {
@@ -28434,7 +28514,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -15.51,
+    "value": -15.74,
     "unit": "pct"
    },
    {
