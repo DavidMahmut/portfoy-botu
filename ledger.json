@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 117.39,
+  "cash": -1037.33,
   "positions": [
    {
     "stopMode": "day",
@@ -151,16 +151,16 @@
     "shares": 4.5492,
     "avgCost": 266.9684,
     "costBasis": 1214.49,
-    "lastPrice": 269.705,
-    "lastPriceAt": "2026-12-04T13:40:00-05:00",
+    "lastPrice": 268.835,
+    "lastPriceAt": "2026-12-04T13:50:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:40 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:50 ET)",
      "url": "https://finance.yahoo.com/quote/VEEV/"
     },
-    "marketValue": 1226.94,
-    "exposure": 1226.94,
-    "unrealized": 12.45,
-    "unrealizedPct": 1.03,
+    "marketValue": 1222.98,
+    "exposure": 1222.98,
+    "unrealized": 8.49,
+    "unrealizedPct": 0.7,
     "openedAt": "2026-12-04",
     "openedTs": "2026-12-04T09:35:00-05:00",
     "lastAddDate": "2026-12-04",
@@ -200,8 +200,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.35,
-    "lastBarTs": "2026-12-04T13:40:00-05:00"
+    "maintReq": 61.15,
+    "lastBarTs": "2026-12-04T13:50:00-05:00"
    },
    {
     "stopMode": "day",
@@ -213,16 +213,16 @@
     "shares": 7.6815,
     "avgCost": 158.109,
     "costBasis": 1214.51,
-    "lastPrice": 162.275,
-    "lastPriceAt": "2026-12-04T13:40:00-05:00",
+    "lastPrice": 161.31,
+    "lastPriceAt": "2026-12-04T13:50:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:40 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:50 ET)",
      "url": "https://finance.yahoo.com/quote/ENTG/"
     },
-    "marketValue": 1246.52,
-    "exposure": 1246.52,
-    "unrealized": 32.01,
-    "unrealizedPct": 2.64,
+    "marketValue": 1239.1,
+    "exposure": 1239.1,
+    "unrealized": 24.59,
+    "unrealizedPct": 2.02,
     "openedAt": "2026-12-04",
     "openedTs": "2026-12-04T09:35:00-05:00",
     "lastAddDate": "2026-12-04",
@@ -257,8 +257,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 62.33,
-    "lastBarTs": "2026-12-04T13:40:00-05:00"
+    "maintReq": 61.96,
+    "lastBarTs": "2026-12-04T13:50:00-05:00"
    },
    {
     "stopMode": "day",
@@ -270,16 +270,16 @@
     "shares": 8.1333,
     "avgCost": 149.3245,
     "costBasis": 1214.5,
-    "lastPrice": 141.955,
-    "lastPriceAt": "2026-12-04T13:40:00-05:00",
+    "lastPrice": 141.525,
+    "lastPriceAt": "2026-12-04T13:50:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:40 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:50 ET)",
      "url": "https://finance.yahoo.com/quote/GWRE/"
     },
-    "marketValue": 1154.56,
-    "exposure": 1154.56,
-    "unrealized": -59.94,
-    "unrealizedPct": -4.94,
+    "marketValue": 1151.07,
+    "exposure": 1151.07,
+    "unrealized": -63.43,
+    "unrealizedPct": -5.22,
     "openedAt": "2026-12-04",
     "openedTs": "2026-12-04T09:35:00-05:00",
     "lastAddDate": "2026-12-04",
@@ -319,107 +319,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 57.73,
-    "lastBarTs": "2026-12-04T13:40:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "TTD",
-    "name": "The Trade Desk, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 75.1467,
-    "avgCost": 16.1619,
-    "costBasis": 1214.51,
-    "lastPrice": 15.39,
-    "lastPriceAt": "2026-12-04T13:40:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:40 ET)",
-     "url": "https://finance.yahoo.com/quote/TTD/"
-    },
-    "marketValue": -1156.51,
-    "exposure": 1156.51,
-    "unrealized": 58.0,
-    "unrealizedPct": 4.78,
-    "openedAt": "2026-12-04",
-    "openedTs": "2026-12-04T09:35:00-05:00",
-    "lastAddDate": "2026-12-04",
-    "stopPrice": null,
-    "extremeSinceEntry": 16.170000076293945,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): TTD (The Trade Desk, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%9,92, son 20 gün +%11,6, 200 günlük ortalamanın altında; haber: Geri alım / temettü. Büyüklük hesabın 0,50 katı (1.214,52 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 15.3538,
-    "exitDate": "2026-12-04",
-    "rank": 3,
-    "pick": {
-     "t": "TTD",
-     "n": "The Trade Desk, Inc.",
-     "ex": "Q",
-     "cap": 6.35,
-     "dv": 350.5,
-     "prevClose": 14.77,
-     "ref": 16.235,
-     "gap": 0.09919,
-     "mom": 0.1164,
-     "a200": false,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.09919,
-     "headline": {
-      "title": "AppLovin Generates $1.4B in Quarterly Free Cash Flow While The Trade Desk Stalls—Stop Buying the Old Ad-Tech Leader",
-      "url": "https://247wallst.com/investing/2026/12/03/applovin-generates-1-4b-in-quarterly-free-cash-flow-while-the-trade-desk-stalls-stop-buying-the-old-ad-tech-leader/",
-      "publisher": "24/7 Wall St.",
-      "at": "2026-12-03T17:45:46+00:00"
-     },
-     "cat": "Geri alım / temettü",
-     "kind": "soft",
-     "why": "Açılış boşluk +%9,92, son 20 gün +%11,6, 200 günlük ortalamanın altında; haber: Geri alım / temettü",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 57.83,
-    "lastBarTs": "2026-12-04T13:40:00-05:00"
+    "maintReq": 57.55,
+    "lastBarTs": "2026-12-04T13:50:00-05:00"
    }
   ],
-  "realizedPL": -440.11,
+  "realizedPL": -380.31,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 48.3606,
-   "commission": 23.9,
+   "slippage": 48.9392,
+   "commission": 24.25,
    "fees": 1.59,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3628.02,
-  "shortValue": 1156.51,
-  "positionsValue": 2471.51,
-  "totalValue": 2588.9,
-  "grossExposure": 4784.53,
-  "netExposure": 2471.51,
-  "leverage": 1.848,
-  "maintenanceReq": 239.24,
-  "marginBuffer": 2349.66,
-  "regTInitialReq": 478.45,
-  "regTExcess": 2110.45,
-  "buyingPower": 21104.47,
+  "longValue": 3613.15,
+  "shortValue": 0.0,
+  "positionsValue": 3613.15,
+  "totalValue": 2575.82,
+  "grossExposure": 3613.15,
+  "netExposure": 3613.15,
+  "leverage": 1.403,
+  "maintenanceReq": 180.66,
+  "marginBuffer": 2395.16,
+  "regTInitialReq": 361.32,
+  "regTExcess": 2214.5,
+  "buyingPower": 22145.05,
   "marginEligible": true,
-  "closeoutMovePct": 49.11,
+  "closeoutMovePct": 66.29,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -411.1,
-  "totalPLPct": -13.7,
-  "twrPct": -13.7,
-  "asOf": "2026-12-04T13:43:50-05:00",
-  "benchmarkPrice": 729.21,
-  "benchmarkValue": 3017.63,
-  "benchmarkTwrPct": 0.59
+  "totalPL": -424.18,
+  "totalPLPct": -14.14,
+  "twrPct": -14.14,
+  "asOf": "2026-12-04T13:53:55-05:00",
+  "benchmarkPrice": 728.42,
+  "benchmarkValue": 3014.36,
+  "benchmarkTwrPct": 0.48
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -434,9 +372,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 656.66,
-   "at": "2026-12-04T13:40:00-05:00",
-   "ddPct": -13.56,
+   "price": 655.77,
+   "at": "2026-12-04T13:50:00-05:00",
+   "ddPct": -13.68,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -467,7 +405,7 @@
     "2026-12-04"
    ]
   },
-  "lastRunAt": "2026-12-04T13:43:50-05:00",
+  "lastRunAt": "2026-12-04T13:53:55-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-04",
@@ -3618,6 +3556,46 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261204-09",
+   "ts": "2026-12-04T13:53:55-05:00",
+   "date": "2026-12-04",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "TTD",
+   "name": "TTD",
+   "kind": "Hisse",
+   "shares": 75.1467,
+   "quotePrice": 15.3538,
+   "quoteAt": "2026-12-04T13:50:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 15.3615,
+   "value": 1154.37,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (13:50 ET)",
+    "url": "https://finance.yahoo.com/quote/TTD/"
+   },
+   "reason": "Kâr hedefi: TTD girişten %5 düştü (16,16 $ → 15,35 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: TTD",
+     "url": "https://finance.yahoo.com/quote/TTD/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-04",
+   "by": "bot",
+   "realizedPL": 59.8,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -3698,45 +3676,38 @@
   },
   {
    "date": "2026-12-04",
-   "at": "2026-12-04T13:43:50-05:00",
-   "totalValue": 2588.9,
-   "cash": 117.39,
-   "positionsValue": 2471.51,
-   "plPct": -13.7,
-   "twrPct": -13.7,
+   "at": "2026-12-04T13:53:55-05:00",
+   "totalValue": 2575.82,
+   "cash": -1037.33,
+   "positionsValue": 3613.15,
+   "plPct": -14.14,
+   "twrPct": -14.14,
    "netDeposits": 3000.0,
-   "leverage": 1.848,
-   "benchmarkPrice": 729.21,
-   "benchmarkValue": 3017.63,
-   "qqqPrice": 656.66,
+   "leverage": 1.403,
+   "benchmarkPrice": 728.42,
+   "benchmarkValue": 3014.36,
+   "qqqPrice": 655.77,
    "holdings": [
     {
      "ticker": "VEEV",
      "side": "long",
-     "value": 1226.94,
-     "u": 12.45,
+     "value": 1222.98,
+     "u": 8.49,
      "play": "dayLong"
     },
     {
      "ticker": "ENTG",
      "side": "long",
-     "value": 1246.52,
-     "u": 32.01,
+     "value": 1239.1,
+     "u": 24.59,
      "play": "dayLong"
     },
     {
      "ticker": "GWRE",
      "side": "long",
-     "value": 1154.56,
-     "u": -59.94,
+     "value": 1151.07,
+     "u": -63.43,
      "play": "dayLong"
-    },
-    {
-     "ticker": "TTD",
-     "side": "short",
-     "value": -1156.51,
-     "u": 58.0,
-     "play": "dayShort"
     }
    ]
   }
@@ -24605,6 +24576,95 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 1,85x, SPY −%1,35; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-04T13:48:54-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 728.8,
+    "spyChangePct": -1.4,
+    "qqqChangePct": -2.39,
+    "totalValue": 2575.85,
+    "benchmarkValue": 3015.95,
+    "leverage": 1.854,
+    "marginBuffer": 2337.05,
+    "positions": [
+     {
+      "ticker": "VEEV",
+      "side": "long",
+      "price": 269.34,
+      "dayChangePct": 0.7,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 161.44,
+      "dayChangePct": -5.47,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GWRE",
+      "side": "long",
+      "price": 141.62,
+      "dayChangePct": -6.27,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "TTD",
+      "side": "short",
+      "price": 15.42,
+      "dayChangePct": 4.33,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 1,85x, SPY −%1,40; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-04T13:53:55-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 728.42,
+    "spyChangePct": -1.46,
+    "qqqChangePct": -2.44,
+    "totalValue": 2575.82,
+    "benchmarkValue": 3014.36,
+    "leverage": 1.403,
+    "marginBuffer": 2395.16,
+    "positions": [
+     {
+      "ticker": "VEEV",
+      "side": "long",
+      "price": 268.835,
+      "dayChangePct": 0.51,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 161.31,
+      "dayChangePct": -5.55,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GWRE",
+      "side": "long",
+      "price": 141.525,
+      "dayChangePct": -6.34,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "TTD short kapatıldı (1.154,37 $)"
+    ]
    }
   ]
  },
@@ -27621,8 +27681,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 25.49,
-   "shortTermRealized": -440.11
+   "commissions": 25.84,
+   "shortTermRealized": -380.31
   }
  },
  "evalHistory": [
@@ -27898,9 +27958,9 @@
    "last": "2026-12-03"
   },
   "dayShort": {
-   "closed": 17,
-   "wins": 9,
-   "pl": -135.64,
+   "closed": 18,
+   "wins": 10,
+   "pl": -75.84,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-04"
@@ -27910,7 +27970,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-04T13:43:50-05:00",
+  "asOf": "2026-12-04T13:53:55-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -28012,20 +28072,20 @@
   "daysElapsed": 6,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -13.7,
-  "spyReturnPct": 0.59,
-  "excessPct": -14.29,
+  "returnPct": -14.14,
+  "spyReturnPct": 0.48,
+  "excessPct": -14.62,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -17.84,
+  "drawdownNowPct": -18.26,
   "trades": {
-   "closed": 32,
-   "wins": 15,
-   "winRatePct": 46.9,
-   "avgWin": 39.83,
+   "closed": 33,
+   "wins": 16,
+   "winRatePct": 48.5,
+   "avgWin": 41.08,
    "avgLoss": -61.03,
-   "profitFactor": 0.58,
-   "realizedPL": -440.11
+   "profitFactor": 0.63,
+   "realizedPL": -380.31
   },
   "monthly": [
    {
@@ -28036,9 +28096,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -13.79,
-    "spyPct": -0.39,
-    "excessPct": -13.4
+    "returnPct": -14.23,
+    "spyPct": -0.5,
+    "excessPct": -13.73
    }
   ],
   "uptime": {
@@ -28054,7 +28114,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -14.29,
+    "value": -14.62,
     "unit": "pct"
    },
    {
