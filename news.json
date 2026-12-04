@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T16:11:18-05:00",
+ "asOf": "2026-12-04T16:41:25-05:00",
  "sections": [
   {
    "ticker": "BE",
@@ -9,14 +9,22 @@
    "unrealizedPct": null,
    "items": [
     {
-     "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
+     "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
      "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Jobs unexpectedly fell in November.",
      "publisher": "Investor's Business Daily",
      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo",
-     "at": "2026-12-04T15:05-05:00",
+     "at": "2026-12-04T16:28-05:00",
      "tags": [
       "AI & chips"
      ]
+    },
+    {
+     "title": "This Is the Year's Top Stock -- and It's Not Even Close",
+     "summary": "Just 15 S&P 500 stocks have doubled this year. One is up 734%.",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/",
+     "at": "2026-12-04T16:17-05:00",
+     "tags": []
     },
     {
      "title": "Why Data Center Builders Are Rushing to Go Off-Grid",
@@ -36,16 +44,6 @@
      "url": "https://www.fool.com/investing/2026/12/04/bloom-energy-has-the-demand-can-it-build-fast-enough-spacex/",
      "at": "2026-12-04T14:17-05:00",
      "tags": []
-    },
-    {
-     "title": "Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’",
-     "summary": "Quick Read Elon Musk said SpaceX declined to use eminent domain or pressure tactics to acquire homes in Boca Chica, Texas, as the company expanded its Starship launch facility. Most of the roughly 30 homeowners accepted buyout offers reportedly worth...",
-     "publisher": "Benzinga",
-     "url": "https://finance.yahoo.com/real-estate/articles/elon-musk-says-spacex-declined-190008663.html",
-     "at": "2026-12-04T14:00-05:00",
-     "tags": [
-      "Corporate"
-     ]
     }
    ]
   },
@@ -272,6 +270,17 @@
  ],
  "market": [
   {
+   "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
+   "summary": "By Lewis Krauskopf and Saqib Iqbal Ahmed NEW YORK, Dec 4 (Reuters) - The US stock market's wobbly recovery will be tested next week by the final Federal Reserve meeting of 2026, and any hawkish policy",
+   "publisher": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html",
+   "at": "2026-12-04T16:13-05:00",
+   "tags": [
+    "Fed & rates",
+    "Earnings"
+   ]
+  },
+  {
    "title": "Oil falls after US employment declines, crude inventories build",
    "summary": "By Erwin Seba HOUSTON, Dec 4 (Reuters) - Oil prices extended losses on Friday after a disappointing US employment report and amid rising crude and fuel inventories in the world's biggest crude",
    "publisher": "Reuters",
@@ -302,16 +311,6 @@
    ]
   },
   {
-   "title": "Brazil's trade surplus rises 33% as higher oil prices boost exports",
-   "summary": "SAO PAULO/BRASILIA, Dec 4 (Reuters) - Brazil's trade surplus rose 33% year-on-year in November, official data showed on Friday, as higher global oil prices boosted the country's exports for another",
-   "publisher": "Reuters",
-   "url": "https://finance.yahoo.com/economy/articles/brazils-trade-surplus-rises-33-184206878.html",
-   "at": "2026-12-04T13:42-05:00",
-   "tags": [
-    "Energy"
-   ]
-  },
-  {
    "title": "Kevin Hassett Says November Jobs Report Doesn’t Signal Weakness: It’s 'What Full Employment Looks Like'",
    "summary": "In an interview with CNBC, Hassett said the U.S. economy now needs about 40,000 new jobs a month to keep unemployment steady.",
    "publisher": "Stocktwits",
@@ -333,18 +332,6 @@
    ]
   },
   {
-   "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
-   "summary": "A single report about OpenAI's revenue targets is rattling the market's biggest AI winners, and a Fed statement lands this afternoon with Treasury yields above 5%. Can the index shrug off the shock before the closing bell?",
-   "publisher": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/04/sp-500-today-nvidia-getting-hit-by-openai-miss-washington-scrutiny/",
-   "at": "2026-12-04T09:20-05:00",
-   "tags": [
-    "Fed & rates",
-    "Earnings",
-    "AI & chips"
-   ]
-  },
-  {
    "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
    "summary": "A single report about OpenAI's missed targets has AI stocks bracing for impact, and Treasury yields above 5% leave little cushion. With jobs data and a Fed statement looming, one number could decide whether tech steadies or slides further.",
    "publisher": "24/7 Wall St.",
@@ -357,46 +344,53 @@
    ]
   },
   {
-   "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
-   "summary": "A report claimed that OpenAI's annualized revenue was 20% below its internal fourth-quarter target. And Nvidia is missing the deadline to file its quarterly financial report.",
-   "publisher": "International Business Times",
-   "url": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540",
-   "at": "2026-12-04T16:03-05:00",
+   "title": "US Equity Indexes Edge Up Following Huang's Testimony, Mixed Macroeconomic Data This Week",
+   "summary": "US equity indexes eked out a gain after Jensen Huang, Nvidia's (NVDA) chief executive officer, testi",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-edge-following-212302906.html",
+   "at": "2026-12-04T16:23-05:00",
+   "tags": [
+    "AI & chips"
+   ]
+  },
+  {
+   "title": "Update: US Equity Indexes Drop as Mega-Cap Technology Slides Following OpenAI's Revenue Slowdown Speculation",
+   "summary": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-mega-212124106.html",
+   "at": "2026-12-04T16:21-05:00",
    "tags": [
     "Earnings",
     "AI & chips"
    ]
   },
   {
-   "title": "1 Reason to Buy Spotify Stock",
-   "summary": "Spotify reached 788 million monthly users, and that scale is now showing up in margins and free cash flow.",
+   "title": "TSX Closer: The Index Snaps a Seven-Session Rally as Technology, Base Metals and Energy Stocks Decline",
+   "summary": "The S&P/TSX Composite Index edged lower on Friday, snapping a seven-session rally as losses in infor",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-snaps-seven-212117641.html",
+   "at": "2026-12-04T16:21-05:00",
+   "tags": []
+  },
+  {
+   "title": "The Stock Market Just Did This for Only the 13th Time in 56 Years. Here's What History Says Comes Next.",
+   "summary": "The S&P 500 lost 8.6% in the week that ended Nov. 20. A look at every similar week since 1970 shows why the usual rebound story is incomplete.",
    "publisher": "Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/04/1-reason-to-buy-spotify-stock/",
-   "at": "2026-12-04T15:55-05:00",
+   "url": "https://www.fool.com/investing/2026/12/04/stock-market-did-this-13th-time-56-years-what-history-says-comes-next/",
+   "at": "2026-12-04T16:20-05:00",
    "tags": []
   },
   {
-   "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
-   "summary": "Energy stocks were mixed late Friday afternoon with the NYSE Energy Sector Index little changed, par",
-   "publisher": "MT Newswires",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-205225860.html",
-   "at": "2026-12-04T15:52-05:00",
+   "title": "Stocks Had Their Worst November in 18 Years. Here's What History Says Will Happen Next.",
+   "summary": "December has a strong record after a losing November. But the two years that broke the pattern hold the most useful lesson for long-term investors.",
+   "publisher": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/04/stocks-worst-november-18-years-what-history-says-happen-next/",
+   "at": "2026-12-04T16:19-05:00",
    "tags": []
-  },
-  {
-   "title": "Update: US Equity Indexes Retreat as OpenAI's Revenue Slowdown Rumors Sink Mega-Cap Technology",
-   "summary": "(Updates with index/price moves from the first paragraph.) US equity indexes fell as reports that",
-   "publisher": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-openai-204322395.html",
-   "at": "2026-12-04T15:43-05:00",
-   "tags": [
-    "Earnings",
-    "AI & chips"
-   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-04T16:11:18-05:00",
+  "asOf": "2026-12-04T16:41:25-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -407,35 +401,85 @@
   },
   "market": [
    {
-    "title": "PlasCred Circular Innovations GAAP EPS of C$0.00",
-    "url": "https://seekingalpha.com/news/4679721-plascred-circular-innovations-gaap-eps-of-c000",
-    "at": "2026-12-04T16:07-05:00",
+    "title": "Bunge to exit sugar trading after long market slump - Bloomberg",
+    "url": "https://seekingalpha.com/news/4679729-bunge-to-exit-sugar-trading-after-long-market-slump---bloomberg",
+    "at": "2026-12-04T16:37-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
    },
    {
-    "title": "Premium Global Income Split Fund PFD SHS declares CAD 0.0625 dividend",
-    "url": "https://seekingalpha.com/news/4679720-premium-global-income-split-fund-pfd-shs-declares-cad-0_0625-dividend",
-    "at": "2026-12-04T16:04-05:00",
+    "title": "Final revisions to CAMELS rating system focus on risks",
+    "url": "https://seekingalpha.com/news/4679722-final-revisions-to-camels-rating-system-focus-on-risks",
+    "at": "2026-12-04T16:36-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
    },
    {
-    "title": "Premium Global Income Split declares CAD 0.08 dividend",
-    "url": "https://seekingalpha.com/news/4679719-premium-global-income-split-declares-cad-0_08-dividend",
-    "at": "2026-12-04T16:04-05:00",
+    "title": "Uber's Lime to bid against Lyft for NYC bike-share contract --Bloomberg",
+    "url": "https://seekingalpha.com/news/4679709-ubers-lime-to-bid-against-lyft-for-nyc-bike-share-contract--bloomberg",
+    "at": "2026-12-04T16:32-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
    },
    {
-    "title": "Graco Inc. raises dividend by 5.1% to $0.31",
-    "url": "https://seekingalpha.com/news/4679717-graco-inc-raises-dividend-by-51-to-031",
-    "at": "2026-12-04T16:01-05:00",
+    "title": "Nasdaq slides 2% amid OpenAI concerns but holds steady for the week",
+    "url": "https://seekingalpha.com/news/4679737-nasdaq-slides-2-amid-openai-concerns-but-holds-steady-for-the-week",
+    "at": "2026-12-04T16:32-05:00",
     "kind": "news",
     "symbols": [],
+    "author": null
+   },
+   {
+    "title": "W. R. Berkley declares $0.10 dividend",
+    "url": "https://seekingalpha.com/news/4679738-w-r-berkley-declares-0_10-dividend",
+    "at": "2026-12-04T16:30-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Morningstar raises dividend by 10% to $0.55",
+    "url": "https://seekingalpha.com/news/4679734-morningstar-raises-dividend-by-10-to-055",
+    "at": "2026-12-04T16:26-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Omega Flex declares $0.34 dividend",
+    "url": "https://seekingalpha.com/news/4679732-omega-flex-declares-0_34-dividend",
+    "at": "2026-12-04T16:24-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Weyerhaeuser: Selling Timberlands While Waiting For A Recovery",
+    "url": "https://seekingalpha.com/article/4974981-weyerhaeuser-selling-timberlands-while-waiting-for-a-recovery",
+    "at": "2026-12-04T16:23-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "WFG",
+     "WFG:CA",
+     "RYN",
+     "WY"
+    ],
+    "author": null
+   },
+   {
+    "title": "AMD Has Been Dead Money For Long Enough",
+    "url": "https://seekingalpha.com/article/4974978-amd-has-been-dead-money-for-long-enough",
+    "at": "2026-12-04T16:10-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SSNLF",
+     "AMD",
+     "ZAMD:CA",
+     "AMD:CA"
+    ],
     "author": null
    },
    {
@@ -461,30 +505,6 @@
     "symbols": [
      "BBW"
     ],
-    "author": null
-   },
-   {
-    "title": "Popular 6.125% Cumulative Monthly Income Trust Preferred Securities declares $0.1276 dividend",
-    "url": "https://seekingalpha.com/news/4679715-popular-6_125-percent-cumulative-monthly-income-trust-preferred-securities-declares-0_1276",
-    "at": "2026-12-04T15:58-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Popular 6.375 PFD A shares declares $0.1328 dividend",
-    "url": "https://seekingalpha.com/news/4679714-popular-6_375-pfd-a-shares-declares-0_1328-dividend",
-    "at": "2026-12-04T15:58-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "PACCAR upgraded, WAB cut at Jefferies; Caterpillar remains top machinery pick",
-    "url": "https://seekingalpha.com/news/4679703-paccar-upgraded-wab-cut-at-jefferies-caterpillar-remains-top-machinery-pick",
-    "at": "2026-12-04T15:51-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -593,36 +613,6 @@
      "LLY"
     ],
     "author": null
-   },
-   {
-    "title": "My 2027 Software Outlook: 2 Stocks To Buy And 2 To Avoid",
-    "url": "https://seekingalpha.com/article/4974952-my-2027-software-outlook-2-stocks-to-buy-and-2-to-avoid",
-    "at": "2026-12-04T14:39-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SMH",
-     "PLTR",
-     "PLTR:CA",
-     "ZPLT:CA",
-     "CRWD",
-     "PANW"
-    ],
-    "author": null
-   },
-   {
-    "title": "AI Is Testing The Locks. Who Pays To Change Them?",
-    "url": "https://seekingalpha.com/article/4974968-ai-testing-locks-who-pays-to-change-them",
-    "at": "2026-12-04T14:35-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "WTAI",
-     "THNQ",
-     "LRNZ",
-     "AIQ",
-     "UBOT",
-     "ARTY"
-    ],
-    "author": null
    }
   ],
   "tickers": [],
@@ -631,16 +621,16 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-04T16:11:18-05:00"
+  "lastGood": "2026-12-04T16:41:25-05:00"
  },
  "digest": {
   "date": "2026-12-04",
   "title": "Daily brief — Friday, December 4, 2026",
-  "generatedAt": "2026-12-04T16:11-05:00",
+  "generatedAt": "2026-12-04T16:41-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -1.50%, Nasdaq 100 -2.64%, Dow -0.81%, Russell 2000 -0.32%. VIX 21.7; 10-yr yield 5.02% (-5 bp); WTI $83.20 (-1.38%); gold $3,810 (+1.02%). Tech lagged the Dow: money rotated out of technology. Volatility is elevated (VIX above 20)."
+    "text": "S&P 500 -1.50%, Nasdaq 100 -2.64%, Dow -0.81%, Russell 2000 -0.33%. VIX 21.7; 10-yr yield 5.02% (-5 bp); WTI $83.02 (-1.59%); gold $3,811 (+1.07%). Tech lagged the Dow: money rotated out of technology. Volatility is elevated (VIX above 20)."
    },
    {
     "head": "Trend filter",
@@ -652,10 +642,21 @@
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Earnings (10), AI & chips (9), Fed & rates (5), Corporate (3)."
+    "text": "Earnings (9), AI & chips (8), Fed & rates (5), Corporate (2)."
    }
   ],
   "headlines": [
+   {
+    "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html",
+    "publisher": "Reuters",
+    "at": "2026-12-04T16:13-05:00",
+    "summary": "By Lewis Krauskopf and Saqib Iqbal Ahmed NEW YORK, Dec 4 (Reuters) - The US stock market's wobbly recovery will be tested next week by the final Federal Reserve meeting of 2026, and any hawkish policy",
+    "tags": [
+     "Fed & rates",
+     "Earnings"
+    ]
+   },
    {
     "title": "Oil falls after US employment declines, crude inventories build",
     "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html",
@@ -684,16 +685,6 @@
     "summary": "As the Fed prepares for another rate decision, movements in the bond market threaten to complicate its plans.",
     "tags": [
      "Fed & rates"
-    ]
-   },
-   {
-    "title": "Brazil's trade surplus rises 33% as higher oil prices boost exports",
-    "url": "https://finance.yahoo.com/economy/articles/brazils-trade-surplus-rises-33-184206878.html",
-    "publisher": "Reuters",
-    "at": "2026-12-04T13:42-05:00",
-    "summary": "SAO PAULO/BRASILIA, Dec 4 (Reuters) - Brazil's trade surplus rose 33% year-on-year in November, official data showed on Friday, as higher global oil prices boosted the country's exports for another",
-    "tags": [
-     "Energy"
     ]
    }
   ],
