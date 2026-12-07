@@ -1,181 +1,229 @@
 {
- "asOf": "2026-12-04T19:42:04-05:00",
+ "asOf": "2026-12-07T09:42:29-05:00",
  "sections": [
   {
-   "ticker": "BE",
-   "name": "BE",
-   "role": "watch-long",
-   "dayChangePct": null,
-   "unrealizedPct": null,
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "role": "long",
+   "dayChangePct": -11.92,
+   "unrealizedPct": -0.05,
    "items": [
     {
-     "title": "This stock rose 35% on SpaceX anointment, with 62% potential upside, one analyst says",
-     "summary": "The Week in Stocks: What CIBC's top 10 investing ideas are for December, where analysts see the price of gold going and more",
-     "publisher": "Financial Post",
-     "url": "https://financialpost.com/investing/stock-rose-35-spacex-anointment-potential-upside/",
-     "at": "2026-12-04T17:45-05:00",
+     "title": "Factbox-Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+     "summary": "Dec 7 (Reuters) - Tesla has ended merger talks with SpaceX, it said on Monday, after the two companies failed to agree on terms including valuation, dealing a potential blow to Elon Musk's plans to",
+     "publisher": "Reuters",
+     "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html",
+     "at": "2026-12-07T09:38-05:00",
      "tags": [
-      "Analysts"
+      "Corporate"
      ]
     },
     {
-     "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble",
-     "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Jobs unexpectedly fell in November.",
+     "title": "Elon Musk and Jensen Huang are not above corporate governance rules. Investors need to remember that.",
+     "summary": "Eyes on corporate governance basics.",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/elon-musk-and-jensen-huang-are-not-above-corporate-governance-rules-investors-need-to-remember-that-143254991.html",
+     "at": "2026-12-07T09:32-05:00",
+     "tags": []
+    },
+    {
+     "title": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
+     "summary": "Dow futures were steady but Nasdaq futures fell as Elon Musk's Tesla and SpaceX ended merger talks. Nvidia dropped.",
      "publisher": "Investor's Business Daily",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo",
-     "at": "2026-12-04T16:28-05:00",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
+     "at": "2026-12-07T09:27-05:00",
+     "tags": [
+      "AI & chips",
+      "Corporate"
+     ]
+    },
+    {
+     "title": "Retail investors just cut their Nvidia buying in half, Anthropic by 70%",
+     "summary": "Retail traders are finally buying more than Nvidia and Anthropic, with SanDisk and SpaceX leading the way.",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/retail-investors-just-cut-their-nvidia-buying-in-half-anthropic-by-70-142704613.html",
+     "at": "2026-12-07T09:27-05:00",
+     "tags": [
+      "AI & chips"
+     ]
+    }
+   ]
+  },
+  {
+   "ticker": "MWH",
+   "name": "SOLV Energy, Inc.",
+   "role": "long",
+   "dayChangePct": -9.23,
+   "unrealizedPct": -0.05,
+   "items": [
+    {
+     "title": "SOLV Energy stock drops as company launches 10M share offering",
+     "summary": "Investing.com -- SOLV Energy Inc (NASDAQ:MWH) stock fell 6.5% in premarket trade Monday after the company announced a public offering of 10 million Class A common shares.",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/solv-energy-stock-drops-company-141943262.html",
+     "at": "2026-12-07T09:19-05:00",
+     "tags": []
+    },
+    {
+     "title": "3 US Infrastructure Stocks Backed by Onshoring and Power Demand",
+     "summary": "Global investing is quietly being rewired as geopolitics, supply chain shifts and rising state intervention challenge the old Buffett-style playbook that leaned heavily on giant US multinationals. Regional infrastructure and onshoring beneficiaries sit at the …",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-infrastructure-stocks-backed-020839610.html",
+     "at": "2026-12-06T21:08-05:00",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "role": "long",
+   "dayChangePct": -6.66,
+   "unrealizedPct": -0.05,
+   "items": [
+    {
+     "title": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management’s “Tone at the Top”",
+     "summary": "Key TakeawaysNvidia fell 7% after missing its 10-Q deadline and disclosing a material weakness in its internal controls. The filing faults management’s “tone at the top,” but Nvidia says its past results stand.",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/nvidia-sinks-7-on-delayed-10-q-as-filing-faults-managements-tone-at-the-top?ref=yahoofinance&tlnk=yf-261207-2x894g3h",
+     "at": "2026-12-07T09:34-05:00",
+     "tags": [
+      "Earnings",
+      "AI & chips"
+     ]
+    },
+    {
+     "title": "2 Legends, 1 Bubble: Julian Robertson Quit and Stanley Druckenmiller Chased Tech in 2000",
+     "summary": "One legend sat out the dot-com mania and lost his firm. Another bailed, then bought the top and torched billions. With AI chips shaking Wall Street again, their opposite mistakes hold a warning for anyone deciding whether to stay in or step aside.",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/07/2-legends-1-bubble-julian-robertson-quit-and-stanley-druckenmiller-chased-tech-in-2000/",
+     "at": "2026-12-07T09:23-05:00",
      "tags": [
       "AI & chips"
      ]
     },
     {
-     "title": "This Is the Year's Top Stock -- and It's Not Even Close",
-     "summary": "Just 15 S&P 500 stocks have doubled this year. One is up 734%.",
-     "publisher": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/",
-     "at": "2026-12-04T16:17-05:00",
-     "tags": []
+     "title": "Intel Is Falling Despite Reported Tesla Chip Talks. Is the Selloff a Buying Opportunity?",
+     "summary": "A reported Tesla chip conversation should have been good news for Intel, yet the stock slid anyway. Behind the drop sits a sharp shift in Wall Street's quarterly math, and a foundry bet that could still pay off or break the thesis.",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/07/intel-is-falling-despite-reported-tesla-chip-talks-is-the-selloff-a-buying-opportunity/",
+     "at": "2026-12-07T09:03-05:00",
+     "tags": [
+      "Earnings",
+      "AI & chips"
+     ]
     },
     {
-     "title": "Why Data Center Builders Are Rushing to Go Off-Grid",
-     "summary": "AI data center developers are accelerating plans to build their own off-grid power plants to avoid grid delays and political backlash.",
-     "publisher": "Barrons.com",
-     "url": "https://www.barrons.com/articles/bloom-diamondback-energy-stock-data-centers-ai-9743caff?siteid=yhoof2&yptr=yahoo",
-     "at": "2026-12-04T14:48-05:00",
+     "title": "Broadcom Reports Into an AI Chip Selloff. What Investors Should Watch",
+     "summary": "Broadcom has beaten earnings nine quarters running, yet one of those beats still triggered a double-digit drop. With results due December 9, the real test may hinge on a single margin number, not the AI revenue headline.",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/07/broadcom-reports-into-an-ai-chip-selloff-what-investors-should-watch/",
+     "at": "2026-12-07T08:47-05:00",
+     "tags": [
+      "Earnings",
+      "AI & chips"
+     ]
+    }
+   ]
+  },
+  {
+   "ticker": "RBLX",
+   "name": "Roblox Corporation",
+   "role": "short",
+   "dayChangePct": 11.18,
+   "unrealizedPct": -0.05,
+   "items": [
+    {
+     "title": "Roblox On Verge Of ‘Major Supply-Side Boom,’ Says BofA – Analyst Raises RBLX Price Target By 67%",
+     "summary": "BofA says Roblox’s AI coding tools have sharply reduced game development costs and timelines, positioning the platform for further industry leadership.",
+     "publisher": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/roblox-on-verge-of-major-supply-side-boom-says-bof-a-analyst-raises-rblx-price-target-by-67/cN5WSDXR9Mh",
+     "at": "2026-12-07T08:39-05:00",
      "tags": [
       "Analysts",
       "AI & chips"
      ]
-    }
-   ]
-  },
-  {
-   "ticker": "OUST",
-   "name": "OUST",
-   "role": "watch-long",
-   "dayChangePct": null,
-   "unrealizedPct": null,
-   "items": [
-    {
-     "title": "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
-     "summary": "Exyn Technologies announced that it has integrated Ouster's Rev8 OS1 native color lidar into the Nexys autonomous mobile mapping platform, expanding Exyn's hardware ecosystem while keeping support for multiple sensor manufacturers and aligning with U.S. supply…",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/does-earnings-beat-change-bull-011312623.html",
-     "at": "2026-12-03T20:13-05:00",
-     "tags": [
-      "Earnings"
-     ]
     },
     {
-     "title": "Why Is Ouster (OUST) Down 0.8% Since Last Earnings Report?",
-     "summary": "Ouster (OUST) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-ouster-oust-down-0-153017799.html",
-     "at": "2026-12-03T10:30-05:00",
+     "title": "Roblox Shares Rise 6.11% as Bank of America Upgrades Stock to Buy, Citing AI Game Development Tools",
+     "summary": "Roblox (NYSE:RBLX) shares rose 6. 11% after Bank of America upgraded the video game platform operator to Buy, citing the potential for its artificial intelligence-powered coding tools to accelerate game development and expand the supply of content on its platf…",
+     "publisher": "InvestorsHub",
+     "url": "https://investorshub.advfn.com/market-news/article/41339/roblox-shares-rise-6-11-as-bank-of-america-upgrades-stock-to-buy-citing-ai-game-development-tools",
+     "at": "2026-12-07T07:01-05:00",
      "tags": [
-      "Earnings"
-     ]
-    }
-   ]
-  },
-  {
-   "ticker": "MPWR",
-   "name": "MPWR",
-   "role": "watch-long",
-   "dayChangePct": null,
-   "unrealizedPct": null,
-   "items": [
-    {
-     "title": "Intel Sinks 6% as Report That OpenAI Missed Its Revenue Target Hits AI Chip Stocks",
-     "summary": "Key TakeawaysIntel fell 6% today on a report that OpenAI’s revenue stalled nearly 20% below its internal target, and Astera Labs, Monolithic Power Systems and Lam Research fell with it. Intel’s CFO said this week that doubling its server chip capacity in 2027 …",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/intel-sinks-6-as-report-that-openai-missed-its-revenue-target-hits-ai-chip-stocks?ref=yahoofinance&tlnk=yf-261204-9m6c98hx",
-     "at": "2026-12-04T09:49-05:00",
-     "tags": [
-      "Earnings",
+      "Analysts",
       "AI & chips"
      ]
     },
     {
-     "title": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
-     "summary": "Key TakeawaysASE Technology rose 5% today in a broad chip rally, alongside Amkor, NXP and Monolithic Power. ASE had no news of its own: the rally followed Goldman Sachs’s new chip calls and a forecast of a longer memory shortage.",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/ase-technology-soars-5-amkor-up-5-as-chip-stocks-rebound?ref=yahoofinance&tlnk=yf-261203-gv8cvq98",
-     "at": "2026-12-03T13:15-05:00",
-     "tags": [
-      "Earnings",
-      "AI & chips"
-     ]
-    },
-    {
-     "title": "Monolithic Power Systems And 2 AI Hardware Stocks To Watch",
-     "summary": "The NSA’s urgent call for quantum safe encryption has put secure computing hardware in the spotlight, and the companies that design, manufacture and equip advanced chips are at the center of that discussion. Investors are watching closely as demand for more po…",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/monolithic-power-systems-2-ai-171210710.html",
-     "at": "2026-12-03T12:12-05:00",
-     "tags": [
-      "AI & chips"
-     ]
-    },
-    {
-     "title": "Monolithic Power Systems (MPWR): Can Rising Competition Justify Artisan Partners’ Exit?",
-     "summary": "Artisan Partners, an investment management company, released its third-quarter 2026 investor letter for the “Artisan Mid Cap Fund”. A copy of the letter can be downloaded here. In Q3 2026, the Artisan Mid Cap Fund reported negative absolute returns but outperf…",
-     "publisher": "Insider Monkey",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/monolithic-power-systems-mpwr-rising-161627131.html",
-     "at": "2026-12-03T11:16-05:00",
-     "tags": [
-      "Earnings"
-     ]
-    }
-   ]
-  },
-  {
-   "ticker": "TTAN",
-   "name": "TTAN",
-   "role": "watch-long",
-   "dayChangePct": null,
-   "unrealizedPct": null,
-   "items": [
-    {
-     "title": "ServiceTitan earnings analysis: questions answered and next catalysts",
-     "summary": "Investing.com -- ServiceTitan Inc (TTAN) fell 8.88% to $71.32 on Dec 3, the day of the print. It then rebounded about 10% to $78.54 on Dec 4 (as of 3:02 PM EST). The fiscal Q3 results were solid, but the market was waiting for faster monetization. The reversal…",
+     "title": "Roblox stock jumps on BofA upgrade to Buy",
+     "summary": "Investing.com -- Roblox (NYSE:RBLX) stock rose 6.11% after Bank of America upgraded the stock to Buy, citing the company's artificial intelligence coding tools as a catalyst for a potential supply-side expansion in game creation.",
      "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/servicetitan-earnings-analysis-questions-answered-204116191.html",
-     "at": "2026-12-04T15:41-05:00",
+     "url": "https://finance.yahoo.com/technology/ai/articles/roblox-stock-jumps-bofa-upgrade-114831654.html",
+     "at": "2026-12-07T06:48-05:00",
      "tags": [
-      "Earnings"
+      "Analysts",
+      "AI & chips"
      ]
     },
     {
-     "title": "ServiceTitan (TTAN) Q3 2027 Earnings Call Transcript",
-     "summary": "Record free cash flow shaped a quarter defined by AI rollouts.",
+     "title": "AMC Entertainment vs. Roblox: Which Stock Is a Better Buy for 2027?",
+     "summary": "Roblox's 138 million daily active users contrast sharply with AMC's roughly 9,600 screens, but the two stocks differ even more on valuation and debt.",
      "publisher": "Motley Fool",
-     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/04/servicetitan-ttan-q3-2027-earnings-call-transcript/",
-     "at": "2026-12-04T10:28-05:00",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/04/amc-entertainment-vs-roblox-which-stock-is-a-better-buy-for-2027/",
+     "at": "2026-12-04T15:08-05:00",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "role": "short",
+   "dayChangePct": 4.69,
+   "unrealizedPct": -0.05,
+   "items": [
+    {
+     "title": "F5’s $900 Million Zenity Deal Is a Bet That AI Agents Need Bodyguards",
+     "summary": "F5 just paid a startup's founders roughly $100 million each to police software that acts with an employee's authority. The growth boost looks tiny, the margin hit is real, and one upcoming earnings report will show whether the gamble works.",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/05/f5s-900-million-zenity-deal-is-a-bet-that-ai-agents-need-bodyguards/",
+     "at": "2026-12-05T11:27-05:00",
      "tags": [
       "Earnings",
-      "AI & chips"
+      "AI & chips",
+      "Corporate"
      ]
     },
     {
-     "title": "ServiceTitan Inc (TTAN) (Q3 2027) Earnings Call Highlights: Record Free Cash Flow, Raised Max ...",
-     "summary": "AI-generated: ServiceTitan Inc (TTAN) posted 19% revenue growth and $54.6 million in record free cash flow while lifting its FY27 Max enrollment outlook to nearly 800 locations and unveiling an AI-driven",
-     "publisher": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/servicetitan-inc-ttan-q3-2027-002025467.html",
-     "at": "2026-12-03T19:20-05:00",
+     "title": "F5 (FFIV) Is Back In The Spotlight, But What Is Drawing Attention?",
+     "summary": "Zenity deal and AI partnerships move F5 into the AI security spotlight F5 (FFIV) has become a focal point for AI security investors after agreeing to buy Zenity for about US$700 million and partnering with SCX.ai on sovereign AI inference in Australia and New …",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-back-spotlight-drawing-161102566.html",
+     "at": "2026-12-05T11:11-05:00",
      "tags": [
-      "Earnings",
-      "AI & chips"
+      "AI & chips",
+      "Corporate"
      ]
     },
     {
-     "title": "ServiceTitan Q3 Earnings Call Highlights",
-     "summary": "ServiceTitan (NASDAQ:TTAN) reported 19% revenue growth in its fiscal third quarter and raised its year-end target for locations enrolled in Max, its AI product for contractors, after what executives described as strong customer demand. The company posted reven…",
-     "publisher": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/transcript-servicetitan-q3-earnings-call-highlights-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "at": "2026-12-03T19:14-05:00",
+     "title": "F5 (FFIV) Stock Could Be 19% Above Fair Value After AI Security Deal",
+     "summary": "F5 has delivered a powerful run over the past few years, and the latest surge in the share price puts fresh focus on what investors are really paying for. With the stock now reflecting a string of strong multi year returns, the question is how well that price …",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-stock-could-19-121033688.html",
+     "at": "2026-12-05T07:10-05:00",
      "tags": [
-      "Earnings",
+      "AI & chips",
+      "Corporate"
+     ]
+    },
+    {
+     "title": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
+     "summary": "F5 (NasdaqGS: FFIV) agreed to acquire AI agent security provider Zenity for about US$700 million. The Zenity deal is intended to fold intent based AI agent security into F5's existing application and API platform. F5 also entered an AI security partnership wit…",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/f5-ffiv-buys-zenity-700-111540850.html",
+     "at": "2026-12-05T06:15-05:00",
+     "tags": [
       "AI & chips",
       "Corporate"
      ]
@@ -183,86 +231,190 @@
    ]
   },
   {
-   "ticker": "VSXY",
-   "name": "VSXY",
+   "ticker": "SHOP",
+   "name": "Shopify Inc.",
+   "role": "short",
+   "dayChangePct": 7.04,
+   "unrealizedPct": -0.05,
+   "items": [
+    {
+     "title": "Walmart Says Instant Checkout Converted at “Roughly a Third” the Rate of Its Site. Amazon Was Right to Block Bots",
+     "summary": "Key TakeawaysWalmart found that ChatGPT’s Instant Checkout converted at roughly a third of the rate of its own site, with smaller baskets. That supports Amazon and eBay keeping outside shopping bots off their sites, where shoppers see the ads and extras that p…",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597",
+     "at": "2026-12-06T18:05-05:00",
+     "tags": []
+    },
+    {
+     "title": "Shopify Merchants Sold $18.1 Billion Over Black Friday Weekend. Here's Why That Matters for Investors.",
+     "summary": "Shopify's record holiday weekend says a lot about the momentum in the business, after the stock's recent pullback.",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/06/shopify-merchants-sold-usd18-1-billion-over-black-friday-weekend-here-s-why-that-matters-for-investors/",
+     "at": "2026-12-06T05:35-05:00",
+     "tags": []
+    },
+    {
+     "title": "What Is Shopify (SHOP) Changing With AI Search Ads And Shipping Tracking?",
+     "summary": "Shopify (NasdaqGS: SHOP) has introduced paid placements within its Catalog AI Agents Search, allowing merchants to fund promoted product slots. Developers on Shopify's platform can now earn commissions from these sponsored catalog placements linked to their AI…",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/shopify-shop-changing-ai-search-080711590.html",
+     "at": "2026-12-06T03:07-05:00",
+     "tags": [
+      "AI & chips"
+     ]
+    },
+    {
+     "title": "10 High-Flying Stocks That Can’t Risk an Earnings Miss",
+     "summary": "A Reuters report dated November 24 said S&P 500 earnings are forecast to grow 16.4% in 2027, compared with estimated growth of 37.1% for 2026. The figures came from Tajinder Dhillon, a head of earnings and equity research. In the same report, a poll of 42 stra…",
+     "publisher": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/10-high-flying-stocks-t-180456363.html",
+     "at": "2026-12-05T13:04-05:00",
+     "tags": [
+      "Earnings"
+     ]
+    }
+   ]
+  },
+  {
+   "ticker": "P",
+   "name": "P",
    "role": "watch-long",
    "dayChangePct": null,
    "unrealizedPct": null,
    "items": [
     {
-     "title": "Victoria's Secret is shutting down a brand its fans will miss",
-     "summary": "Victoria’s Secret is closing a brand it bought for $400 million as its stock drops after its earnings report.",
-     "publisher": "TheStreet",
-     "url": "https://www.thestreet.com/retail/victorias-secret-adore-me-brand-closure",
-     "at": "2026-12-04T19:00-05:00",
-     "tags": [
-      "Earnings"
-     ]
-    },
-    {
-     "title": "Victoria's Secret's Strong Sales Growth Offset by Cost Pressures, UBS Says",
-     "summary": "Victoria's Secret's (VSXY) stronger sales are translating into more muted earnings performance as el",
-     "publisher": "MT Newswires",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/victoria-apos-secret-apos-strong-200331423.html",
-     "at": "2026-12-04T15:03-05:00",
-     "tags": [
-      "Earnings"
-     ]
-    },
-    {
-     "title": "Victoria’s Secret Stock Crashes 28% as It Shuts Down Adore Me",
-     "summary": "The retailer beat its own sales forecast and raised its outlook, yet investors fled anyway. A hidden squeeze on profit, a $400 million acquisition now being scrapped, and a stubborn freight problem explain why the market refused to cheer.",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/04/victorias-secret-stock-crashes-28-as-it-shuts-down-adore-me/",
-     "at": "2026-12-04T13:22-05:00",
+     "title": "Everpure Sees Hyperscaler Revenue Grow as Enterprise Storage Demand Holds Strong",
+     "summary": "Everpure (NYSE:P) is seeing robust demand for its core enterprise storage business while revenue from its hyperscaler customers is beginning to contribute materially, Chief Technology and Growth Officer Rob Lee said at the UBS Global Technology and AI Conferen…",
+     "publisher": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/event-everpure-sees-hyperscaler-revenue-grow-as-enterprise-storage-demand-holds-strong-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "at": "2026-12-04T20:12-05:00",
      "tags": [
       "Earnings",
-      "Corporate"
-     ]
-    },
-    {
-     "title": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong",
-     "summary": "The stock market indexes rose for the week, but the S&P 500 and Nasdaq lost key levels Friday on OpenAI and Nvidia news.",
-     "publisher": "Investor's Business Daily",
-     "url": "https://www.investors.com/news/stock-market-review-nasdaq-slashes-weekly-gains-on-nvidia-openai-reports-cybersecurity-strong/?src=A00220&yptr=yahoo",
-     "at": "2026-12-04T12:03-05:00",
-     "tags": [
       "AI & chips"
      ]
     }
    ]
   },
   {
-   "ticker": "CGON",
-   "name": "CGON",
+   "ticker": "SEI",
+   "name": "SEI",
    "role": "watch-long",
    "dayChangePct": null,
    "unrealizedPct": null,
    "items": [
     {
-     "title": "UroGen's Zusduri Seen Maintaining Advantage Over Rival Bladder Cancer Treatment, Oppenheimer Says",
-     "summary": "UroGen Pharma's (URGN) Zusduri appears likely to retain an advantage over competing treatments for r",
-     "publisher": "MT Newswires",
-     "url": "https://finance.yahoo.com/healthcare/articles/urogen-apos-zusduri-seen-maintaining-192427785.html",
-     "at": "2026-12-04T14:24-05:00",
-     "tags": []
-    },
-    {
-     "title": "5 Stocks that Insiders Are Buying Right Now",
-     "summary": "Bloomberg reported on November 30, with one trading day still to go, that the monthly ratio of insider buys to sells stood at 0.56, its highest level since May 2025, based on Washington Service data. Sellers have historically outnumbered buyers, as executives …",
-     "publisher": "Insider Monkey",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-insiders-buying-now-192027504.html",
-     "at": "2026-12-04T14:20-05:00",
+     "title": "Solaris Energy Infrastructure, Inc. (SEI) Up 47.8% Since Last Earnings Report: Can It Continue?",
+     "summary": "Solaris Energy Infrastructure, Inc. (SEI) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/solaris-energy-infrastructure-inc-sei-153026111.html",
+     "at": "2026-12-04T10:30-05:00",
      "tags": [
-      "Corporate"
+      "Earnings"
+     ]
+    }
+   ]
+  },
+  {
+   "ticker": "ENTG",
+   "name": "ENTG",
+   "role": "watch-long",
+   "dayChangePct": null,
+   "unrealizedPct": null,
+   "items": [
+    {
+     "title": "3 Top-Ranked AI Semiconductor Equipment Stocks Set to Thrive in 2027",
+     "summary": "FORM, Q and ENTG are three top-ranked AI chip equipment stocks that are poised to benefit from AI demand, solid guidance and rising earnings estimates in 2027.",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-top-ranked-ai-semiconductor-131700236.html",
+     "at": "2026-12-07T08:17-05:00",
+     "tags": [
+      "Earnings",
+      "AI & chips"
+     ]
+    }
+   ]
+  },
+  {
+   "ticker": "TCOM",
+   "name": "TCOM",
+   "role": "watch-long",
+   "dayChangePct": null,
+   "unrealizedPct": null,
+   "items": [
+    {
+     "title": "Trip.com Group (TCOM) Stock Gets Fair Value Trim As Analysts Split On Earnings Reset",
+     "summary": "The latest update on Trip.com Group includes a small trim to the Fair Value estimate, moving from US$58.52 to US$56.36 as analysts refresh their valuation work. Behind the adjustment is a split Street view, with some research teams focused on an earnings reset…",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trip-com-group-tcom-stock-041505339.html",
+     "at": "2026-12-04T23:15-05:00",
+     "tags": [
+      "Earnings",
+      "Analysts"
      ]
     },
     {
-     "title": "CG Oncology (CGON) Could Be 7% Undervalued After Phase 3 Trial Results",
-     "summary": "Why the PIVOT-006 update matters for CG Oncology CG Oncology (CGON) put fresh clinical data in the spotlight after announcing positive topline results from its Phase 3 PIVOT-006 trial in intermediate-risk and high-grade Ta NMIBC, including a 68% reduction in r…",
+     "title": "Is Trip.com Group (NasdaqGS:TCOM) Undervalued After Its Legal Setback?",
+     "summary": "Trip.com Group stock has seen a sharp reset in 2026, and with legal and regulatory questions now in the mix, the real issue is how well its current share price reflects the earnings power of the travel platform. After such a volatile stretch, the central quest…",
      "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/healthcare/articles/cg-oncology-cgon-could-7-031534519.html",
-     "at": "2026-12-02T22:15-05:00",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trip-com-group-nasdaqgs-tcom-021522618.html",
+     "at": "2026-12-04T21:15-05:00",
+     "tags": [
+      "Policy & politics",
+      "Earnings"
+     ]
+    },
+    {
+     "title": "Trip.com Group (TCOM) Stock Dropped, So What Is Driving Attention Now?",
+     "summary": "Trip.com Group (TCOM) is back in focus after regulators in China escalated an antitrust probe and Kaplan Fox & Kilsheimer LLP launched a class action lawsuit tied to the investigation. The Trip.com Group share price has come under pressure, with a 1-day share …",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trip-com-group-tcom-stock-191441166.html",
+     "at": "2026-12-04T14:14-05:00",
+     "tags": [
+      "Policy & politics"
+     ]
+    },
+    {
+     "title": "Should Strong International Growth Require Action From Trip.com Stock Investors?",
+     "summary": "Trip.com Group reported third quarter 2026 revenue of CNY 19,253 million with net income of CNY 4,824 million and lower earnings per share versus a year earlier, alongside new guidance that points to revenue momentum improving from the second half of 2027 base…",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/strong-international-growth-require-action-182023084.html",
+     "at": "2026-12-04T13:20-05:00",
+     "tags": [
+      "Earnings"
+     ]
+    }
+   ]
+  },
+  {
+   "ticker": "MORN",
+   "name": "MORN",
+   "role": "watch-long",
+   "dayChangePct": null,
+   "unrealizedPct": null,
+   "items": [
+    {
+     "title": "International Stocks Are Hot, but Here's What Most Investors Get Wrong",
+     "summary": "Diversification is necessary to protect assets in the long run, but hype can easily cause investors to chase gains in international equities. Here's what's up.",
+     "publisher": "MoneyLion",
+     "url": "https://moneylion.com/trending/money/international-stocks-hot-what-most-investors-get-wrong",
+     "at": "2026-12-04T12:00-05:00",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "ticker": "FIGR",
+   "name": "FIGR",
+   "role": "watch-long",
+   "dayChangePct": null,
+   "unrealizedPct": null,
+   "items": [
+    {
+     "title": "5 Best All-Time Low Stocks to Buy for 2027",
+     "summary": "Does an All-Time Low Make a Stock a Bargain? An all-time low can make a stock look tempting. But a recovery requires more than a beaten-down share price. Investors need evidence that the business can stabilize, fund its operations, and improve earnings without…",
+     "publisher": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-time-low-stocks-005928036.html",
+     "at": "2026-12-05T19:59-05:00",
      "tags": [
       "Earnings"
      ]
@@ -272,413 +424,663 @@
  ],
  "market": [
   {
-   "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-   "summary": "Investing.com -- Cheniere Energy Inc (NYSE:LNG) shares climbed 4.7% in after-hours trading Friday following an announcement from S&P Dow Jones Indices that the liquefied natural gas producer will join the S&P 500 later this month. Roivant Sciences Ltd (NASDAQ:…",
-   "publisher": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-231937563.html",
-   "at": "2026-12-04T18:19-05:00",
+   "title": "Oil rises as tanker attacks add to supply concerns",
+   "summary": "By Stephanie Kelly LONDON, Dec 7 (Reuters) - Oil prices edged higher on Monday as attacks on tankers in the Middle East prompted renewed concerns about global supplies.",
+   "publisher": "Reuters",
+   "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
+   "at": "2026-12-07T09:30-05:00",
    "tags": [
-    "Earnings",
     "Energy"
    ]
   },
   {
-   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
-   "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-   "publisher": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
-   "at": "2026-12-04T18:10-05:00",
+   "title": "Jeremy Siegel Says ‘One And Done Might Be The Best’ For Fed As Markets Price In More Hikes In 2027",
+   "summary": "The economist said signs that more Fed policymakers favor no further rate increases could be “quite bullish for the market this week.\"",
+   "publisher": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jeremy-siegel-says-one-and-done-might-be-the-best-for-fed-as-markets-price-in-more-hikes-in-2027/cN5Wl3XR9Mi",
+   "at": "2026-12-07T09:26-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
+  },
+  {
+   "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+   "summary": "A collapsed mega-merger, a DOJ probe and a heavyweight chip stock in freefall have the index starting the week bruised. Yet one quiet signal suggests the panic may be smaller than it looks, and a 2 p.m. Fed statement could change the picture.",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/07/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-2/",
+   "at": "2026-12-07T09:20-05:00",
+   "tags": [
+    "Fed & rates",
+    "Policy & politics",
+    "AI & chips",
+    "Corporate"
+   ]
+  },
+  {
+   "title": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
+   "summary": "Investing.com -- U.S. stocks fell Friday as selling in artificial intelligence names intensified, leaving the major averages roughly flat for the week heading into a pivotal Federal Reserve meeting.",
+   "publisher": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-141634754.html",
+   "at": "2026-12-07T09:16-05:00",
    "tags": [
     "Fed & rates",
     "AI & chips"
    ]
   },
   {
-   "title": "Hedge funds boost bullish Brent oil bets at fastest pace since August",
-   "summary": "Investing.com -- Hedge funds increased their bullish bets on Brent crude oil at the fastest pace since August, as renewed violence in the Middle East shifted attention away from concerns about an oversupply of oil.",
-   "publisher": "Investing.com",
-   "url": "https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html",
-   "at": "2026-12-04T17:15-05:00",
-   "tags": [
-    "Energy"
-   ]
-  },
-  {
-   "title": "Energy & Utilities Roundup: Market Talk",
-   "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities.",
-   "publisher": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?siteid=yhoof2&yptr=yahoo",
-   "at": "2026-12-04T16:57-05:00",
-   "tags": [
-    "Energy"
-   ]
-  },
-  {
-   "title": "Oil falls after US employment declines, crude inventories build",
-   "summary": "By Erwin Seba HOUSTON, Dec 4 (Reuters) - Oil prices extended losses on Friday after a disappointing US employment report and amid rising crude and fuel inventories in the world's biggest crude",
-   "publisher": "Reuters",
-   "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html",
-   "at": "2026-12-04T15:15-05:00",
-   "tags": [
-    "Energy"
-   ]
-  },
-  {
-   "title": "Kevin Hassett Says November Jobs Report Doesn’t Signal Weakness: It’s 'What Full Employment Looks Like'",
-   "summary": "In an interview with CNBC, Hassett said the U.S. economy now needs about 40,000 new jobs a month to keep unemployment steady.",
-   "publisher": "Stocktwits",
-   "url": "https://stocktwits.com/news-articles/markets/equity/kevin-hassett-says-november-jobs-report-doesn-t-signal-weakness-it-s-what-full-employment-looks-like/cN5ITdeR9sO",
-   "at": "2026-12-04T11:34-05:00",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "summary": "Two of Wall Street's most widely held stocks are sliding before the opening bell, and neither move has a clear explanation. With a Fed decision looming midweek, the real test for tech may be what comes after the rate call.",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/",
+   "at": "2026-12-07T09:15-05:00",
    "tags": [
     "Fed & rates"
    ]
   },
   {
-   "title": "Could Flex Stock's Market-Beating Streak Be Luck?",
-   "summary": "Flex Ltd. builds products to order for other companies, from health-care and communications gear to the power and cooling equipment behind AI data centers. Its stock has beaten the S&P 500 in each of the last five years, and a record like that looks like proof…",
-   "publisher": "Trefis",
-   "url": "https://www.trefis.com/stock/flex/articles/631032/could-flex-stock-s-market-beating-streak-be-luck/2026-12-04",
-   "at": "2026-12-04T18:56-05:00",
+   "title": "Treasury Yields Slip Ahead of Fed Meeting",
+   "summary": "Treasury yields started the week slightly lower with the Federal Reserve expected to raise interest rates Wednesday.",
+   "publisher": "The Wall Street Journal",
+   "url": "https://www.wsj.com/finance/u-s-10-year-treasury-yield-range-seen-in-tight-range-around-5-6e8cda64?siteid=yhoof2&yptr=yahoo",
+   "at": "2026-12-07T09:10-05:00",
    "tags": [
-    "AI & chips"
+    "Fed & rates"
    ]
   },
   {
-   "title": "Could You Have Seen SWK Stock's Run Coming?",
-   "summary": "Stanley Black & Decker shares returned about 65%, counting dividends, between December 1, 2025 and Wednesday's close on December 2, 2026, while the S&P 500 returned about 10%. The run came down to a business keeping far more profit from sales that barely grew.…",
-   "publisher": "Trefis",
-   "url": "https://www.trefis.com/stock/swk/articles/631062/could-you-have-seen-swk-stock-s-run-coming/2026-12-04",
-   "at": "2026-12-04T18:42-05:00",
+   "title": "European oil stocks face normalisation as JP Morgan upgrades OMV",
+   "summary": "The European oil sector is returning to a market surplus, with prices easing as JP Morgan reassesses its major industry ratings. JP Morgan analysts issued a double upgrade for OMV to an 'overweight' rating and downgraded Galp to 'neutral' within their wider se…",
+   "publisher": "Proactive",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103059/european-oil-stocks-face-normalisation-as-jp-morgan-upgrades-omv-1103059.html",
+   "at": "2026-12-07T09:00-05:00",
    "tags": [
-    "Earnings"
+    "Analysts",
+    "Energy"
    ]
   },
   {
-   "title": "Buying SPY At Once Won 38 Of 47 Dips",
-   "summary": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early October, so prices are lower than they were but nobody knows whether the dip is …",
-   "publisher": "Trefis",
-   "url": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04",
-   "at": "2026-12-04T18:36-05:00",
-   "tags": []
-  },
-  {
-   "title": "Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations",
-   "summary": "On Dec. 4, 2026, UiPath shares slid as weaker-than-expected revenue guidance rattled investors watching demand and sales cycles.",
-   "publisher": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-uipath-falls-after-fourth-quarter-revenue-guidance-misses-expectations/",
-   "at": "2026-12-04T18:10-05:00",
+   "title": "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week",
+   "summary": "(Updates with economic data, recent oil price movement, world markets' overview and corporate stock",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-135415412.html",
+   "at": "2026-12-07T08:54-05:00",
    "tags": [
-    "Earnings"
+    "Fed & rates",
+    "Energy"
    ]
   },
   {
-   "title": "Fitch affirms Azerbaijan at ’BBB-’ with stable outlook on strong external buffers",
-   "summary": "Investing.com -- Fitch Ratings affirmed Azerbaijan’s Long-Term Issuer Default Rating at ‘BBB-’ with a Stable Outlook on Friday, underscoring the nation’s formidable external balance sheet and peer-leading low public debt against persistent structural constrain…",
+   "title": "Will the S&P 500 Survive the Fed’s Next Surprise?",
+   "summary": "The Federal Reserve and its Chair, Kevin Warsh, have all but boxed themselves in. Rates aren't coming down on Wednesday. In fact, they are almost certainly going up, and inflation risk isn't gone yet.",
+   "publisher": "Trefis",
+   "url": "https://www.trefis.com/stock/spy/articles/631936/will-the-sp-500-survive-the-feds-next-surprise/2026-12-07",
+   "at": "2026-12-07T08:41-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
+  },
+  {
+   "title": "Waiting For A Cheaper SPY Usually Lost To Buying",
+   "summary": "If you have cash set aside for the stock market, the S&P 500's slide from its October record and the Fed's decision on Wednesday make it tempting to hold on to that cash a little longer. The SPDR S&P 500 ETF (SPY) was nearly 7% below its Oct 6 record close as …",
+   "publisher": "Trefis",
+   "url": "https://www.trefis.com/stock/spy/articles/631901/waiting-for-a-cheaper-spy-usually-lost-to-buying/2026-12-07",
+   "at": "2026-12-07T08:39-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
+  },
+  {
+   "title": "TSX futures  rise on oil rebound; BoC rate call looms",
+   "summary": "Investing.com - Futures tracking Canada’s main stock index edged higher on Monday as a brisk rebound in crude oil prices offset softer bullion, setting Bay Street up for a cautious advance at the start of a heavyweight week anchored by the Bank of Canada’s int…",
    "publisher": "Investing.com",
-   "url": "https://finance.yahoo.com/economy/policy/articles/fitch-affirms-azerbaijan-bbb-stable-230624448.html",
-   "at": "2026-12-04T18:06-05:00",
+   "url": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-rise-oil-rebound-132704984.html",
+   "at": "2026-12-07T08:27-05:00",
    "tags": [
-    "Earnings",
-    "Analysts"
+    "Energy"
    ]
   },
   {
-   "title": "Why Bitcoin Keeps Falling",
-   "summary": "Bitcoin fell below $50,000 for the first time since 2024 as fears that AI could crack crypto's encryption kept building.",
-   "publisher": "Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/",
-   "at": "2026-12-04T18:05-05:00",
+   "title": "Silver prices today, Monday, December 7, 2026: Silver prices rose after Nov. jobs report, but have settled lower",
+   "summary": "Silver futures opened at $44.07 per ounce on Monday, November 30, 2026, up 6.8% from Friday's opening price. Silver is down slightly this morning, trading at $44 as of 7:24 a.m. ET.",
+   "publisher": "Yahoo Personal Finance",
+   "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-prices-today-monday-december-7-2026-silver-prices-rose-after-nov-jobs-report-but-have-settled-lower-125346664.html",
+   "at": "2026-12-07T07:53-05:00",
    "tags": [
-    "AI & chips"
+    "Fed & rates"
    ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-04T19:42:04-05:00",
+  "asOf": "2026-12-07T09:42:29-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
   "errors": [],
   "feedCounts": {
    "Piyasa haberleri": 7,
-   "Tüm yazılar": 26
+   "Tüm yazılar": 30
   },
   "market": [
    {
-    "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
-    "url": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data",
-    "at": "2026-12-04T19:30-05:00",
+    "title": "Emaar Properties taps Alibaba for AI and cloud overhaul",
+    "url": "https://seekingalpha.com/news/4679830-emaar-properties-taps-alibaba-for-ai-and-cloud-overhaul",
+    "at": "2026-12-07T09:37-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
    },
    {
-    "title": "Consumer Sentiment Climbs To 10-Month High In December",
-    "url": "https://seekingalpha.com/article/4975032-consumer-sentiment-climbs-to-10-month-high-in-december",
-    "at": "2026-12-04T19:25-05:00",
+    "title": "42 Sessions After The Peak, 2026 Looks Like 2000. Here Is What Happened Next",
+    "url": "https://seekingalpha.com/article/4975428-42-sessions-after-peak-2026-looks-like-2000-here-is-what-happened-next",
+    "at": "2026-12-07T09:37-05:00",
     "kind": "analysis",
     "symbols": [
-     "XLY",
-     "VCR",
-     "RXI",
-     "RSPD",
-     "PEZ",
-     "FXD"
+     "UNH",
+     "HD",
+     "MCD",
+     "WMT",
+     "COST",
+     "WSO"
     ],
     "author": null
    },
    {
-    "title": "ServiceTitan: Downgrading After A Decent Quarter",
-    "url": "https://seekingalpha.com/article/4975023-servicetitan-downgrading-after-a-decent-quarter",
-    "at": "2026-12-04T19:14-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "TTAN"
-    ],
+    "title": "OppFi declares $0.30 dividend",
+    "url": "https://seekingalpha.com/news/4679978-oppfi-declares-0_30-dividend",
+    "at": "2026-12-07T09:35-05:00",
+    "kind": "news",
+    "symbols": [],
     "author": null
    },
    {
-    "title": "Moleculin Biotech, Inc. (MBRX) Analyst/Investor Day Transcript",
-    "url": "https://seekingalpha.com/article/4975002-moleculin-biotech-inc-mbrx-analyst-investor-day-transcript",
-    "at": "2026-12-04T19:11-05:00",
+    "title": "Nonfarm Payrolls Decline, But Rate-Hike Expectations Remain Firm",
+    "url": "https://seekingalpha.com/article/4975427-nonfarm-payrolls-decline-but-rate-hike-expectations-remain-firm",
+    "at": "2026-12-07T09:35-05:00",
     "kind": "analysis",
     "symbols": [
-     "MBRX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Employment Report: 6K Jobs Lost In November, Worse Than Expected",
-    "url": "https://seekingalpha.com/article/4975030-employment-report-6k-jobs-lost-in-november-worse-than-expected",
-    "at": "2026-12-04T19:10-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "IVV",
-     "SPY",
-     "VOO",
-     "SPYM",
      "AFMC",
-     "AFSM"
+     "AFSM",
+     "ARKK",
+     "AVUV",
+     "BAPR",
+     "IVOO"
     ],
     "author": null
    },
    {
-    "title": "Market Gets A One-Two Punch",
-    "url": "https://seekingalpha.com/article/4975028-market-gets-one-two-punch",
-    "at": "2026-12-04T18:45-05:00",
+    "title": "Alexandria Real Estate Equities declares $0.72 dividend",
+    "url": "https://seekingalpha.com/news/4679976-alexandria-real-estate-equities-declares-0_72-dividend",
+    "at": "2026-12-07T09:34-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "IceCure Medical shares rise as ProSense U.S. install base jumps 131%",
+    "url": "https://seekingalpha.com/news/4679974-icecure-medical-shares-rise-as-prosense-us-install-base-jumps-131",
+    "at": "2026-12-07T09:34-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks",
+    "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market",
+    "at": "2026-12-07T09:33-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Virtus SEIX Senior Loan ETF Q3 2026 Commentary",
+    "url": "https://seekingalpha.com/article/4975426-virtus-seix-senior-loan-etf-q3-2026-commentary",
+    "at": "2026-12-07T09:33-05:00",
     "kind": "analysis",
     "symbols": [
-     "OPENAI",
-     "NVDA",
-     "AMD",
-     "AVGO",
-     "MRVL",
+     "SEIX"
+    ],
+    "author": null
+   },
+   {
+    "title": "Array extends spectrum monetization drive with $1.5B Verizon deal",
+    "url": "https://seekingalpha.com/news/4679960-array-extends-spectrum-monetization-drive-with-15b-verizon-deal",
+    "at": "2026-12-07T09:32-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Higher-for-longer rates push existing home sales to 16-year low",
+    "url": "https://seekingalpha.com/news/4679971-higher-for-longer-rates-push-existing-home-sales-to-16-year-low",
+    "at": "2026-12-07T09:32-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Xylem: A Fantastic Time To Invest In This Leading Water Infrastructure Business",
+    "url": "https://seekingalpha.com/article/4975386-xylem-fantastic-time-invest-leading-water-infrastructure-business",
+    "at": "2026-12-07T09:30-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "XYL"
+    ],
+    "author": null
+   },
+   {
+    "title": "The Fed Will Be One More And Done",
+    "url": "https://seekingalpha.com/article/4975425-fed-will-be-one-more-and-done",
+    "at": "2026-12-07T09:26-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SPY",
+     "SPX",
+     "SP500",
+     "IVV",
+     "VOO",
+     "QQQ"
+    ],
+    "author": null
+   },
+   {
+    "title": "ANI Pharmaceuticals: The Cortrophin Cut Is Not A Demand Problem",
+    "url": "https://seekingalpha.com/article/4975424-ani-pharmaceuticals-stock-cortrophin-cut-not-demand-problem",
+    "at": "2026-12-07T09:26-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ANIP"
+    ],
+    "author": null
+   },
+   {
+    "title": "4D Molecular Therapeutics, Inc. (FDMT) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
+    "url": "https://seekingalpha.com/article/4975439-4d-molecular-therapeutics-inc-fdmt-presents-at-piper-sandler-38th-annual-healthcare",
+    "at": "2026-12-07T09:25-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "FDMT"
+    ],
+    "author": null
+   },
+   {
+    "title": "Micron: Massive Cash Flow Today, Post-2028 Questions Tomorrow",
+    "url": "https://seekingalpha.com/article/4975359-micron-massive-cash-flow-today-post-2028-questions-tomorrow",
+    "at": "2026-12-07T09:25-05:00",
+    "kind": "analysis",
+    "symbols": [
      "MU"
     ],
     "author": null
    },
    {
-    "title": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
-    "url": "https://seekingalpha.com/article/4975012-alphabet-the-market-still-prices-a-search-company-that-no-longer-exists",
-    "at": "2026-12-04T18:28-05:00",
+    "title": "YETI: Despite Short-Term Headwinds, Future Is Bright",
+    "url": "https://seekingalpha.com/article/4975420-yeti-despite-short-term-headwinds-future-is-bright",
+    "at": "2026-12-07T09:24-05:00",
     "kind": "analysis",
     "symbols": [
-     "GOOGL",
-     "GOOG",
-     "ZGOO:CA",
-     "GOOG:CA"
+     "YETI"
     ],
     "author": null
    },
    {
-    "title": "Zeta Global Holdings Corp. (ZETA) Zeta Global Holdings Corp. - M&A Call - Slideshow",
-    "url": "https://seekingalpha.com/article/4975024-zeta-global-holdings-corp-zeta-zeta-global-holdings-corp-m-and-a-call-slideshow",
-    "at": "2026-12-04T18:15-05:00",
+    "title": "Rocket Lab: Neutron And Iridium Set Up A 2027 Inflection",
+    "url": "https://seekingalpha.com/article/4975416-rocket-lab-neutron-and-iridium-set-up-a-2027-inflection",
+    "at": "2026-12-07T09:18-05:00",
     "kind": "analysis",
     "symbols": [
-     "ZETA"
+     "IRDM",
+     "RKLB"
     ],
     "author": null
    },
    {
-    "title": "BlackSky Technology Inc. (BKSY) Analyst/Investor Day - Slideshow",
-    "url": "https://seekingalpha.com/article/4975022-blacksky-technology-inc-bksy-analyst-investor-day-slideshow",
-    "at": "2026-12-04T18:14-05:00",
+    "title": "2027 Forecast: Value Heating Up As Investors Tire Of The Tech Ride",
+    "url": "https://seekingalpha.com/article/4975413-2027-forecast-value-heating-up-as-investors-tire-of-tech-ride",
+    "at": "2026-12-07T09:15-05:00",
     "kind": "analysis",
     "symbols": [
-     "BKSY"
+     "NVDA",
+     "SOXL",
+     "OPRT",
+     "HOG",
+     "GILD",
+     "CSCO"
     ],
     "author": null
    },
    {
-    "title": "J.Jill Has Scored Itself An Upgrade As It Enters The Early Stages Of A Turnaround",
-    "url": "https://seekingalpha.com/article/4975008-jjill-has-scored-itself-an-upgrade-as-it-enters-the-early-stages-of-a-turnaround",
-    "at": "2026-12-04T18:10-05:00",
+    "title": "2027 Market Outlook: One Captain, Ten Players, And A Shot At Glory",
+    "url": "https://seekingalpha.com/article/4975225-2027-market-outlook-one-captain-ten-players-and-a-shot-at-glory",
+    "at": "2026-12-07T09:15-05:00",
     "kind": "analysis",
     "symbols": [
-     "JILL"
+     "SPY",
+     "DIA",
+     "QQQ",
+     "IVV",
+     "VOO",
+     "IWM"
     ],
-    "author": null
-   },
-   {
-    "title": "ASR Nederland N.V. (ARNNY) Analyst/Investor Day - Slideshow",
-    "url": "https://seekingalpha.com/article/4975021-asr-nederland-n-v-arnny-analyst-investor-day-slideshow",
-    "at": "2026-12-04T18:09-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "ARNNY"
-    ],
-    "author": null
-   },
-   {
-    "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
-    "url": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan",
-    "at": "2026-12-04T18:06-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "MLP SE (MLPKF) Presents at Berenberg European Conference 2026 - Slideshow",
-    "url": "https://seekingalpha.com/article/4975019-mlp-se-mlpkf-presents-at-berenberg-european-conference-2026-slideshow",
-    "at": "2026-12-04T18:05-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "MLPKF"
-    ],
-    "author": null
-   },
-   {
-    "title": "Cassiar Gold prices private placement worth $3.53M",
-    "url": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m",
-    "at": "2026-12-04T18:00-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "WISeQey enters into ATM offering agreement for up to US$17M",
-    "url": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m",
-    "at": "2026-12-04T17:54-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 6",
-    "url": "https://seekingalpha.com/article/4975003-dividend-champion-contender-and-challenger-highlights-week-december-6",
-    "at": "2026-12-04T17:50-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "BMO",
-     "CARR",
-     "CM",
-     "COFS",
-     "ECL",
-     "EMN"
-    ],
-    "author": null
-   },
-   {
-    "title": "Nvidia delays 10-Q as it reevaluates 'shipments of controlled products'",
-    "url": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products",
-    "at": "2026-12-04T17:44-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Gold edges higher as weaker-than-expected U.S. jobs data hits dollar, yields",
-    "url": "https://seekingalpha.com/news/4679745-gold-edges-higher-as-weaker-than-expected-us-jobs-data-hits-dollar-yields",
-    "at": "2026-12-04T17:40-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Grupo Aeroportuario del Pacifico reports YOY decline in November passenger traffic",
-    "url": "https://seekingalpha.com/news/4679757-grupo-aeroportuario-del-pacifico-reports-yoy-decline-in-november-passenger-traffic",
-    "at": "2026-12-04T17:33-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    }
   ],
-  "tickers": [],
+  "tickers": [
+   {
+    "ticker": "TSLA",
+    "role": "long",
+    "items": [
+     {
+      "title": "Counting cars: Tesla's auto business may be back in focus now",
+      "url": "https://seekingalpha.com/news/4679910",
+      "at": "2026-12-07T07:38-05:00",
+      "kind": "news",
+      "symbols": [
+       "TSLA",
+       "SPCX",
+       "TSL"
+      ],
+      "author": "Clark Schultz"
+     },
+     {
+      "title": "Tesla slides after officially ending talks with SpaceX over a merger",
+      "url": "https://seekingalpha.com/news/4679891",
+      "at": "2026-12-07T06:56-05:00",
+      "kind": "news",
+      "symbols": [
+       "TSLA",
+       "SPCX"
+      ],
+      "author": "Clark Schultz"
+     },
+     {
+      "title": "Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack",
+      "url": "https://seekingalpha.com/news/4679825",
+      "at": "2026-12-07T01:06-05:00",
+      "kind": "news",
+      "symbols": [
+       "GM",
+       "TSLA"
+      ],
+      "author": "Arundhati Sarkar"
+     },
+     {
+      "title": "Optimus Gen 3, AI labs, and NASA star at the Humanoids Summit",
+      "url": "https://seekingalpha.com/news/4679682",
+      "at": "2026-12-04T13:33-05:00",
+      "kind": "news",
+      "symbols": [
+       "TSLA",
+       "KOID",
+       "HUMN",
+       "TORK",
+       "HOID",
+       "NVDA"
+      ],
+      "author": "Clark Schultz"
+     }
+    ]
+   },
+   {
+    "ticker": "MWH",
+    "role": "long",
+    "items": [
+     {
+      "title": "SOLV Energy launches 10M shares offering",
+      "url": "https://seekingalpha.com/news/4679955",
+      "at": "2026-12-07T09:22-05:00",
+      "kind": "news",
+      "symbols": [
+       "MWH"
+      ],
+      "author": "Ashitha Salus"
+     },
+     {
+      "title": "SOLV Energy, Inc. declares $1.03 dividend",
+      "url": "https://seekingalpha.com/news/4679935",
+      "at": "2026-12-07T08:13-05:00",
+      "kind": "news",
+      "symbols": [
+       "MWH"
+      ],
+      "author": "Deepa Sarvaiya"
+     }
+    ]
+   },
+   {
+    "ticker": "AMD",
+    "role": "long",
+    "items": [
+     {
+      "title": "Advanced Micro Devices: 3 Reasons Why This Is My Top 2027 Long Idea",
+      "url": "https://seekingalpha.com/article/4975366-advanced-micro-devices-3-reasons-this-is-my-top-2027-long-idea",
+      "at": "2026-12-07T06:47-05:00",
+      "kind": "analysis",
+      "symbols": [
+       "AMD",
+       "INTC",
+       "NVDA",
+       "AMD:CA",
+       "ZAMD:CA",
+       "INTC:CA"
+      ],
+      "author": "Elizabeth Pramila"
+     },
+     {
+      "title": "Lawmakers press Lutnick on Nvidia exports, weigh tighter chip controls",
+      "url": "https://seekingalpha.com/news/4679808",
+      "at": "2026-12-06T18:21-05:00",
+      "kind": "news",
+      "symbols": [
+       "AAPL",
+       "AMD",
+       "INTC",
+       "TXN",
+       "AMAT",
+       "NVDA"
+      ],
+      "author": "Rob Williams"
+     },
+     {
+      "title": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
+      "url": "https://seekingalpha.com/news/4679790",
+      "at": "2026-12-06T11:29-05:00",
+      "kind": "news",
+      "symbols": [
+       "AAPL",
+       "AMD",
+       "INTC",
+       "TXN",
+       "AMAT",
+       "NVDA"
+      ],
+      "author": "Rob Williams"
+     },
+     {
+      "title": "AMD Has Been Dead Money For Long Enough",
+      "url": "https://seekingalpha.com/article/4974978-amd-has-been-dead-money-for-long-enough",
+      "at": "2026-12-04T16:10-05:00",
+      "kind": "analysis",
+      "symbols": [
+       "SSNLF",
+       "AMD",
+       "ZAMD:CA",
+       "AMD:CA"
+      ],
+      "author": "Bay Area Ideas"
+     }
+    ]
+   },
+   {
+    "ticker": "RBLX",
+    "role": "short",
+    "items": [
+     {
+      "title": "BofA upgrades Roblox to Buy, sees AI-driven boom in game creation",
+      "url": "https://seekingalpha.com/news/4679897",
+      "at": "2026-12-07T08:53-05:00",
+      "kind": "news",
+      "symbols": [
+       "RBLX"
+      ],
+      "author": "Soumendra Mukherjee"
+     }
+    ]
+   },
+   {
+    "ticker": "FFIV",
+    "role": "short",
+    "items": [
+     {
+      "title": "F5, Inc. (FFIV) M&A Call - Slideshow",
+      "url": "https://seekingalpha.com/article/4974721-f5-inc-ffiv-m-and-a-call-slideshow",
+      "at": "2026-12-04T01:19-05:00",
+      "kind": "analysis",
+      "symbols": [
+       "FFIV"
+      ],
+      "author": "SA Transcripts"
+     },
+     {
+      "title": "F5 to buy AI security firm Zenity for $700M, lifts FY2027 revenue growth outlook",
+      "url": "https://seekingalpha.com/news/4679417",
+      "at": "2026-12-04T00:59-05:00",
+      "kind": "news",
+      "symbols": [
+       "FFIV"
+      ],
+      "author": "Manshi Mamtora, CFA"
+     },
+     {
+      "title": "F5, Inc. (FFIV) M&A Call Transcript",
+      "url": "https://seekingalpha.com/article/4974714-f5-inc-ffiv-m-and-a-call-transcript",
+      "at": "2026-12-04T00:31-05:00",
+      "kind": "analysis",
+      "symbols": [
+       "FFIV"
+      ],
+      "author": "SA Transcripts"
+     },
+     {
+      "title": "Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades",
+      "url": "https://seekingalpha.com/news/4679049",
+      "at": "2026-12-03T10:36-05:00",
+      "kind": "news",
+      "symbols": [
+       "IBM",
+       "FFIV",
+       "FTNT",
+       "PANW",
+       "CRWD",
+       "OKTA"
+      ],
+      "author": "Pratyush Thakur"
+     }
+    ]
+   },
+   {
+    "ticker": "SHOP",
+    "role": "short",
+    "items": []
+   }
+  ],
   "source": {
    "title": "Seeking Alpha",
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-04T19:42:04-05:00"
+  "lastGood": "2026-12-07T09:42:29-05:00"
  },
  "digest": {
-  "date": "2026-12-04",
-  "title": "Daily brief — Friday, December 4, 2026",
-  "generatedAt": "2026-12-04T19:42-05:00",
+  "date": "2026-12-07",
+  "title": "Daily brief — Monday, December 7, 2026",
+  "generatedAt": "2026-12-07T09:42-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -1.50%, Nasdaq 100 -2.64%, Dow -0.81%, Russell 2000 -0.33%. VIX 21.7; 10-yr yield 5.02% (-5 bp); WTI $83.07 (-1.53%); gold $3,820 (+1.30%). Tech lagged the Dow: money rotated out of technology. Volatility is elevated (VIX above 20)."
+    "text": "S&P 500 -0.63%, Nasdaq 100 -1.32%, Dow -0.01%, Russell 2000 -0.54%. VIX 22.5; 10-yr yield 5.02% (+0 bp); WTI $83.23 (+0.10%); gold $3,780 (-0.07%). Tech lagged the Dow: money rotated out of technology. Volatility is elevated (VIX above 20)."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $728.08) is 0.9% below its 200-day average ($734.43). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $723.48) is 1.5% below its 200-day average ($734.65). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,576.49 (+6.07% vs the previous close); cash $2,576.49; 0 positions, leverage 0.00x."
+    "text": "Net value $2,570.41 (-0.24% vs the previous close); cash $2,574.23; 6 positions, leverage 3.01x. Best holding today: RBLX +11.18%; weakest: TSLA -11.92%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Earnings (10), AI & chips (8), Energy (4), Analysts (3)."
+    "text": "AI & chips (12), Fed & rates (9), Earnings (4), Analysts (4)."
    }
   ],
   "headlines": [
    {
-    "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-231937563.html",
-    "publisher": "Investing.com",
-    "at": "2026-12-04T18:19-05:00",
-    "summary": "Investing.com -- Cheniere Energy Inc (NYSE:LNG) shares climbed 4.7% in after-hours trading Friday following an announcement from S&P Dow Jones Indices that the liquefied natural gas producer will join…",
+    "title": "Oil rises as tanker attacks add to supply concerns",
+    "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
+    "publisher": "Reuters",
+    "at": "2026-12-07T09:30-05:00",
+    "summary": "By Stephanie Kelly LONDON, Dec 7 (Reuters) - Oil prices edged higher on Monday as attacks on tankers in the Middle East prompted renewed concerns about global supplies.",
     "tags": [
-     "Earnings",
      "Energy"
     ]
    },
    {
-    "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
-    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
-    "publisher": "Investor's Business Daily",
-    "at": "2026-12-04T18:10-05:00",
-    "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+    "title": "Jeremy Siegel Says ‘One And Done Might Be The Best’ For Fed As Markets Price In More Hikes In 2027",
+    "url": "https://stocktwits.com/news-articles/markets/equity/jeremy-siegel-says-one-and-done-might-be-the-best-for-fed-as-markets-price-in-more-hikes-in-2027/cN5Wl3XR9Mi",
+    "publisher": "Stocktwits",
+    "at": "2026-12-07T09:26-05:00",
+    "summary": "The economist said signs that more Fed policymakers favor no further rate increases could be “quite bullish for the market this week.\"",
+    "tags": [
+     "Fed & rates"
+    ]
+   },
+   {
+    "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+    "url": "https://247wallst.com/investing/2026/12/07/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-2/",
+    "publisher": "24/7 Wall St.",
+    "at": "2026-12-07T09:20-05:00",
+    "summary": "A collapsed mega-merger, a DOJ probe and a heavyweight chip stock in freefall have the index starting the week bruised.",
+    "tags": [
+     "Fed & rates",
+     "Policy & politics",
+     "AI & chips",
+     "Corporate"
+    ]
+   },
+   {
+    "title": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-141634754.html",
+    "publisher": "Investing.com",
+    "at": "2026-12-07T09:16-05:00",
+    "summary": "Investing.com -- U.S.",
     "tags": [
      "Fed & rates",
      "AI & chips"
     ]
-   },
-   {
-    "title": "Hedge funds boost bullish Brent oil bets at fastest pace since August",
-    "url": "https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html",
-    "publisher": "Investing.com",
-    "at": "2026-12-04T17:15-05:00",
-    "summary": "Investing.com -- Hedge funds increased their bullish bets on Brent crude oil at the fastest pace since August, as renewed violence in the Middle East shifted attention away from concerns about an over…",
-    "tags": [
-     "Energy"
-    ]
-   },
-   {
-    "title": "Energy & Utilities Roundup: Market Talk",
-    "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "at": "2026-12-04T16:57-05:00",
-    "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities.",
-    "tags": [
-     "Energy"
-    ]
    }
   ],
-  "movers": [],
+  "movers": [
+   {
+    "ticker": "TSLA",
+    "changePct": -11.92,
+    "title": "Factbox-Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+    "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html",
+    "publisher": "Reuters"
+   },
+   {
+    "ticker": "RBLX",
+    "changePct": 11.18,
+    "title": "Roblox On Verge Of ‘Major Supply-Side Boom,’ Says BofA – Analyst Raises RBLX Price Target By 67%",
+    "url": "https://stocktwits.com/news-articles/markets/equity/roblox-on-verge-of-major-supply-side-boom-says-bof-a-analyst-raises-rblx-price-target-by-67/cN5WSDXR9Mh",
+    "publisher": "Stocktwits"
+   },
+   {
+    "ticker": "MWH",
+    "changePct": -9.23,
+    "title": "SOLV Energy stock drops as company launches 10M share offering",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/solv-energy-stock-drops-company-141943262.html",
+    "publisher": "Investing.com"
+   }
+  ],
   "note": "Generated automatically from market data, the bot's ledger and the headline feeds (rule-based, no AI). Not investment advice."
  },
  "source": {
