@@ -139,334 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 1349.44,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "TSLA",
-    "name": "Tesla, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 3.5599,
-    "avgCost": 361.8759,
-    "costBasis": 1288.24,
-    "lastPrice": 367.5764,
-    "lastPriceAt": "2026-12-07T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/TSLA/"
-    },
-    "marketValue": 1308.54,
-    "exposure": 1308.54,
-    "unrealized": 20.3,
-    "unrealizedPct": 1.58,
-    "openedAt": "2026-12-07",
-    "openedTs": "2026-12-07T09:35:00-05:00",
-    "lastAddDate": "2026-12-07",
-    "stopPrice": null,
-    "extremeSinceEntry": 361.69500732421875,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): TSLA (Tesla, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%9,72, son 20 gün +%19,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.288,24 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 379.9697,
-    "exitDate": "2026-12-07",
-    "rank": 1,
-    "pick": {
-     "t": "TSLA",
-     "n": "Tesla, Inc.",
-     "ex": "Q",
-     "cap": 1623.2,
-     "dv": 13187.2,
-     "prevClose": 410.5,
-     "ref": 370.61,
-     "gap": -0.09717,
-     "mom": 0.19439,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.09717,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%9,72, son 20 gün +%19,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 65.43,
-    "lastBarTs": "2026-12-07T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "MWH",
-    "name": "SOLV Energy, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 44.9613,
-    "avgCost": 28.6523,
-    "costBasis": 1288.24,
-    "lastPrice": 27.94,
-    "lastPriceAt": "2026-12-07T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MWH/"
-    },
-    "marketValue": 1256.22,
-    "exposure": 1256.22,
-    "unrealized": -32.02,
-    "unrealizedPct": -2.49,
-    "openedAt": "2026-12-07",
-    "openedTs": "2026-12-07T09:35:00-05:00",
-    "lastAddDate": "2026-12-07",
-    "stopPrice": null,
-    "extremeSinceEntry": 28.63800048828125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): MWH (SOLV Energy, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%7,22, son 20 gün +%32,5, 200 günlük ortalamanın üstünde; haber: Finansal sıkıntı / sulandırma. Büyüklük hesabın 0,50 katı (1.288,24 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 30.0849,
-    "exitDate": "2026-12-07",
-    "rank": 2,
-    "pick": {
-     "t": "MWH",
-     "n": "SOLV Energy, Inc.",
-     "ex": "Q",
-     "cap": 4.15,
-     "dv": 68.3,
-     "prevClose": 31.57,
-     "ref": 29.29,
-     "gap": -0.07222,
-     "mom": 0.32536,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.07222,
-     "headline": {
-      "title": "SOLV Energy stock drops as company launches 10M share offering",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/solv-energy-stock-drops-company-141943262.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-07T14:19:43+00:00"
-     },
-     "cat": "Finansal sıkıntı / sulandırma",
-     "kind": "hard",
-     "why": "Açılış boşluk −%7,22, son 20 gün +%32,5, 200 günlük ortalamanın üstünde; haber: Finansal sıkıntı / sulandırma",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.81,
-    "lastBarTs": "2026-12-07T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AMD",
-    "name": "Advanced Micro Devices, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 3.0577,
-    "avgCost": 421.3106,
-    "costBasis": 1288.24,
-    "lastPrice": 427.141,
-    "lastPriceAt": "2026-12-07T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AMD/"
-    },
-    "marketValue": 1306.07,
-    "exposure": 1306.07,
-    "unrealized": 17.83,
-    "unrealizedPct": 1.38,
-    "openedAt": "2026-12-07",
-    "openedTs": "2026-12-07T09:35:00-05:00",
-    "lastAddDate": "2026-12-07",
-    "stopPrice": null,
-    "extremeSinceEntry": 421.1000061035156,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): AMD (Advanced Micro Devices, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,61, son 20 gün +%11,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.288,24 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 442.3761,
-    "exitDate": "2026-12-07",
-    "rank": 3,
-    "pick": {
-     "t": "AMD",
-     "n": "Advanced Micro Devices, Inc.",
-     "ex": "Q",
-     "cap": 746.67,
-     "dv": 21418.6,
-     "prevClose": 450.63,
-     "ref": 425.355,
-     "gap": -0.05609,
-     "mom": 0.11432,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.05609,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%5,61, son 20 gün +%11,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 65.3,
-    "lastBarTs": "2026-12-07T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "FFIV",
-    "name": "F5, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 3.1098,
-    "avgCost": 414.2425,
-    "costBasis": 1288.21,
-    "lastPrice": 396.27,
-    "lastPriceAt": "2026-12-07T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/FFIV/"
-    },
-    "marketValue": -1232.32,
-    "exposure": 1232.32,
-    "unrealized": 55.89,
-    "unrealizedPct": 4.34,
-    "openedAt": "2026-12-07",
-    "openedTs": "2026-12-07T09:35:00-05:00",
-    "lastAddDate": "2026-12-07",
-    "stopPrice": null,
-    "extremeSinceEntry": 414.44970703125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): FFIV (F5, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%6,03, son 20 gün +%27,1, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.288,24 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 393.5304,
-    "exitDate": "2026-12-07",
-    "rank": 2,
-    "pick": {
-     "t": "FFIV",
-     "n": "F5, Inc.",
-     "ex": "Q",
-     "cap": 22.54,
-     "dv": 299.0,
-     "prevClose": 396.13,
-     "ref": 420.0,
-     "gap": 0.06026,
-     "mom": 0.27071,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06026,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%6,03, son 20 gün +%27,1, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.62,
-    "lastBarTs": "2026-12-07T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SHOP",
-    "name": "Shopify Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 8.4993,
-    "avgCost": 151.5692,
-    "costBasis": 1288.23,
-    "lastPrice": 147.815,
-    "lastPriceAt": "2026-12-07T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SHOP/"
-    },
-    "marketValue": -1256.32,
-    "exposure": 1256.32,
-    "unrealized": 31.91,
-    "unrealizedPct": 2.48,
-    "openedAt": "2026-12-07",
-    "openedTs": "2026-12-07T09:35:00-05:00",
-    "lastAddDate": "2026-12-07",
-    "stopPrice": null,
-    "extremeSinceEntry": 151.64500427246094,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): SHOP (Shopify Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%5,17, son 20 gün −%1,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.288,24 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 143.9907,
-    "exitDate": "2026-12-07",
-    "rank": 3,
-    "pick": {
-     "t": "SHOP",
-     "n": "Shopify Inc.",
-     "ex": "Q",
-     "cap": 171.2,
-     "dv": 1015.7,
-     "prevClose": 141.68,
-     "ref": 149.0,
-     "gap": 0.05167,
-     "mom": -0.0144,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.05167,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%5,17, son 20 gün −%1,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.82,
-    "lastBarTs": "2026-12-07T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -346.54,
+  "cash": 2743.92,
+  "positions": [],
+  "realizedPL": -240.36,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 55.2223,
-   "commission": 27.75,
-   "fees": 1.83,
+   "slippage": 58.4082,
+   "commission": 29.5,
+   "fees": 1.95,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3870.82,
-  "shortValue": 2488.64,
-  "positionsValue": 1382.18,
-  "totalValue": 2731.62,
-  "grossExposure": 6359.47,
-  "netExposure": 1382.18,
-  "leverage": 2.328,
-  "maintenanceReq": 317.98,
-  "marginBuffer": 2413.64,
-  "regTInitialReq": 635.95,
-  "regTExcess": 2095.67,
-  "buyingPower": 20956.73,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2743.92,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2743.92,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2743.92,
+  "buyingPower": 27439.2,
   "marginEligible": true,
-  "closeoutMovePct": 37.95,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -268.38,
-  "totalPLPct": -8.95,
-  "twrPct": -8.95,
-  "asOf": "2026-12-07T15:45:41-05:00",
-  "benchmarkPrice": 720.59,
-  "benchmarkValue": 2981.95,
-  "benchmarkTwrPct": -0.6
+  "totalPL": -256.08,
+  "totalPLPct": -8.54,
+  "twrPct": -8.54,
+  "asOf": "2026-12-07T15:55:46-05:00",
+  "benchmarkPrice": 720.73,
+  "benchmarkValue": 2982.54,
+  "benchmarkTwrPct": -0.58
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -481,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 643.69,
-   "at": "2026-12-07T15:45:00-05:00",
-   "ddPct": -15.27,
+   "price": 644.03,
+   "at": "2026-12-07T15:55:00-05:00",
+   "ddPct": -15.22,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -515,7 +224,7 @@
     "2026-12-07"
    ]
   },
-  "lastRunAt": "2026-12-07T15:45:41-05:00",
+  "lastRunAt": "2026-12-07T15:55:46-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-07",
@@ -4048,6 +3757,206 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261207-08",
+   "ts": "2026-12-07T15:55:46-05:00",
+   "date": "2026-12-07",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "kind": "Hisse",
+   "shares": 3.5599,
+   "quotePrice": 369.885,
+   "quoteAt": "2026-12-07T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 369.7001,
+   "value": 1316.1,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/TSLA/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: TSLA",
+     "url": "https://finance.yahoo.com/quote/TSLA/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-07",
+   "by": "bot",
+   "realizedPL": 27.46,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261207-09",
+   "ts": "2026-12-07T15:55:46-05:00",
+   "date": "2026-12-07",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "MWH",
+   "name": "MWH",
+   "kind": "Hisse",
+   "shares": 44.9613,
+   "quotePrice": 27.92,
+   "quoteAt": "2026-12-07T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 27.906,
+   "value": 1254.69,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MWH/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MWH",
+     "url": "https://finance.yahoo.com/quote/MWH/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-07",
+   "by": "bot",
+   "realizedPL": -33.94,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261207-10",
+   "ts": "2026-12-07T15:55:46-05:00",
+   "date": "2026-12-07",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "kind": "Hisse",
+   "shares": 3.0577,
+   "quotePrice": 429.16,
+   "quoteAt": "2026-12-07T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 428.9454,
+   "value": 1311.59,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AMD/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AMD",
+     "url": "https://finance.yahoo.com/quote/AMD/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-07",
+   "by": "bot",
+   "realizedPL": 22.95,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261207-11",
+   "ts": "2026-12-07T15:55:46-05:00",
+   "date": "2026-12-07",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "FFIV",
+   "name": "FFIV",
+   "kind": "Hisse",
+   "shares": 3.1098,
+   "quotePrice": 396.52,
+   "quoteAt": "2026-12-07T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 396.7182,
+   "value": 1233.71,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/FFIV/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: FFIV",
+     "url": "https://finance.yahoo.com/quote/FFIV/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-07",
+   "by": "bot",
+   "realizedPL": 54.15,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261207-12",
+   "ts": "2026-12-07T15:55:46-05:00",
+   "date": "2026-12-07",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "kind": "Hisse",
+   "shares": 8.4993,
+   "quotePrice": 147.27,
+   "quoteAt": "2026-12-07T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 147.3436,
+   "value": 1252.32,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SHOP/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SHOP",
+     "url": "https://finance.yahoo.com/quote/SHOP/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-07",
+   "by": "bot",
+   "realizedPL": 35.56,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -4143,54 +4052,18 @@
   },
   {
    "date": "2026-12-07",
-   "at": "2026-12-07T15:45:41-05:00",
-   "totalValue": 2731.62,
-   "cash": 1349.44,
-   "positionsValue": 1382.18,
-   "plPct": -8.95,
-   "twrPct": -8.95,
+   "at": "2026-12-07T15:55:46-05:00",
+   "totalValue": 2743.92,
+   "cash": 2743.92,
+   "positionsValue": 0.0,
+   "plPct": -8.54,
+   "twrPct": -8.54,
    "netDeposits": 3000.0,
-   "leverage": 2.328,
-   "benchmarkPrice": 720.59,
-   "benchmarkValue": 2981.95,
-   "qqqPrice": 643.69,
-   "holdings": [
-    {
-     "ticker": "TSLA",
-     "side": "long",
-     "value": 1308.54,
-     "u": 20.3,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "MWH",
-     "side": "long",
-     "value": 1256.22,
-     "u": -32.02,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "AMD",
-     "side": "long",
-     "value": 1306.07,
-     "u": 17.83,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "FFIV",
-     "side": "short",
-     "value": -1232.32,
-     "u": 55.89,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "SHOP",
-     "side": "short",
-     "value": -1256.32,
-     "u": 31.91,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 720.73,
+   "benchmarkValue": 2982.54,
+   "qqqPrice": 644.03,
+   "holdings": []
   }
  ],
  "checks": {
@@ -25528,6 +25401,82 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,33x, SPY −%1,03; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-07T15:50:44-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 720.46,
+    "spyChangePct": -1.05,
+    "qqqChangePct": -1.61,
+    "totalValue": 2735.92,
+    "benchmarkValue": 2981.42,
+    "leverage": 2.327,
+    "marginBuffer": 2417.6,
+    "positions": [
+     {
+      "ticker": "TSLA",
+      "side": "long",
+      "price": 368.97,
+      "dayChangePct": -10.15,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MWH",
+      "side": "long",
+      "price": 27.96,
+      "dayChangePct": -11.38,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AMD",
+      "side": "long",
+      "price": 427.08,
+      "dayChangePct": -5.33,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "FFIV",
+      "side": "short",
+      "price": 396.56,
+      "dayChangePct": 0.17,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SHOP",
+      "side": "short",
+      "price": 147.87,
+      "dayChangePct": 4.38,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,33x, SPY −%1,05; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-07T15:55:46-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 720.73,
+    "spyChangePct": -1.01,
+    "qqqChangePct": -1.59,
+    "totalValue": 2743.92,
+    "benchmarkValue": 2982.54,
+    "leverage": 0.0,
+    "marginBuffer": 2743.92,
+    "positions": [],
+    "actions": [
+     "TSLA long kapatıldı (1.316,10 $)",
+     "MWH long kapatıldı (1.254,69 $)",
+     "AMD long kapatıldı (1.311,59 $)",
+     "FFIV short kapatıldı (1.233,71 $)",
+     "SHOP short kapatıldı (1.252,32 $)"
+    ]
    }
   ]
  },
@@ -28536,7 +28485,7 @@
    "date": "2026-12-07",
    "at": "2026-12-07T09:35:37-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 169,63 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -28546,7 +28495,8 @@
     "LONG AMD 1.288,24 $, hedef 442,38 $ (Açılış boşluk −%5,61, son 20 gün +%11,4, 200 günlük ortalamanın üstünde).",
     "SHORT RBLX 1.288,24 $, hedef 63,07 $ (Açılış boşluk +%10,49, son 20 gün +%25,4, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT FFIV 1.288,24 $, hedef 393,53 $ (Açılış boşluk +%6,03, son 20 gün +%27,1, 200 günlük ortalamanın üstünde).",
-    "SHORT SHOP 1.288,24 $, hedef 143,99 $ (Açılış boşluk +%5,17, son 20 gün −%1,4, 200 günlük ortalamanın üstünde)."
+    "SHORT SHOP 1.288,24 $, hedef 143,99 $ (Açılış boşluk +%5,17, son 20 gün −%1,4, 200 günlük ortalamanın üstünde).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu 169,63 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -29018,8 +28968,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 29.58,
-   "shortTermRealized": -346.54
+   "commissions": 31.45,
+   "shortTermRealized": -240.36
   }
  },
  "evalHistory": [
@@ -29287,17 +29237,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 18,
-   "wins": 8,
-   "pl": -334.15,
+   "closed": 21,
+   "wins": 10,
+   "pl": -317.68,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   },
   "dayShort": {
-   "closed": 19,
-   "wins": 11,
-   "pl": -12.39,
+   "closed": 21,
+   "wins": 13,
+   "pl": 77.32,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-07"
@@ -29307,7 +29257,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-07T15:45:41-05:00",
+  "asOf": "2026-12-07T15:55:46-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -29409,20 +29359,20 @@
   "daysElapsed": 7,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -8.95,
-  "spyReturnPct": -0.6,
-  "excessPct": -8.34,
+  "returnPct": -8.54,
+  "spyReturnPct": -0.58,
+  "excessPct": -7.95,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -13.31,
+  "drawdownNowPct": -12.92,
   "trades": {
-   "closed": 37,
-   "wins": 19,
-   "winRatePct": 51.4,
-   "avgWin": 40.44,
-   "avgLoss": -61.94,
-   "profitFactor": 0.69,
-   "realizedPL": -346.54
+   "closed": 42,
+   "wins": 23,
+   "winRatePct": 54.8,
+   "avgWin": 39.5,
+   "avgLoss": -60.46,
+   "profitFactor": 0.79,
+   "realizedPL": -240.36
   },
   "monthly": [
    {
@@ -29433,9 +29383,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -9.04,
-    "spyPct": -1.57,
-    "excessPct": -7.47
+    "returnPct": -8.63,
+    "spyPct": -1.55,
+    "excessPct": -7.08
    }
   ],
   "uptime": {
@@ -29451,7 +29401,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -8.34,
+    "value": -7.95,
     "unit": "pct"
    },
    {
