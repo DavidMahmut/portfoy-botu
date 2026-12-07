@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 2574.23,
+  "cash": 1349.44,
   "positions": [
    {
     "stopMode": "day",
@@ -151,16 +151,16 @@
     "shares": 3.5599,
     "avgCost": 361.8759,
     "costBasis": 1288.24,
-    "lastPrice": 364.865,
-    "lastPriceAt": "2026-12-07T10:25:00-05:00",
+    "lastPrice": 367.62,
+    "lastPriceAt": "2026-12-07T10:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:30 ET)",
      "url": "https://finance.yahoo.com/quote/TSLA/"
     },
-    "marketValue": 1298.88,
-    "exposure": 1298.88,
-    "unrealized": 10.64,
-    "unrealizedPct": 0.83,
+    "marketValue": 1308.69,
+    "exposure": 1308.69,
+    "unrealized": 20.45,
+    "unrealizedPct": 1.59,
     "openedAt": "2026-12-07",
     "openedTs": "2026-12-07T09:35:00-05:00",
     "lastAddDate": "2026-12-07",
@@ -195,8 +195,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 64.94,
-    "lastBarTs": "2026-12-07T10:25:00-05:00"
+    "maintReq": 65.43,
+    "lastBarTs": "2026-12-07T10:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -208,16 +208,16 @@
     "shares": 44.9613,
     "avgCost": 28.6523,
     "costBasis": 1288.24,
-    "lastPrice": 28.36,
-    "lastPriceAt": "2026-12-07T10:25:00-05:00",
+    "lastPrice": 28.12,
+    "lastPriceAt": "2026-12-07T10:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:30 ET)",
      "url": "https://finance.yahoo.com/quote/MWH/"
     },
-    "marketValue": 1275.1,
-    "exposure": 1275.1,
-    "unrealized": -13.14,
-    "unrealizedPct": -1.02,
+    "marketValue": 1264.31,
+    "exposure": 1264.31,
+    "unrealized": -23.93,
+    "unrealizedPct": -1.86,
     "openedAt": "2026-12-07",
     "openedTs": "2026-12-07T09:35:00-05:00",
     "lastAddDate": "2026-12-07",
@@ -257,8 +257,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 63.76,
-    "lastBarTs": "2026-12-07T10:25:00-05:00"
+    "maintReq": 63.22,
+    "lastBarTs": "2026-12-07T10:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -270,16 +270,16 @@
     "shares": 3.0577,
     "avgCost": 421.3106,
     "costBasis": 1288.24,
-    "lastPrice": 430.2716,
-    "lastPriceAt": "2026-12-07T10:25:00-05:00",
+    "lastPrice": 429.3466,
+    "lastPriceAt": "2026-12-07T10:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:30 ET)",
      "url": "https://finance.yahoo.com/quote/AMD/"
     },
-    "marketValue": 1315.64,
-    "exposure": 1315.64,
-    "unrealized": 27.4,
-    "unrealizedPct": 2.13,
+    "marketValue": 1312.81,
+    "exposure": 1312.81,
+    "unrealized": 24.57,
+    "unrealizedPct": 1.91,
     "openedAt": "2026-12-07",
     "openedTs": "2026-12-07T09:35:00-05:00",
     "lastAddDate": "2026-12-07",
@@ -314,70 +314,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 65.78,
-    "lastBarTs": "2026-12-07T10:25:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "RBLX",
-    "name": "Roblox Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 19.4051,
-    "avgCost": 66.3868,
-    "costBasis": 1288.24,
-    "lastPrice": 63.34,
-    "lastPriceAt": "2026-12-07T10:25:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
-     "url": "https://finance.yahoo.com/quote/RBLX/"
-    },
-    "marketValue": -1229.12,
-    "exposure": 1229.12,
-    "unrealized": 59.12,
-    "unrealizedPct": 4.59,
-    "openedAt": "2026-12-07",
-    "openedTs": "2026-12-07T09:35:00-05:00",
-    "lastAddDate": "2026-12-07",
-    "stopPrice": null,
-    "extremeSinceEntry": 66.41999816894531,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): RBLX (Roblox Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%10,49, son 20 gün +%25,4, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.288,24 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 63.0675,
-    "exitDate": "2026-12-07",
-    "rank": 1,
-    "pick": {
-     "t": "RBLX",
-     "n": "Roblox Corporation",
-     "ex": "N",
-     "cap": 40.11,
-     "dv": 470.4,
-     "prevClose": 59.7595,
-     "ref": 66.03,
-     "gap": 0.10493,
-     "mom": 0.25413,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.10493,
-     "headline": {
-      "title": "Roblox On Verge Of ‘Major Supply-Side Boom,’ Says BofA – Analyst Raises RBLX Price Target By 67%",
-      "url": "https://stocktwits.com/news-articles/markets/equity/roblox-on-verge-of-major-supply-side-boom-says-bof-a-analyst-raises-rblx-price-target-by-67/cN5WSDXR9Mh",
-      "publisher": "Stocktwits",
-      "at": "2026-12-07T13:39:40+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%10,49, son 20 gün +%25,4, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.46,
-    "lastBarTs": "2026-12-07T10:25:00-05:00"
+    "maintReq": 65.64,
+    "lastBarTs": "2026-12-07T10:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -389,16 +327,16 @@
     "shares": 3.1098,
     "avgCost": 414.2425,
     "costBasis": 1288.21,
-    "lastPrice": 406.52,
-    "lastPriceAt": "2026-12-07T10:25:00-05:00",
+    "lastPrice": 402.85,
+    "lastPriceAt": "2026-12-07T10:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:30 ET)",
      "url": "https://finance.yahoo.com/quote/FFIV/"
     },
-    "marketValue": -1264.2,
-    "exposure": 1264.2,
-    "unrealized": 24.01,
-    "unrealizedPct": 1.86,
+    "marketValue": -1252.78,
+    "exposure": 1252.78,
+    "unrealized": 35.43,
+    "unrealizedPct": 2.75,
     "openedAt": "2026-12-07",
     "openedTs": "2026-12-07T09:35:00-05:00",
     "lastAddDate": "2026-12-07",
@@ -433,8 +371,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 63.21,
-    "lastBarTs": "2026-12-07T10:25:00-05:00"
+    "maintReq": 62.64,
+    "lastBarTs": "2026-12-07T10:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -446,16 +384,16 @@
     "shares": 8.4993,
     "avgCost": 151.5692,
     "costBasis": 1288.23,
-    "lastPrice": 154.63,
-    "lastPriceAt": "2026-12-07T10:25:00-05:00",
+    "lastPrice": 155.07,
+    "lastPriceAt": "2026-12-07T10:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:30 ET)",
      "url": "https://finance.yahoo.com/quote/SHOP/"
     },
-    "marketValue": -1314.25,
-    "exposure": 1314.25,
-    "unrealized": -26.02,
-    "unrealizedPct": -2.02,
+    "marketValue": -1317.99,
+    "exposure": 1317.99,
+    "unrealized": -29.76,
+    "unrealizedPct": -2.31,
     "openedAt": "2026-12-07",
     "openedTs": "2026-12-07T09:35:00-05:00",
     "lastAddDate": "2026-12-07",
@@ -490,45 +428,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 65.71,
-    "lastBarTs": "2026-12-07T10:25:00-05:00"
+    "maintReq": 65.9,
+    "lastBarTs": "2026-12-07T10:30:00-05:00"
    }
   ],
-  "realizedPL": -409.99,
+  "realizedPL": -346.54,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 54.611,
-   "commission": 27.4,
+   "slippage": 55.2223,
+   "commission": 27.75,
    "fees": 1.83,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3889.63,
-  "shortValue": 3807.56,
-  "positionsValue": 82.07,
-  "totalValue": 2656.3,
-  "grossExposure": 7697.19,
-  "netExposure": 82.07,
-  "leverage": 2.898,
-  "maintenanceReq": 384.86,
-  "marginBuffer": 2271.44,
-  "regTInitialReq": 769.72,
-  "regTExcess": 1886.58,
-  "buyingPower": 18865.81,
+  "longValue": 3885.82,
+  "shortValue": 2570.77,
+  "positionsValue": 1315.05,
+  "totalValue": 2664.49,
+  "grossExposure": 6456.58,
+  "netExposure": 1315.05,
+  "leverage": 2.423,
+  "maintenanceReq": 322.83,
+  "marginBuffer": 2341.66,
+  "regTInitialReq": 645.66,
+  "regTExcess": 2018.83,
+  "buyingPower": 20188.32,
   "marginEligible": true,
-  "closeoutMovePct": 29.51,
+  "closeoutMovePct": 36.27,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -343.7,
-  "totalPLPct": -11.46,
-  "twrPct": -11.46,
-  "asOf": "2026-12-07T10:27:24-05:00",
-  "benchmarkPrice": 724.14,
-  "benchmarkValue": 2996.65,
-  "benchmarkTwrPct": -0.11
+  "totalPL": -335.51,
+  "totalPLPct": -11.18,
+  "twrPct": -11.18,
+  "asOf": "2026-12-07T10:32:28-05:00",
+  "benchmarkPrice": 723.87,
+  "benchmarkValue": 2995.53,
+  "benchmarkTwrPct": -0.15
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -543,9 +481,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 647.26,
-   "at": "2026-12-07T10:25:00-05:00",
-   "ddPct": -14.8,
+   "price": 647.12,
+   "at": "2026-12-07T10:30:00-05:00",
+   "ddPct": -14.81,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -577,7 +515,7 @@
     "2026-12-07"
    ]
   },
-  "lastRunAt": "2026-12-07T10:27:24-05:00",
+  "lastRunAt": "2026-12-07T10:32:28-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-07",
@@ -4070,6 +4008,46 @@
    "runId": "2026-12-07",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261207-07",
+   "ts": "2026-12-07T10:32:28-05:00",
+   "date": "2026-12-07",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "RBLX",
+   "name": "RBLX",
+   "kind": "Hisse",
+   "shares": 19.4051,
+   "quotePrice": 63.0675,
+   "quoteAt": "2026-12-07T10:30:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 63.099,
+   "value": 1224.44,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (10:30 ET)",
+    "url": "https://finance.yahoo.com/quote/RBLX/"
+   },
+   "reason": "Kâr hedefi: RBLX girişten %5 düştü (66,39 $ → 63,07 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: RBLX",
+     "url": "https://finance.yahoo.com/quote/RBLX/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-07",
+   "by": "bot",
+   "realizedPL": 63.45,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -4165,58 +4143,51 @@
   },
   {
    "date": "2026-12-07",
-   "at": "2026-12-07T10:27:24-05:00",
-   "totalValue": 2656.3,
-   "cash": 2574.23,
-   "positionsValue": 82.07,
-   "plPct": -11.46,
-   "twrPct": -11.46,
+   "at": "2026-12-07T10:32:28-05:00",
+   "totalValue": 2664.49,
+   "cash": 1349.44,
+   "positionsValue": 1315.05,
+   "plPct": -11.18,
+   "twrPct": -11.18,
    "netDeposits": 3000.0,
-   "leverage": 2.898,
-   "benchmarkPrice": 724.14,
-   "benchmarkValue": 2996.65,
-   "qqqPrice": 647.26,
+   "leverage": 2.423,
+   "benchmarkPrice": 723.87,
+   "benchmarkValue": 2995.53,
+   "qqqPrice": 647.12,
    "holdings": [
     {
      "ticker": "TSLA",
      "side": "long",
-     "value": 1298.88,
-     "u": 10.64,
+     "value": 1308.69,
+     "u": 20.45,
      "play": "dayLong"
     },
     {
      "ticker": "MWH",
      "side": "long",
-     "value": 1275.1,
-     "u": -13.14,
+     "value": 1264.31,
+     "u": -23.93,
      "play": "dayLong"
     },
     {
      "ticker": "AMD",
      "side": "long",
-     "value": 1315.64,
-     "u": 27.4,
+     "value": 1312.81,
+     "u": 24.57,
      "play": "dayLong"
-    },
-    {
-     "ticker": "RBLX",
-     "side": "short",
-     "value": -1229.12,
-     "u": 59.12,
-     "play": "dayShort"
     },
     {
      "ticker": "FFIV",
      "side": "short",
-     "value": -1264.2,
-     "u": 24.01,
+     "value": -1252.78,
+     "u": 35.43,
      "play": "dayShort"
     },
     {
      "ticker": "SHOP",
      "side": "short",
-     "value": -1314.25,
-     "u": -26.02,
+     "value": -1317.99,
+     "u": -29.76,
      "play": "dayShort"
     }
    ]
@@ -22084,6 +22055,63 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,90x, SPY −%0,54; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-07T10:32:28-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 723.87,
+    "spyChangePct": -0.58,
+    "qqqChangePct": -1.11,
+    "totalValue": 2664.49,
+    "benchmarkValue": 2995.53,
+    "leverage": 2.423,
+    "marginBuffer": 2341.66,
+    "positions": [
+     {
+      "ticker": "TSLA",
+      "side": "long",
+      "price": 367.62,
+      "dayChangePct": -10.48,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MWH",
+      "side": "long",
+      "price": 28.12,
+      "dayChangePct": -10.87,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AMD",
+      "side": "long",
+      "price": 429.3466,
+      "dayChangePct": -4.83,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "FFIV",
+      "side": "short",
+      "price": 402.85,
+      "dayChangePct": 1.76,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SHOP",
+      "side": "short",
+      "price": 155.07,
+      "dayChangePct": 9.46,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "RBLX short kapatıldı (1.224,44 $)"
+    ]
    }
   ]
  },
@@ -25574,8 +25602,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 29.23,
-   "shortTermRealized": -409.99
+   "commissions": 29.58,
+   "shortTermRealized": -346.54
   }
  },
  "evalHistory": [
@@ -25851,19 +25879,19 @@
    "last": "2026-12-04"
   },
   "dayShort": {
-   "closed": 18,
-   "wins": 10,
-   "pl": -75.84,
+   "closed": 19,
+   "wins": 11,
+   "pl": -12.39,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-04"
+   "last": "2026-12-07"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-07T10:27:24-05:00",
+  "asOf": "2026-12-07T10:32:28-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -25965,20 +25993,20 @@
   "daysElapsed": 7,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -11.46,
-  "spyReturnPct": -0.11,
-  "excessPct": -11.34,
+  "returnPct": -11.18,
+  "spyReturnPct": -0.15,
+  "excessPct": -11.03,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -15.7,
+  "drawdownNowPct": -15.44,
   "trades": {
-   "closed": 36,
-   "wins": 18,
-   "winRatePct": 50.0,
-   "avgWin": 39.16,
+   "closed": 37,
+   "wins": 19,
+   "winRatePct": 51.4,
+   "avgWin": 40.44,
    "avgLoss": -61.94,
-   "profitFactor": 0.63,
-   "realizedPL": -409.99
+   "profitFactor": 0.69,
+   "realizedPL": -346.54
   },
   "monthly": [
    {
@@ -25989,9 +26017,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -11.55,
-    "spyPct": -1.08,
-    "excessPct": -10.47
+    "returnPct": -11.27,
+    "spyPct": -1.12,
+    "excessPct": -10.15
    }
   ],
   "uptime": {
@@ -26007,7 +26035,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -11.34,
+    "value": -11.03,
     "unit": "pct"
    },
    {
