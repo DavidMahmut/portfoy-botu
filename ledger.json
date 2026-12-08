@@ -139,277 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 5620.56,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "LTH",
-    "name": "Life Time Group Holdings, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 29.8232,
-    "avgCost": 46.003,
-    "costBasis": 1371.96,
-    "lastPrice": 47.5,
-    "lastPriceAt": "2026-12-08T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/LTH/"
-    },
-    "marketValue": 1416.6,
-    "exposure": 1416.6,
-    "unrealized": 44.64,
-    "unrealizedPct": 3.25,
-    "openedAt": "2026-12-08",
-    "openedTs": "2026-12-08T09:35:00-05:00",
-    "lastAddDate": "2026-12-08",
-    "stopPrice": null,
-    "extremeSinceEntry": 45.97999954223633,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): LTH (Life Time Group Holdings, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,26, son 20 gün +%4,9, 200 günlük ortalamanın üstünde; haber: Finansal sıkıntı / sulandırma. Büyüklük hesabın 0,50 katı (1.371,96 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 48.3032,
-    "exitDate": "2026-12-08",
-    "rank": 2,
-    "pick": {
-     "t": "LTH",
-     "n": "Life Time Group Holdings, Inc.",
-     "ex": "N",
-     "cap": 11.1,
-     "dv": 133.3,
-     "prevClose": 49.42,
-     "ref": 46.325,
-     "gap": -0.06263,
-     "mom": 0.04881,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06263,
-     "headline": {
-      "title": "Life Time stock drops 3% after announcing share offering",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/life-time-stock-drops-3-232739395.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-07T23:27:39+00:00"
-     },
-     "cat": "Finansal sıkıntı / sulandırma",
-     "kind": "hard",
-     "why": "Açılış boşluk −%6,26, son 20 gün +%4,9, 200 günlük ortalamanın üstünde; haber: Finansal sıkıntı / sulandırma",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 70.83,
-    "lastBarTs": "2026-12-08T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CHTR",
-    "name": "Charter Communications, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 7.9624,
-    "avgCost": 172.3038,
-    "costBasis": 1371.95,
-    "lastPrice": 178.525,
-    "lastPriceAt": "2026-12-08T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CHTR/"
-    },
-    "marketValue": -1421.49,
-    "exposure": 1421.49,
-    "unrealized": -49.54,
-    "unrealizedPct": -3.61,
-    "openedAt": "2026-12-08",
-    "openedTs": "2026-12-08T09:35:00-05:00",
-    "lastAddDate": "2026-12-08",
-    "stopPrice": null,
-    "extremeSinceEntry": 172.38999938964844,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): CHTR (Charter Communications, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,59, son 20 gün +%35,6, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.371,96 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 163.6886,
-    "exitDate": "2026-12-08",
-    "rank": 2,
-    "pick": {
-     "t": "CHTR",
-     "n": "Charter Communications, Inc.",
-     "ex": "Q",
-     "cap": 18.31,
-     "dv": 475.0,
-     "prevClose": 160.05,
-     "ref": 167.39,
-     "gap": 0.04586,
-     "mom": 0.35555,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.04586,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%4,59, son 20 gün +%35,6, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 71.07,
-    "lastBarTs": "2026-12-08T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CMCSA",
-    "name": "Comcast Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 51.5257,
-    "avgCost": 26.6267,
-    "costBasis": 1371.96,
-    "lastPrice": 27.305,
-    "lastPriceAt": "2026-12-08T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CMCSA/"
-    },
-    "marketValue": -1406.91,
-    "exposure": 1406.91,
-    "unrealized": -34.95,
-    "unrealizedPct": -2.55,
-    "openedAt": "2026-12-08",
-    "openedTs": "2026-12-08T09:35:00-05:00",
-    "lastAddDate": "2026-12-08",
-    "stopPrice": null,
-    "extremeSinceEntry": 26.639999389648438,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): CMCSA (Comcast Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,15, son 20 gün +%3,2, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.371,96 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 25.2954,
-    "exitDate": "2026-12-08",
-    "rank": 3,
-    "pick": {
-     "t": "CMCSA",
-     "n": "Comcast Corporation",
-     "ex": "Q",
-     "cap": 89.11,
-     "dv": 652.8,
-     "prevClose": 25.18,
-     "ref": 26.225,
-     "gap": 0.0415,
-     "mom": 0.03239,
-     "a200": false,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.0415,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%4,15, son 20 gün +%3,2, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 70.35,
-    "lastBarTs": "2026-12-08T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "LSTR",
-    "name": "Landstar System, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 8.6036,
-    "avgCost": 159.4627,
-    "costBasis": 1371.95,
-    "lastPrice": 158.06,
-    "lastPriceAt": "2026-12-08T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/LSTR/"
-    },
-    "marketValue": -1359.89,
-    "exposure": 1359.89,
-    "unrealized": 12.06,
-    "unrealizedPct": 0.88,
-    "openedAt": "2026-12-08",
-    "openedTs": "2026-12-08T09:35:00-05:00",
-    "lastAddDate": "2026-12-08",
-    "stopPrice": null,
-    "extremeSinceEntry": 159.54249572753906,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): LSTR (Landstar System, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,82, son 20 gün +%7,9, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.371,96 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 151.4896,
-    "exitDate": "2026-12-08",
-    "rank": 4,
-    "pick": {
-     "t": "LSTR",
-     "n": "Landstar System, Inc.",
-     "ex": "Q",
-     "cap": 5.21,
-     "dv": 58.5,
-     "prevClose": 154.69,
-     "ref": 160.6,
-     "gap": 0.03821,
-     "mom": 0.07918,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.03821,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%3,82, son 20 gün +%7,9, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 67.99,
-    "lastBarTs": "2026-12-08T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -105.39,
+  "cash": 2838.12,
+  "positions": [],
+  "realizedPL": -143.93,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 63.9622,
-   "commission": 32.3,
-   "fees": 2.17,
+   "slippage": 66.7587,
+   "commission": 33.7,
+   "fees": 2.21,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 1416.6,
-  "shortValue": 4188.28,
-  "positionsValue": -2771.68,
-  "totalValue": 2848.88,
-  "grossExposure": 5604.88,
-  "netExposure": -2771.68,
-  "leverage": 1.967,
-  "maintenanceReq": 280.24,
-  "marginBuffer": 2568.64,
-  "regTInitialReq": 560.49,
-  "regTExcess": 2288.39,
-  "buyingPower": 22883.92,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2838.12,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2838.12,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2838.12,
+  "buyingPower": 28381.2,
   "marginEligible": true,
-  "closeoutMovePct": 45.83,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -151.12,
-  "totalPLPct": -5.04,
-  "twrPct": -5.04,
-  "asOf": "2026-12-08T15:45:45-05:00",
-  "benchmarkPrice": 724.88,
-  "benchmarkValue": 2999.71,
-  "benchmarkTwrPct": -0.01
+  "totalPL": -161.88,
+  "totalPLPct": -5.4,
+  "twrPct": -5.4,
+  "asOf": "2026-12-08T15:55:50-05:00",
+  "benchmarkPrice": 724.83,
+  "benchmarkValue": 2999.5,
+  "benchmarkTwrPct": -0.02
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -424,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 649.94,
-   "at": "2026-12-08T15:45:00-05:00",
-   "ddPct": -14.44,
+   "price": 650.33,
+   "at": "2026-12-08T15:55:00-05:00",
+   "ddPct": -14.39,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -459,7 +225,7 @@
     "2026-12-08"
    ]
   },
-  "lastRunAt": "2026-12-08T15:45:45-05:00",
+  "lastRunAt": "2026-12-08T15:55:50-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-08",
@@ -4529,6 +4295,166 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayLong"
+  },
+  {
+   "id": "t-20261208-09",
+   "ts": "2026-12-08T15:55:50-05:00",
+   "date": "2026-12-08",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "LTH",
+   "name": "LTH",
+   "kind": "Hisse",
+   "shares": 29.8232,
+   "quotePrice": 47.145,
+   "quoteAt": "2026-12-08T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 47.1214,
+   "value": 1405.31,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/LTH/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: LTH",
+     "url": "https://finance.yahoo.com/quote/LTH/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-08",
+   "by": "bot",
+   "realizedPL": 32.96,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261208-10",
+   "ts": "2026-12-08T15:55:50-05:00",
+   "date": "2026-12-08",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "CHTR",
+   "name": "CHTR",
+   "kind": "Hisse",
+   "shares": 7.9624,
+   "quotePrice": 177.87,
+   "quoteAt": "2026-12-08T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 177.9589,
+   "value": 1416.98,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CHTR/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CHTR",
+     "url": "https://finance.yahoo.com/quote/CHTR/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-08",
+   "by": "bot",
+   "realizedPL": -45.38,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261208-11",
+   "ts": "2026-12-08T15:55:50-05:00",
+   "date": "2026-12-08",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "CMCSA",
+   "name": "CMCSA",
+   "kind": "Hisse",
+   "shares": 51.5257,
+   "quotePrice": 27.37,
+   "quoteAt": "2026-12-08T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 27.3837,
+   "value": 1410.96,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CMCSA/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CMCSA",
+     "url": "https://finance.yahoo.com/quote/CMCSA/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-08",
+   "by": "bot",
+   "realizedPL": -39.35,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261208-12",
+   "ts": "2026-12-08T15:55:50-05:00",
+   "date": "2026-12-08",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "LSTR",
+   "name": "LSTR",
+   "kind": "Hisse",
+   "shares": 8.6036,
+   "quotePrice": 157.805,
+   "quoteAt": "2026-12-08T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 157.8839,
+   "value": 1358.37,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/LSTR/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: LSTR",
+     "url": "https://finance.yahoo.com/quote/LSTR/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-08",
+   "by": "bot",
+   "realizedPL": 13.23,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -4639,47 +4565,18 @@
   },
   {
    "date": "2026-12-08",
-   "at": "2026-12-08T15:45:45-05:00",
-   "totalValue": 2848.88,
-   "cash": 5620.56,
-   "positionsValue": -2771.68,
-   "plPct": -5.04,
-   "twrPct": -5.04,
+   "at": "2026-12-08T15:55:50-05:00",
+   "totalValue": 2838.12,
+   "cash": 2838.12,
+   "positionsValue": 0.0,
+   "plPct": -5.4,
+   "twrPct": -5.4,
    "netDeposits": 3000.0,
-   "leverage": 1.967,
-   "benchmarkPrice": 724.88,
-   "benchmarkValue": 2999.71,
-   "qqqPrice": 649.94,
-   "holdings": [
-    {
-     "ticker": "LTH",
-     "side": "long",
-     "value": 1416.6,
-     "u": 44.64,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CHTR",
-     "side": "short",
-     "value": -1421.49,
-     "u": -49.54,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "CMCSA",
-     "side": "short",
-     "value": -1406.91,
-     "u": -34.95,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "LSTR",
-     "side": "short",
-     "value": -1359.89,
-     "u": 12.06,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 724.83,
+   "benchmarkValue": 2999.5,
+   "qqqPrice": 650.33,
+   "holdings": []
   }
  ],
  "checks": {
@@ -25250,6 +25147,73 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 1,97x, SPY +%0,52; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-08T15:50:49-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 724.57,
+    "spyChangePct": 0.48,
+    "qqqChangePct": 0.87,
+    "totalValue": 2850.47,
+    "benchmarkValue": 2998.43,
+    "leverage": 1.961,
+    "marginBuffer": 2570.99,
+    "positions": [
+     {
+      "ticker": "LTH",
+      "side": "long",
+      "price": 47.27,
+      "dayChangePct": -4.39,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CHTR",
+      "side": "short",
+      "price": 177.95,
+      "dayChangePct": 11.2,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CMCSA",
+      "side": "short",
+      "price": 27.315,
+      "dayChangePct": 8.57,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LSTR",
+      "side": "short",
+      "price": 157.55,
+      "dayChangePct": 1.88,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 1,96x, SPY +%0,48; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-08T15:55:50-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 724.83,
+    "spyChangePct": 0.51,
+    "qqqChangePct": 0.96,
+    "totalValue": 2838.12,
+    "benchmarkValue": 2999.5,
+    "leverage": 0.0,
+    "marginBuffer": 2838.12,
+    "positions": [],
+    "actions": [
+     "LTH long kapatıldı (1.405,31 $)",
+     "CHTR short kapatıldı (1.416,98 $)",
+     "CMCSA short kapatıldı (1.410,96 $)",
+     "LSTR short kapatıldı (1.358,37 $)"
+    ]
    }
   ]
  },
@@ -28732,7 +28696,7 @@
    "date": "2026-12-08",
    "at": "2026-12-08T09:35:28-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 96,43 $ · 2/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -28742,7 +28706,8 @@
     "LONG ASO 1.371,96 $, hedef 59,73 $ (Açılış boşluk −%5,54, son 20 gün −%7,7, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço).",
     "SHORT CHTR 1.371,96 $, hedef 163,69 $ (Açılış boşluk +%4,59, son 20 gün +%35,6, 200 günlük ortalamanın üstünde).",
     "SHORT CMCSA 1.371,96 $, hedef 25,30 $ (Açılış boşluk +%4,15, son 20 gün +%3,2, 200 günlük ortalamanın altında).",
-    "SHORT LSTR 1.371,96 $, hedef 151,49 $ (Açılış boşluk +%3,82, son 20 gün +%7,9, 200 günlük ortalamanın altında)."
+    "SHORT LSTR 1.371,96 $, hedef 151,49 $ (Açılış boşluk +%3,82, son 20 gün +%7,9, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (2 tanesi kâr hedefinde, 4 tanesi kapanışta); günlük işlemlerin sonucu 96,43 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -29240,8 +29205,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 34.47,
-   "shortTermRealized": -105.39
+   "commissions": 35.91,
+   "shortTermRealized": -143.93
   }
  },
  "evalHistory": [
@@ -29509,27 +29474,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 23,
-   "wins": 12,
-   "pl": -182.71,
+   "closed": 24,
+   "wins": 13,
+   "pl": -149.75,
    "best": 73.81,
    "worst": -135.92,
    "last": "2026-12-08"
   },
   "dayShort": {
-   "closed": 21,
-   "wins": 13,
-   "pl": 77.32,
+   "closed": 24,
+   "wins": 14,
+   "pl": 5.82,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-08T15:45:45-05:00",
+  "asOf": "2026-12-08T15:55:50-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -29631,20 +29596,20 @@
   "daysElapsed": 8,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -5.04,
-  "spyReturnPct": -0.01,
-  "excessPct": -5.03,
+  "returnPct": -5.4,
+  "spyReturnPct": -0.02,
+  "excessPct": -5.38,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -9.59,
+  "drawdownNowPct": -9.93,
   "trades": {
-   "closed": 44,
-   "wins": 25,
-   "winRatePct": 56.8,
-   "avgWin": 41.74,
-   "avgLoss": -60.46,
-   "profitFactor": 0.91,
-   "realizedPL": -105.39
+   "closed": 48,
+   "wins": 27,
+   "winRatePct": 56.2,
+   "avgWin": 40.36,
+   "avgLoss": -58.74,
+   "profitFactor": 0.88,
+   "realizedPL": -143.93
   },
   "monthly": [
    {
@@ -29655,9 +29620,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -5.13,
-    "spyPct": -0.98,
-    "excessPct": -4.15
+    "returnPct": -5.49,
+    "spyPct": -0.99,
+    "excessPct": -4.5
    }
   ],
   "uptime": {
@@ -29673,7 +29638,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -5.03,
+    "value": -5.38,
     "unit": "pct"
    },
    {
