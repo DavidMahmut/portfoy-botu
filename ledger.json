@@ -139,70 +139,8 @@
   }
  },
  "portfolio": {
-  "cash": 2741.68,
+  "cash": 4181.12,
   "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "COGT",
-    "name": "Cogent Biosciences, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 54.4156,
-    "avgCost": 25.2126,
-    "costBasis": 1371.96,
-    "lastPrice": 25.905,
-    "lastPriceAt": "2026-12-08T10:15:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:15 ET)",
-     "url": "https://finance.yahoo.com/quote/COGT/"
-    },
-    "marketValue": 1409.64,
-    "exposure": 1409.64,
-    "unrealized": 37.68,
-    "unrealizedPct": 2.75,
-    "openedAt": "2026-12-08",
-    "openedTs": "2026-12-08T09:35:00-05:00",
-    "lastAddDate": "2026-12-08",
-    "stopPrice": null,
-    "extremeSinceEntry": 25.200000762939453,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): COGT (Cogent Biosciences, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%31,80, son 20 gün +%21,6, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.371,96 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 26.4732,
-    "exitDate": "2026-12-08",
-    "rank": 1,
-    "pick": {
-     "t": "COGT",
-     "n": "Cogent Biosciences, Inc.",
-     "ex": "Q",
-     "cap": 6.69,
-     "dv": 98.8,
-     "prevClose": 38.49,
-     "ref": 26.252,
-     "gap": -0.31795,
-     "mom": 0.21631,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.31795,
-     "headline": {
-      "title": "COGT Stock Crashes Over 30% Pre-Market: Stifel Sees $500M Hit To Peak Drug Sales Potential As FDA Raises Safety Concerns For Bezuclastinib",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cogt-stock-crashes-pre-market-stifel-sees-500-m-hit-to-peak-drug-sales-potential-fda-concerns-for-bezuclastinib/cN50VN4R9H3",
-      "publisher": "Stocktwits",
-      "at": "2026-12-08T11:30:33+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%31,80, son 20 gün +%21,6, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 70.48,
-    "lastBarTs": "2026-12-08T10:15:00-05:00"
-   },
    {
     "stopMode": "day",
     "ticker": "LTH",
@@ -213,16 +151,16 @@
     "shares": 29.8232,
     "avgCost": 46.003,
     "costBasis": 1371.96,
-    "lastPrice": 46.845,
-    "lastPriceAt": "2026-12-08T10:15:00-05:00",
+    "lastPrice": 47.14,
+    "lastPriceAt": "2026-12-08T10:25:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:15 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
      "url": "https://finance.yahoo.com/quote/LTH/"
     },
-    "marketValue": 1397.07,
-    "exposure": 1397.07,
-    "unrealized": 25.11,
-    "unrealizedPct": 1.83,
+    "marketValue": 1405.87,
+    "exposure": 1405.87,
+    "unrealized": 33.91,
+    "unrealizedPct": 2.47,
     "openedAt": "2026-12-08",
     "openedTs": "2026-12-08T09:35:00-05:00",
     "lastAddDate": "2026-12-08",
@@ -262,8 +200,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 69.85,
-    "lastBarTs": "2026-12-08T10:15:00-05:00"
+    "maintReq": 70.29,
+    "lastBarTs": "2026-12-08T10:25:00-05:00"
    },
    {
     "stopMode": "day",
@@ -275,16 +213,16 @@
     "shares": 24.1166,
     "avgCost": 56.8884,
     "costBasis": 1371.95,
-    "lastPrice": 57.06,
-    "lastPriceAt": "2026-12-08T10:15:00-05:00",
+    "lastPrice": 57.735,
+    "lastPriceAt": "2026-12-08T10:25:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:15 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
      "url": "https://finance.yahoo.com/quote/ASO/"
     },
-    "marketValue": 1376.09,
-    "exposure": 1376.09,
-    "unrealized": 4.14,
-    "unrealizedPct": 0.3,
+    "marketValue": 1392.37,
+    "exposure": 1392.37,
+    "unrealized": 20.42,
+    "unrealizedPct": 1.49,
     "openedAt": "2026-12-08",
     "openedTs": "2026-12-08T09:35:00-05:00",
     "lastAddDate": "2026-12-08",
@@ -324,8 +262,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 68.8,
-    "lastBarTs": "2026-12-08T10:15:00-05:00"
+    "maintReq": 69.62,
+    "lastBarTs": "2026-12-08T10:25:00-05:00"
    },
    {
     "stopMode": "day",
@@ -337,16 +275,16 @@
     "shares": 7.9624,
     "avgCost": 172.3038,
     "costBasis": 1371.95,
-    "lastPrice": 175.83,
-    "lastPriceAt": "2026-12-08T10:15:00-05:00",
+    "lastPrice": 177.03,
+    "lastPriceAt": "2026-12-08T10:25:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:15 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
      "url": "https://finance.yahoo.com/quote/CHTR/"
     },
-    "marketValue": -1400.03,
-    "exposure": 1400.03,
-    "unrealized": -28.08,
-    "unrealizedPct": -2.05,
+    "marketValue": -1409.58,
+    "exposure": 1409.58,
+    "unrealized": -37.63,
+    "unrealizedPct": -2.74,
     "openedAt": "2026-12-08",
     "openedTs": "2026-12-08T09:35:00-05:00",
     "lastAddDate": "2026-12-08",
@@ -381,8 +319,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 70.0,
-    "lastBarTs": "2026-12-08T10:15:00-05:00"
+    "maintReq": 70.48,
+    "lastBarTs": "2026-12-08T10:25:00-05:00"
    },
    {
     "stopMode": "day",
@@ -394,16 +332,16 @@
     "shares": 51.5257,
     "avgCost": 26.6267,
     "costBasis": 1371.96,
-    "lastPrice": 26.935,
-    "lastPriceAt": "2026-12-08T10:15:00-05:00",
+    "lastPrice": 26.9,
+    "lastPriceAt": "2026-12-08T10:25:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:15 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
      "url": "https://finance.yahoo.com/quote/CMCSA/"
     },
-    "marketValue": -1387.84,
-    "exposure": 1387.84,
-    "unrealized": -15.88,
-    "unrealizedPct": -1.16,
+    "marketValue": -1386.04,
+    "exposure": 1386.04,
+    "unrealized": -14.08,
+    "unrealizedPct": -1.03,
     "openedAt": "2026-12-08",
     "openedTs": "2026-12-08T09:35:00-05:00",
     "lastAddDate": "2026-12-08",
@@ -438,8 +376,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 69.39,
-    "lastBarTs": "2026-12-08T10:15:00-05:00"
+    "maintReq": 69.3,
+    "lastBarTs": "2026-12-08T10:25:00-05:00"
    },
    {
     "stopMode": "day",
@@ -451,16 +389,16 @@
     "shares": 8.6036,
     "avgCost": 159.4627,
     "costBasis": 1371.95,
-    "lastPrice": 156.4,
-    "lastPriceAt": "2026-12-08T10:15:00-05:00",
+    "lastPrice": 157.11,
+    "lastPriceAt": "2026-12-08T10:25:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (10:15 ET)",
+     "title": "Yahoo Finance 5 dk mum (10:25 ET)",
      "url": "https://finance.yahoo.com/quote/LSTR/"
     },
-    "marketValue": -1345.6,
-    "exposure": 1345.6,
-    "unrealized": 26.35,
-    "unrealizedPct": 1.92,
+    "marketValue": -1351.71,
+    "exposure": 1351.71,
+    "unrealized": 20.24,
+    "unrealizedPct": 1.48,
     "openedAt": "2026-12-08",
     "openedTs": "2026-12-08T09:35:00-05:00",
     "lastAddDate": "2026-12-08",
@@ -495,45 +433,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 67.28,
-    "lastBarTs": "2026-12-08T10:15:00-05:00"
+    "maintReq": 67.59,
+    "lastBarTs": "2026-12-08T10:25:00-05:00"
    }
   ],
-  "realizedPL": -240.36,
+  "realizedPL": -172.88,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 62.5228,
-   "commission": 31.6,
-   "fees": 2.08,
+   "slippage": 63.2411,
+   "commission": 31.95,
+   "fees": 2.13,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 4182.8,
-  "shortValue": 4133.48,
-  "positionsValue": 49.32,
-  "totalValue": 2791.0,
-  "grossExposure": 8316.27,
-  "netExposure": 49.32,
-  "leverage": 2.98,
-  "maintenanceReq": 415.8,
-  "marginBuffer": 2375.2,
-  "regTInitialReq": 831.63,
-  "regTExcess": 1959.37,
-  "buyingPower": 19593.73,
+  "longValue": 2798.24,
+  "shortValue": 4147.34,
+  "positionsValue": -1349.1,
+  "totalValue": 2832.02,
+  "grossExposure": 6945.57,
+  "netExposure": -1349.1,
+  "leverage": 2.453,
+  "maintenanceReq": 347.28,
+  "marginBuffer": 2484.74,
+  "regTInitialReq": 694.56,
+  "regTExcess": 2137.46,
+  "buyingPower": 21374.63,
   "marginEligible": true,
-  "closeoutMovePct": 28.56,
+  "closeoutMovePct": 35.77,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -209.0,
-  "totalPLPct": -6.97,
-  "twrPct": -6.97,
-  "asOf": "2026-12-08T10:17:48-05:00",
-  "benchmarkPrice": 722.88,
-  "benchmarkValue": 2991.43,
-  "benchmarkTwrPct": -0.29
+  "totalPL": -167.98,
+  "totalPLPct": -5.6,
+  "twrPct": -5.6,
+  "asOf": "2026-12-08T10:27:53-05:00",
+  "benchmarkPrice": 722.98,
+  "benchmarkValue": 2991.87,
+  "benchmarkTwrPct": -0.27
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -548,9 +486,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 647.58,
-   "at": "2026-12-08T10:15:00-05:00",
-   "ddPct": -14.75,
+   "price": 647.14,
+   "at": "2026-12-08T10:25:00-05:00",
+   "ddPct": -14.81,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -583,7 +521,7 @@
     "2026-12-08"
    ]
   },
-  "lastRunAt": "2026-12-08T10:17:48-05:00",
+  "lastRunAt": "2026-12-08T10:27:53-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-08",
@@ -4573,6 +4511,46 @@
    "runId": "2026-12-08",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261208-07",
+   "ts": "2026-12-08T10:27:53-05:00",
+   "date": "2026-12-08",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "COGT",
+   "name": "COGT",
+   "kind": "Hisse",
+   "shares": 54.4156,
+   "quotePrice": 26.4732,
+   "quoteAt": "2026-12-08T10:25:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 26.46,
+   "value": 1439.84,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (10:25 ET)",
+    "url": "https://finance.yahoo.com/quote/COGT/"
+   },
+   "reason": "Kâr hedefi: COGT girişten %5 yükseldi (25,21 $ → 26,47 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: COGT",
+     "url": "https://finance.yahoo.com/quote/COGT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-08",
+   "by": "bot",
+   "realizedPL": 67.48,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
   }
  ],
  "snapshots": [
@@ -4683,58 +4661,51 @@
   },
   {
    "date": "2026-12-08",
-   "at": "2026-12-08T10:17:48-05:00",
-   "totalValue": 2791.0,
-   "cash": 2741.68,
-   "positionsValue": 49.32,
-   "plPct": -6.97,
-   "twrPct": -6.97,
+   "at": "2026-12-08T10:27:53-05:00",
+   "totalValue": 2832.02,
+   "cash": 4181.12,
+   "positionsValue": -1349.1,
+   "plPct": -5.6,
+   "twrPct": -5.6,
    "netDeposits": 3000.0,
-   "leverage": 2.98,
-   "benchmarkPrice": 722.88,
-   "benchmarkValue": 2991.43,
-   "qqqPrice": 647.575,
+   "leverage": 2.453,
+   "benchmarkPrice": 722.98,
+   "benchmarkValue": 2991.87,
+   "qqqPrice": 647.14,
    "holdings": [
-    {
-     "ticker": "COGT",
-     "side": "long",
-     "value": 1409.64,
-     "u": 37.68,
-     "play": "dayLong"
-    },
     {
      "ticker": "LTH",
      "side": "long",
-     "value": 1397.07,
-     "u": 25.11,
+     "value": 1405.87,
+     "u": 33.91,
      "play": "dayLong"
     },
     {
      "ticker": "ASO",
      "side": "long",
-     "value": 1376.09,
-     "u": 4.14,
+     "value": 1392.37,
+     "u": 20.42,
      "play": "dayLong"
     },
     {
      "ticker": "CHTR",
      "side": "short",
-     "value": -1400.03,
-     "u": -28.08,
+     "value": -1409.58,
+     "u": -37.63,
      "play": "dayShort"
     },
     {
      "ticker": "CMCSA",
      "side": "short",
-     "value": -1387.84,
-     "u": -15.88,
+     "value": -1386.04,
+     "u": -14.08,
      "play": "dayShort"
     },
     {
      "ticker": "LSTR",
      "side": "short",
-     "value": -1345.6,
-     "u": 26.35,
+     "value": -1351.71,
+     "u": 20.24,
      "play": "dayShort"
     }
    ]
@@ -22186,6 +22157,127 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,98x, SPY +%0,24; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-08T10:22:52-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 722.8,
+    "spyChangePct": 0.23,
+    "qqqChangePct": 0.46,
+    "totalValue": 2810.1,
+    "benchmarkValue": 2991.12,
+    "leverage": 2.977,
+    "marginBuffer": 2391.75,
+    "positions": [
+     {
+      "ticker": "COGT",
+      "side": "long",
+      "price": 26.18,
+      "dayChangePct": -31.95,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LTH",
+      "side": "long",
+      "price": 47.095,
+      "dayChangePct": -4.74,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ASO",
+      "side": "long",
+      "price": 57.575,
+      "dayChangePct": -7.18,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CHTR",
+      "side": "short",
+      "price": 176.5,
+      "dayChangePct": 10.3,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CMCSA",
+      "side": "short",
+      "price": 27.005,
+      "dayChangePct": 7.33,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LSTR",
+      "side": "short",
+      "price": 157.19,
+      "dayChangePct": 1.64,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,98x, SPY +%0,23; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-08T10:27:53-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 722.98,
+    "spyChangePct": 0.26,
+    "qqqChangePct": 0.46,
+    "totalValue": 2832.02,
+    "benchmarkValue": 2991.87,
+    "leverage": 2.453,
+    "marginBuffer": 2484.74,
+    "positions": [
+     {
+      "ticker": "LTH",
+      "side": "long",
+      "price": 47.14,
+      "dayChangePct": -4.65,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ASO",
+      "side": "long",
+      "price": 57.735,
+      "dayChangePct": -6.92,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CHTR",
+      "side": "short",
+      "price": 177.03,
+      "dayChangePct": 10.63,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CMCSA",
+      "side": "short",
+      "price": 26.9,
+      "dayChangePct": 6.92,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LSTR",
+      "side": "short",
+      "price": 157.11,
+      "dayChangePct": 1.59,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "COGT long kapatıldı (1.439,84 $)"
+    ]
    }
   ]
  },
@@ -26176,8 +26268,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 33.68,
-   "shortTermRealized": -240.36
+   "commissions": 34.08,
+   "shortTermRealized": -172.88
   }
  },
  "evalHistory": [
@@ -26445,12 +26537,12 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 21,
-   "wins": 10,
-   "pl": -317.68,
+   "closed": 22,
+   "wins": 11,
+   "pl": -250.2,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-07"
+   "last": "2026-12-08"
   },
   "dayShort": {
    "closed": 21,
@@ -26465,7 +26557,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-08T10:17:48-05:00",
+  "asOf": "2026-12-08T10:27:53-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -26567,20 +26659,20 @@
   "daysElapsed": 8,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -6.97,
-  "spyReturnPct": -0.29,
-  "excessPct": -6.68,
+  "returnPct": -5.6,
+  "spyReturnPct": -0.27,
+  "excessPct": -5.33,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -11.43,
+  "drawdownNowPct": -10.13,
   "trades": {
-   "closed": 42,
-   "wins": 23,
-   "winRatePct": 54.8,
-   "avgWin": 39.5,
+   "closed": 43,
+   "wins": 24,
+   "winRatePct": 55.8,
+   "avgWin": 40.66,
    "avgLoss": -60.46,
-   "profitFactor": 0.79,
-   "realizedPL": -240.36
+   "profitFactor": 0.85,
+   "realizedPL": -172.88
   },
   "monthly": [
    {
@@ -26591,9 +26683,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -7.06,
-    "spyPct": -1.25,
-    "excessPct": -5.81
+    "returnPct": -5.69,
+    "spyPct": -1.24,
+    "excessPct": -4.45
    }
   ],
   "uptime": {
@@ -26609,7 +26701,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -6.68,
+    "value": -5.33,
     "unit": "pct"
    },
    {
