@@ -139,411 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2835.89,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "ATEN",
-    "name": "A10 Networks, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 37.468,
-    "avgCost": 37.8739,
-    "costBasis": 1419.06,
-    "lastPrice": 37.815,
-    "lastPriceAt": "2026-12-09T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ATEN/"
-    },
-    "marketValue": 1416.85,
-    "exposure": 1416.85,
-    "unrealized": -2.21,
-    "unrealizedPct": -0.16,
-    "openedAt": "2026-12-09",
-    "openedTs": "2026-12-09T09:35:00-05:00",
-    "lastAddDate": "2026-12-09",
-    "stopPrice": null,
-    "extremeSinceEntry": 37.85499954223633,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): ATEN (A10 Networks, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%8,31, son 20 gün +%48,6, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.419,06 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 39.7676,
-    "exitDate": "2026-12-09",
-    "rank": 1,
-    "pick": {
-     "t": "ATEN",
-     "n": "A10 Networks, Inc.",
-     "ex": "N",
-     "cap": 3.1,
-     "dv": 50.4,
-     "prevClose": 40.21,
-     "ref": 36.87,
-     "gap": -0.08306,
-     "mom": 0.48596,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.08306,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%8,31, son 20 gün +%48,6, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 70.84,
-    "lastBarTs": "2026-12-09T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SAIL",
-    "name": "SailPoint, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 57.5163,
-    "avgCost": 24.6723,
-    "costBasis": 1419.06,
-    "lastPrice": 24.16,
-    "lastPriceAt": "2026-12-09T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SAIL/"
-    },
-    "marketValue": 1389.59,
-    "exposure": 1389.59,
-    "unrealized": -29.47,
-    "unrealizedPct": -2.08,
-    "openedAt": "2026-12-09",
-    "openedTs": "2026-12-09T09:35:00-05:00",
-    "lastAddDate": "2026-12-09",
-    "stopPrice": null,
-    "extremeSinceEntry": 24.65999984741211,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): SAIL (SailPoint, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,53, son 20 gün +%28,5, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.419,06 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 25.9059,
-    "exitDate": "2026-12-09",
-    "rank": 2,
-    "pick": {
-     "t": "SAIL",
-     "n": "SailPoint, Inc.",
-     "ex": "Q",
-     "cap": 14.95,
-     "dv": 132.5,
-     "prevClose": 26.17,
-     "ref": 24.46,
-     "gap": -0.06534,
-     "mom": 0.28536,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06534,
-     "headline": {
-      "title": "SailPoint (SAIL) Gets Double-Digit Boost From Strong Q3",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-sail-gets-double-digit-051903389.html",
-      "publisher": "Insider Monkey",
-      "at": "2026-12-09T05:36:03+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%6,53, son 20 gün +%28,5, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 69.48,
-    "lastBarTs": "2026-12-09T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "INSW",
-    "name": "International Seaways, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 13.6157,
-    "avgCost": 104.2221,
-    "costBasis": 1419.06,
-    "lastPrice": 103.955,
-    "lastPriceAt": "2026-12-09T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/INSW/"
-    },
-    "marketValue": 1415.42,
-    "exposure": 1415.42,
-    "unrealized": -3.64,
-    "unrealizedPct": -0.26,
-    "openedAt": "2026-12-09",
-    "openedTs": "2026-12-09T09:35:00-05:00",
-    "lastAddDate": "2026-12-09",
-    "stopPrice": null,
-    "extremeSinceEntry": 104.16999816894531,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): INSW (International Seaways, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,41, son 20 gün +%14,0, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık. Büyüklük hesabın 0,50 katı (1.419,06 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 109.4332,
-    "exitDate": "2026-12-09",
-    "rank": 3,
-    "pick": {
-     "t": "INSW",
-     "n": "International Seaways, Inc.",
-     "ex": "N",
-     "cap": 5.62,
-     "dv": 58.5,
-     "prevClose": 109.97,
-     "ref": 102.92,
-     "gap": -0.06411,
-     "mom": 0.14018,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06411,
-     "headline": {
-      "title": "Here's How Much a $1000 Investment in International Seaways Made 10 Years Ago Would Be Worth Today",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-international-123002141.html",
-      "publisher": "Zacks",
-      "at": "2026-12-08T12:30:02+00:00"
-     },
-     "cat": "Büyük sözleşme / ortaklık",
-     "kind": "hard",
-     "why": "Açılış boşluk −%6,41, son 20 gün +%14,0, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 70.77,
-    "lastBarTs": "2026-12-09T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CHWY",
-    "name": "Chewy, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 57.0646,
-    "avgCost": 24.8676,
-    "costBasis": 1419.06,
-    "lastPrice": 26.11,
-    "lastPriceAt": "2026-12-09T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CHWY/"
-    },
-    "marketValue": -1489.96,
-    "exposure": 1489.96,
-    "unrealized": -70.9,
-    "unrealizedPct": -5.0,
-    "openedAt": "2026-12-09",
-    "openedTs": "2026-12-09T09:35:00-05:00",
-    "lastAddDate": "2026-12-09",
-    "stopPrice": null,
-    "extremeSinceEntry": 24.8799991607666,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): CHWY (Chewy, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%20,21, son 20 gün −%10,7, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.419,06 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 23.6242,
-    "exitDate": "2026-12-09",
-    "rank": 1,
-    "pick": {
-     "t": "CHWY",
-     "n": "Chewy, Inc.",
-     "ex": "N",
-     "cap": 4.64,
-     "dv": 142.7,
-     "prevClose": 20.58,
-     "ref": 24.74,
-     "gap": 0.20214,
-     "mom": -0.10716,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.20214,
-     "headline": {
-      "title": "Chewy Inc (CHWY) (Q3 2026) Earnings Call Highlights: Sales Beat, Margin Expansion and ...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-inc-chwy-q3-2026-142019429.html",
-      "publisher": "GuruFocus.com",
-      "at": "2026-12-09T14:20:19+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%20,21, son 20 gün −%10,7, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 74.5,
-    "lastBarTs": "2026-12-09T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AVAV",
-    "name": "AeroVironment, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 10.9567,
-    "avgCost": 129.5152,
-    "costBasis": 1419.06,
-    "lastPrice": 139.135,
-    "lastPriceAt": "2026-12-09T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AVAV/"
-    },
-    "marketValue": -1524.46,
-    "exposure": 1524.46,
-    "unrealized": -105.4,
-    "unrealizedPct": -7.43,
-    "openedAt": "2026-12-09",
-    "openedTs": "2026-12-09T09:35:00-05:00",
-    "lastAddDate": "2026-12-09",
-    "stopPrice": null,
-    "extremeSinceEntry": 129.5800018310547,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): AVAV (AeroVironment, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%17,53, son 20 gün −%17,6, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.419,06 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 123.0394,
-    "exitDate": "2026-12-09",
-    "rank": 2,
-    "pick": {
-     "t": "AVAV",
-     "n": "AeroVironment, Inc.",
-     "ex": "Q",
-     "cap": 5.32,
-     "dv": 125.9,
-     "prevClose": 104.67,
-     "ref": 123.02,
-     "gap": 0.17531,
-     "mom": -0.17557,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.17531,
-     "headline": {
-      "title": "Cathie Wood’s ARK Invest Adds To AVAV Stake – Drone Maker Raises FY27 Outlook, Reports $2B Backlog",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-avav-stake-aerovironment-outlook-backlog/cN5jjOvR9vf",
-      "publisher": "Stocktwits",
-      "at": "2026-12-09T04:22:07+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%17,53, son 20 gün −%17,6, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 76.22,
-    "lastBarTs": "2026-12-09T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "DNTH",
-    "name": "Dianthus Therapeutics, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 15.3854,
-    "avgCost": 92.2339,
-    "costBasis": 1419.06,
-    "lastPrice": 97.325,
-    "lastPriceAt": "2026-12-09T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/DNTH/"
-    },
-    "marketValue": -1497.38,
-    "exposure": 1497.38,
-    "unrealized": -78.32,
-    "unrealizedPct": -5.52,
-    "openedAt": "2026-12-09",
-    "openedTs": "2026-12-09T09:35:00-05:00",
-    "lastAddDate": "2026-12-09",
-    "stopPrice": null,
-    "extremeSinceEntry": 92.27999877929688,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): DNTH (Dianthus Therapeutics, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%17,17, son 20 gün −%9,9, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme. Büyüklük hesabın 0,50 katı (1.419,06 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 87.6222,
-    "exitDate": "2026-12-09",
-    "rank": 3,
-    "pick": {
-     "t": "DNTH",
-     "n": "Dianthus Therapeutics, Inc.",
-     "ex": "Q",
-     "cap": 4.57,
-     "dv": 95.0,
-     "prevClose": 81.08,
-     "ref": 95.0,
-     "gap": 0.17168,
-     "mom": -0.09911,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.17168,
-     "headline": {
-      "title": "Dianthus Therapeutics stock jumps 21% on positive MMN trial data",
-      "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-stock-jumps-21-131619939.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-09T13:16:19+00:00"
-     },
-     "cat": "FDA onayı / başarılı deneme",
-     "kind": "hard",
-     "why": "Açılış boşluk +%17,17, son 20 gün −%9,9, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 74.87,
-    "lastBarTs": "2026-12-09T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -143.93,
+  "cash": 2512.99,
+  "positions": [],
+  "realizedPL": -466.83,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 71.0106,
-   "commission": 35.8,
-   "fees": 2.34,
+   "slippage": 75.3771,
+   "commission": 37.9,
+   "fees": 2.47,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 4221.87,
-  "shortValue": 4511.8,
-  "positionsValue": -289.93,
-  "totalValue": 2545.96,
-  "grossExposure": 8733.67,
-  "netExposure": -289.93,
-  "leverage": 3.43,
-  "maintenanceReq": 436.68,
-  "marginBuffer": 2109.28,
-  "regTInitialReq": 873.37,
-  "regTExcess": 1672.59,
-  "buyingPower": 16725.93,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2512.99,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2512.99,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2512.99,
+  "buyingPower": 25129.9,
   "marginEligible": true,
-  "closeoutMovePct": 24.15,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -454.04,
-  "totalPLPct": -15.13,
-  "twrPct": -15.13,
-  "asOf": "2026-12-09T15:45:43-05:00",
-  "benchmarkPrice": 721.26,
-  "benchmarkValue": 2984.73,
-  "benchmarkTwrPct": -0.51
+  "totalPL": -487.01,
+  "totalPLPct": -16.23,
+  "twrPct": -16.23,
+  "asOf": "2026-12-09T15:55:47-05:00",
+  "benchmarkPrice": 723.29,
+  "benchmarkValue": 2993.13,
+  "benchmarkTwrPct": -0.23
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -558,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 648.85,
-   "at": "2026-12-09T15:45:00-05:00",
-   "ddPct": -14.59,
+   "price": 651.21,
+   "at": "2026-12-09T15:55:00-05:00",
+   "ddPct": -14.28,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -594,7 +226,7 @@
     "2026-12-09"
    ]
   },
-  "lastRunAt": "2026-12-09T15:45:43-05:00",
+  "lastRunAt": "2026-12-09T15:55:47-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-09",
@@ -5067,6 +4699,246 @@
    "runId": "2026-12-09",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261209-07",
+   "ts": "2026-12-09T15:55:47-05:00",
+   "date": "2026-12-09",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "ATEN",
+   "name": "ATEN",
+   "kind": "Hisse",
+   "shares": 37.468,
+   "quotePrice": 37.53,
+   "quoteAt": "2026-12-09T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 37.5112,
+   "value": 1405.47,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ATEN/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ATEN",
+     "url": "https://finance.yahoo.com/quote/ATEN/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-09",
+   "by": "bot",
+   "realizedPL": -13.98,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261209-08",
+   "ts": "2026-12-09T15:55:47-05:00",
+   "date": "2026-12-09",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SAIL",
+   "name": "SAIL",
+   "kind": "Hisse",
+   "shares": 57.5163,
+   "quotePrice": 24.005,
+   "quoteAt": "2026-12-09T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 23.993,
+   "value": 1379.99,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SAIL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SAIL",
+     "url": "https://finance.yahoo.com/quote/SAIL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-09",
+   "by": "bot",
+   "realizedPL": -39.47,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261209-09",
+   "ts": "2026-12-09T15:55:47-05:00",
+   "date": "2026-12-09",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "INSW",
+   "name": "INSW",
+   "kind": "Hisse",
+   "shares": 13.6157,
+   "quotePrice": 104.395,
+   "quoteAt": "2026-12-09T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 104.3428,
+   "value": 1420.7,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/INSW/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: INSW",
+     "url": "https://finance.yahoo.com/quote/INSW/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-09",
+   "by": "bot",
+   "realizedPL": 1.25,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261209-10",
+   "ts": "2026-12-09T15:55:47-05:00",
+   "date": "2026-12-09",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "CHWY",
+   "name": "CHWY",
+   "kind": "Hisse",
+   "shares": 57.0646,
+   "quotePrice": 26.255,
+   "quoteAt": "2026-12-09T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 26.2681,
+   "value": 1498.98,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CHWY/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CHWY",
+     "url": "https://finance.yahoo.com/quote/CHWY/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-09",
+   "by": "bot",
+   "realizedPL": -80.27,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261209-11",
+   "ts": "2026-12-09T15:55:47-05:00",
+   "date": "2026-12-09",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "AVAV",
+   "name": "AVAV",
+   "kind": "Hisse",
+   "shares": 10.9567,
+   "quotePrice": 139.72,
+   "quoteAt": "2026-12-09T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 139.7899,
+   "value": 1531.64,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AVAV/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AVAV",
+     "url": "https://finance.yahoo.com/quote/AVAV/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-09",
+   "by": "bot",
+   "realizedPL": -112.93,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261209-12",
+   "ts": "2026-12-09T15:55:47-05:00",
+   "date": "2026-12-09",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "DNTH",
+   "name": "DNTH",
+   "kind": "Hisse",
+   "shares": 15.3854,
+   "quotePrice": 97.2,
+   "quoteAt": "2026-12-09T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 97.2486,
+   "value": 1496.21,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/DNTH/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: DNTH",
+     "url": "https://finance.yahoo.com/quote/DNTH/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-09",
+   "by": "bot",
+   "realizedPL": -77.5,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -5192,61 +5064,18 @@
   },
   {
    "date": "2026-12-09",
-   "at": "2026-12-09T15:45:43-05:00",
-   "totalValue": 2545.96,
-   "cash": 2835.89,
-   "positionsValue": -289.93,
-   "plPct": -15.13,
-   "twrPct": -15.13,
+   "at": "2026-12-09T15:55:47-05:00",
+   "totalValue": 2512.99,
+   "cash": 2512.99,
+   "positionsValue": 0.0,
+   "plPct": -16.23,
+   "twrPct": -16.23,
    "netDeposits": 3000.0,
-   "leverage": 3.43,
-   "benchmarkPrice": 721.26,
-   "benchmarkValue": 2984.73,
-   "qqqPrice": 648.85,
-   "holdings": [
-    {
-     "ticker": "ATEN",
-     "side": "long",
-     "value": 1416.85,
-     "u": -2.21,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SAIL",
-     "side": "long",
-     "value": 1389.59,
-     "u": -29.47,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "INSW",
-     "side": "long",
-     "value": 1415.42,
-     "u": -3.64,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CHWY",
-     "side": "short",
-     "value": -1489.96,
-     "u": -70.9,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "AVAV",
-     "side": "short",
-     "value": -1524.46,
-     "u": -105.4,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "DNTH",
-     "side": "short",
-     "value": -1497.38,
-     "u": -78.32,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 723.29,
+   "benchmarkValue": 2993.13,
+   "qqqPrice": 651.21,
+   "holdings": []
   }
  ],
  "checks": {
@@ -26335,6 +26164,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,43x, SPY −%0,43; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-09T15:50:46-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 721.62,
+    "spyChangePct": -0.38,
+    "qqqChangePct": -0.07,
+    "totalValue": 2501.36,
+    "benchmarkValue": 2986.24,
+    "leverage": 3.494,
+    "marginBuffer": 2064.38,
+    "positions": [
+     {
+      "ticker": "ATEN",
+      "side": "long",
+      "price": 37.49,
+      "dayChangePct": -6.79,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SAIL",
+      "side": "long",
+      "price": 23.99,
+      "dayChangePct": -8.4,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "INSW",
+      "side": "long",
+      "price": 104.155,
+      "dayChangePct": -5.27,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CHWY",
+      "side": "short",
+      "price": 26.3486,
+      "dayChangePct": 28.09,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AVAV",
+      "side": "short",
+      "price": 138.81,
+      "dayChangePct": 32.65,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DNTH",
+      "side": "short",
+      "price": 98.32,
+      "dayChangePct": 21.25,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,49x, SPY −%0,38; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-09T15:55:47-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 723.29,
+    "spyChangePct": -0.15,
+    "qqqChangePct": 0.23,
+    "totalValue": 2512.99,
+    "benchmarkValue": 2993.13,
+    "leverage": 0.0,
+    "marginBuffer": 2512.99,
+    "positions": [],
+    "actions": [
+     "ATEN long kapatıldı (1.405,47 $)",
+     "SAIL long kapatıldı (1.379,99 $)",
+     "INSW long kapatıldı (1.420,70 $)",
+     "CHWY short kapatıldı (1.498,98 $)",
+     "AVAV short kapatıldı (1.531,64 $)",
+     "DNTH short kapatıldı (1.496,21 $)"
+    ]
    }
   ]
  },
@@ -30317,7 +30231,7 @@
    "date": "2026-12-09",
    "at": "2026-12-09T09:35:36-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −322,90 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -30327,7 +30241,8 @@
     "LONG INSW 1.419,06 $, hedef 109,43 $ (Açılış boşluk −%6,41, son 20 gün +%14,0, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık).",
     "SHORT CHWY 1.419,06 $, hedef 23,62 $ (Açılış boşluk +%20,21, son 20 gün −%10,7, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT AVAV 1.419,06 $, hedef 123,04 $ (Açılış boşluk +%17,53, son 20 gün −%17,6, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço).",
-    "SHORT DNTH 1.419,06 $, hedef 87,62 $ (Açılış boşluk +%17,17, son 20 gün −%9,9, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme)."
+    "SHORT DNTH 1.419,06 $, hedef 87,62 $ (Açılış boşluk +%17,17, son 20 gün −%9,9, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −322,90 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -30829,8 +30744,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 38.14,
-   "shortTermRealized": -143.93
+   "commissions": 40.37,
+   "shortTermRealized": -466.83
   }
  },
  "evalHistory": [
@@ -31098,27 +31013,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 24,
-   "wins": 13,
-   "pl": -149.75,
+   "closed": 27,
+   "wins": 14,
+   "pl": -201.95,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "dayShort": {
-   "closed": 24,
+   "closed": 27,
    "wins": 14,
-   "pl": 5.82,
+   "pl": -264.88,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-09T15:45:43-05:00",
+  "asOf": "2026-12-09T15:55:47-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -31220,20 +31135,20 @@
   "daysElapsed": 9,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -15.13,
-  "spyReturnPct": -0.51,
-  "excessPct": -14.63,
+  "returnPct": -16.23,
+  "spyReturnPct": -0.23,
+  "excessPct": -16.0,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -19.21,
+  "drawdownNowPct": -20.25,
   "trades": {
-   "closed": 48,
-   "wins": 27,
-   "winRatePct": 56.2,
-   "avgWin": 40.36,
-   "avgLoss": -58.74,
-   "profitFactor": 0.88,
-   "realizedPL": -143.93
+   "closed": 54,
+   "wins": 28,
+   "winRatePct": 51.9,
+   "avgWin": 38.96,
+   "avgLoss": -59.91,
+   "profitFactor": 0.7,
+   "realizedPL": -466.83
   },
   "monthly": [
    {
@@ -31244,9 +31159,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -15.21,
-    "spyPct": -1.47,
-    "excessPct": -13.74
+    "returnPct": -16.31,
+    "spyPct": -1.2,
+    "excessPct": -15.11
    }
   ],
   "uptime": {
@@ -31262,7 +31177,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -14.63,
+    "value": -16.0,
     "unit": "pct"
    },
    {
