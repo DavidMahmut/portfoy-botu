@@ -172,10 +172,10 @@
   "totalPL": -487.01,
   "totalPLPct": -16.23,
   "twrPct": -16.23,
-  "asOf": "2026-12-09T15:55:47-05:00",
-  "benchmarkPrice": 723.29,
-  "benchmarkValue": 2993.13,
-  "benchmarkTwrPct": -0.23
+  "asOf": "2026-12-09T16:05:52-05:00",
+  "benchmarkPrice": 724.63,
+  "benchmarkValue": 2998.68,
+  "benchmarkTwrPct": -0.04
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -190,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 651.21,
+   "price": 653.81,
    "at": "2026-12-09T15:55:00-05:00",
-   "ddPct": -14.28,
+   "ddPct": -13.93,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -226,7 +226,7 @@
     "2026-12-09"
    ]
   },
-  "lastRunAt": "2026-12-09T15:55:47-05:00",
+  "lastRunAt": "2026-12-09T16:05:52-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-09",
@@ -5064,7 +5064,7 @@
   },
   {
    "date": "2026-12-09",
-   "at": "2026-12-09T15:55:47-05:00",
+   "at": "2026-12-09T16:05:52-05:00",
    "totalValue": 2512.99,
    "cash": 2512.99,
    "positionsValue": 0.0,
@@ -5072,9 +5072,9 @@
    "twrPct": -16.23,
    "netDeposits": 3000.0,
    "leverage": 0.0,
-   "benchmarkPrice": 723.29,
-   "benchmarkValue": 2993.13,
-   "qqqPrice": 651.21,
+   "benchmarkPrice": 724.63,
+   "benchmarkValue": 2998.68,
+   "qqqPrice": 653.81,
    "holdings": []
   }
  ],
@@ -26249,6 +26249,36 @@
      "AVAV short kapatıldı (1.531,64 $)",
      "DNTH short kapatıldı (1.496,21 $)"
     ]
+   },
+   {
+    "at": "2026-12-09T16:00:51-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 724.44,
+    "spyChangePct": 0.01,
+    "qqqChangePct": 0.58,
+    "totalValue": 2512.99,
+    "benchmarkValue": 2997.89,
+    "leverage": 0.0,
+    "marginBuffer": 2512.99,
+    "positions": [],
+    "actions": [],
+    "note": "Normal: SPY +%0,01; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-09T16:05:52-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 724.63,
+    "spyChangePct": 0.04,
+    "qqqChangePct": 0.63,
+    "totalValue": 2512.99,
+    "benchmarkValue": 2998.68,
+    "leverage": 0.0,
+    "marginBuffer": 2512.99,
+    "positions": [],
+    "actions": [],
+    "note": "Normal: SPY +%0,04; işlem gerekmedi."
    }
   ]
  },
@@ -31033,7 +31063,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-09T15:55:47-05:00",
+  "asOf": "2026-12-09T16:05:52-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -31136,8 +31166,8 @@
   "daysTotal": 62,
   "finished": false,
   "returnPct": -16.23,
-  "spyReturnPct": -0.23,
-  "excessPct": -16.0,
+  "spyReturnPct": -0.04,
+  "excessPct": -16.19,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
   "drawdownNowPct": -20.25,
@@ -31160,8 +31190,8 @@
    {
     "month": "2026-12",
     "returnPct": -16.31,
-    "spyPct": -1.2,
-    "excessPct": -15.11
+    "spyPct": -1.01,
+    "excessPct": -15.3
    }
   ],
   "uptime": {
@@ -31177,7 +31207,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -16.0,
+    "value": -16.19,
     "unit": "pct"
    },
    {
