@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-10T15:25:53-05:00",
+ "asOf": "2026-12-10T15:41:05-05:00",
  "sections": [
   {
    "ticker": "SARO",
    "name": "StandardAero, Inc.",
    "role": "long",
-   "dayChangePct": -3.7,
-   "unrealizedPct": 1.46,
+   "dayChangePct": -3.56,
+   "unrealizedPct": 1.6,
    "items": [
     {
      "title": "Sycamore Is Reassessing StandardAero (SARO) Amid Aerospace Headwinds",
@@ -44,8 +44,8 @@
    "ticker": "NAVN",
    "name": "Navan, Inc.",
    "role": "long",
-   "dayChangePct": -6.74,
-   "unrealizedPct": -2.6,
+   "dayChangePct": -5.81,
+   "unrealizedPct": -1.62,
    "items": [
     {
      "title": "Navan (NAVN) Stock Looks Overvalued After Its 142% Run",
@@ -96,8 +96,8 @@
    "ticker": "BMI",
    "name": "Badger Meter, Inc.",
    "role": "long",
-   "dayChangePct": -4.73,
-   "unrealizedPct": -0.65,
+   "dayChangePct": -4.97,
+   "unrealizedPct": -0.9,
    "items": [
     {
      "title": "Badger Meter shares slip after Jefferies downgrades stock on valuation",
@@ -116,34 +116,36 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc.",
    "role": "short",
-   "dayChangePct": 2.52,
-   "unrealizedPct": 3.12,
+   "dayChangePct": 3.3,
+   "unrealizedPct": 2.39,
    "items": [
+    {
+     "title": "Wall Street may be overlooking a critical AI bottleneck",
+     "summary": "Canaccord identifies two infrastructure stocks benefiting from persistent computing shortages.",
+     "publisher": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-may-overlooking-critical-201308446.html",
+     "at": "2026-12-10T15:13-05:00",
+     "tags": [
+      "AI & chips"
+     ]
+    },
+    {
+     "title": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
+     "summary": "No company announcement moved AMD on Thursday; a rival's custom-silicon quarter did, and GuruFocus still rates the shares significantly overvalued.",
+     "publisher": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-0-5-200919112.html",
+     "at": "2026-12-10T15:09-05:00",
+     "tags": [
+      "Earnings",
+      "AI & chips"
+     ]
+    },
     {
      "title": "Samsung Electronics Stocks Rise 2.47% in Seoul on Micron's 11% Buyback Rally",
      "summary": "The KOSPI opened above 5,400 and closed at 5,351.09 as foreign investors turned net sellers into the US inflation report.",
      "publisher": "GuruFocus.com",
      "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-200048239.html",
      "at": "2026-12-10T15:00-05:00",
-     "tags": [
-      "Fed & rates",
-      "Corporate"
-     ]
-    },
-    {
-     "title": "Large-cap US stocks holding gains as broader market sells off",
-     "summary": "Investing.com -- While US stocks broadly decline, large caps (market capitalization above $10 billion) are holding up, with 70 stocks in positive territory on the day. Here are the 10 biggest gainers, based on screener snapshots that may lag live prices, as of…",
-     "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html",
-     "at": "2026-12-10T14:56-05:00",
-     "tags": []
-    },
-    {
-     "title": "SK hynix Stocks Climb 3.17% After Giving Back Half of a 6.75% Intraday Surge",
-     "summary": "The DRAM maker rose as much as 6.75% on Micron's buyback rally before fading into the US inflation report, closing at 1,268,000 won.",
-     "publisher": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-3-195602044.html",
-     "at": "2026-12-10T14:56-05:00",
      "tags": [
       "Fed & rates",
       "Corporate"
@@ -166,9 +168,17 @@
    "ticker": "GKOS",
    "name": "Glaukos Corporation",
    "role": "short",
-   "dayChangePct": 2.11,
-   "unrealizedPct": 2.28,
+   "dayChangePct": 2.02,
+   "unrealizedPct": 2.36,
    "items": [
+    {
+     "title": "Large-cap US stocks holding gains as broader market sells off",
+     "summary": "Investing.com -- While US stocks broadly decline, large caps (market capitalization above $10 billion) are holding up, with 70 stocks in positive territory on the day. Here are the 10 biggest gainers, based on screener snapshots that may lag live prices, as of…",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html",
+     "at": "2026-12-10T14:56-05:00",
+     "tags": []
+    },
     {
      "title": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?",
      "summary": "LH hits a 52-week high as specialty testing growth, strategic acquisitions and strong biopharma demand fuel revenue gains and boost its 2026 outlook.",
@@ -196,14 +206,6 @@
      "publisher": "Zacks",
      "url": "https://finance.yahoo.com/healthcare/articles/waters-gains-fda-clearance-pediatric-144300436.html",
      "at": "2026-12-10T09:43-05:00",
-     "tags": []
-    },
-    {
-     "title": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
-     "summary": "BBNX launches a pivotal study of its fully closed-loop iLet system, aiming to simplify diabetes management and expand commercial opportunities.",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/healthcare/articles/beta-bionics-initiates-pivotal-study-142800495.html",
-     "at": "2026-12-09T09:28-05:00",
      "tags": []
     }
    ]
@@ -406,6 +408,16 @@
  ],
  "market": [
   {
+   "title": "Oil settles higher as tanker attacks outweigh oversupply concerns",
+   "summary": "By Arathy Somasekhar HOUSTON, Dec 10 (Reuters) - Global benchmark Brent oil prices settled marginally higher on Thursday as concerns around attacks on tankers in the Middle East largely offset worries",
+   "publisher": "Reuters",
+   "url": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html",
+   "at": "2026-12-10T15:19-05:00",
+   "tags": [
+    "Energy"
+   ]
+  },
+  {
    "title": "BC-OILS",
    "summary": "NEW YORK (AP) — Futures trading on the New York Mercantile Exchange Thursday:Open High Low Settle Chg.'s open int 1,869,398 down 13,889 HEATING OIL 42,000 gal, cents per gal Jan 27 338.",
    "publisher": "Associated Press",
@@ -518,30 +530,57 @@
    "tags": [
     "Fed & rates"
    ]
-  },
-  {
-   "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
-   "summary": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street.",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-   "at": "2026-12-10T12:52-05:00",
-   "tags": [
-    "Fed & rates",
-    "AI & chips"
-   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-10T15:25:53-05:00",
+  "asOf": "2026-12-10T15:41:05-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
   "errors": [],
   "feedCounts": {
    "Piyasa haberleri": 7,
-   "Tüm yazılar": 26
+   "Tüm yazılar": 25
   },
   "market": [
+   {
+    "title": "Regis gains as holder Bradley Radoff calls for a four-member board",
+    "url": "https://seekingalpha.com/news/4681343-regis-gains-as-holder-bradley-radoff-calls-for-a-four-member-board",
+    "at": "2026-12-10T15:34-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "QUALCOMM Incorporated (QCOM) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+    "url": "https://seekingalpha.com/article/4976864-qualcomm-incorporated-qcom-presents-at-barclays-24th-annual-global-technology-conference",
+    "at": "2026-12-10T15:28-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "QCOM",
+     "QCOM:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "CrowdStrike Holdings, Inc. (CRWD) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+    "url": "https://seekingalpha.com/article/4976856-crowdstrike-holdings-inc-crwd-presents-at-barclays-24th-annual-global-technology-conference",
+    "at": "2026-12-10T15:28-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "CRWD",
+     "CRWD:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "Wells Fargo Investment Institute lowers equity price targets across the board",
+    "url": "https://seekingalpha.com/news/4681346-wells-fargo-investment-institute-lowers-equity-price-targets-across-the-board",
+    "at": "2026-12-10T15:22-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
    {
     "title": "DLH outlines $100M in Q4 awards with revenue contribution expected in Q1–Q2 fiscal 2027",
     "url": "https://seekingalpha.com/news/4681345-dlh-outlines-100m-in-q4-awards-with-revenue-contribution-expected-in-q1-q2-fiscal-2027",
@@ -691,55 +730,9 @@
     "author": null
    },
    {
-    "title": "November CPI Doesn't Change The Fed's Math",
-    "url": "https://seekingalpha.com/article/4976860-november-cpi-doesnt-change-fed-math",
-    "at": "2026-12-10T14:52-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SPX",
-     "SP500",
-     "SPY",
-     "VOO",
-     "IVV",
-     "NDX"
-    ],
-    "author": null
-   },
-   {
-    "title": "A Hawkish Fed Meets A Peaking Economy?",
-    "url": "https://seekingalpha.com/article/4976869-hawkish-fed-meets-a-peaking-economy",
-    "at": "2026-12-10T14:50-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "DIA",
-     "DJI",
-     "IVV",
-     "IWM",
-     "NDX",
-     "QQQ"
-    ],
-    "author": null
-   },
-   {
     "title": "Lee enterprises expects low single-digit FY 2027 adjusted EBITDA growth, excluding prior-year insurance proceeds",
     "url": "https://seekingalpha.com/news/4681340-lee-enterprises-expects-low-single-digit-fy-2027-adjusted-ebitda-growth-excluding-prior-year",
     "at": "2026-12-10T14:47-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "New Era Energy & Digital tumbles 22% as one-month gains cool",
-    "url": "https://seekingalpha.com/news/4681336-new-era-energy-and-digital-tumbles-22-percent-as-one-month-gains-cool",
-    "at": "2026-12-10T14:42-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Nvidia plans to retain ownership of systems to crack down on smuggling: CEO",
-    "url": "https://seekingalpha.com/news/4681331-nvidia-plans-to-retain-ownership-of-systems-to-crack-down-on-smuggling-ceo",
-    "at": "2026-12-10T14:37-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
@@ -897,31 +890,41 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-10T15:25:53-05:00"
+  "lastGood": "2026-12-10T15:41:05-05:00"
  },
  "digest": {
   "date": "2026-12-10",
   "title": "Daily brief — Thursday, December 10, 2026",
-  "generatedAt": "2026-12-10T15:25-05:00",
+  "generatedAt": "2026-12-10T15:41-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -2.80%, Nasdaq 100 -3.01%, Dow -2.98%, Russell 2000 -2.95%. VIX 25.8; 10-yr yield 4.93% (-1 bp); WTI $81.70 (-0.38%); gold $3,724 (-2.05%). Volatility is high (VIX above 20)."
+    "text": "S&P 500 -2.57%, Nasdaq 100 -2.70%, Dow -2.82%, Russell 2000 -2.72%. VIX 26.1; 10-yr yield 4.93% (-1 bp); WTI $81.66 (-0.43%); gold $3,721 (-2.13%). Volatility is high (VIX above 20)."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $704.46) is 4.2% below its 200-day average ($735.21). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $706.15) is 4.0% below its 200-day average ($735.21). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,582.37 (+2.76% vs the previous close); cash $2,510.76; 6 positions, leverage 2.87x. Best holding today: AVGO +2.52%; weakest: NAVN -6.74%."
+    "text": "Net value $2,585.01 (+2.87% vs the previous close); cash $2,510.76; 6 positions, leverage 2.88x. Best holding today: AVGO +3.30%; weakest: NAVN -5.81%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Fed & rates (11), Analysts (10), AI & chips (9), Earnings (6)."
+    "text": "Analysts (10), AI & chips (10), Fed & rates (9), Earnings (7)."
    }
   ],
   "headlines": [
+   {
+    "title": "Oil settles higher as tanker attacks outweigh oversupply concerns",
+    "url": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html",
+    "publisher": "Reuters",
+    "at": "2026-12-10T15:19-05:00",
+    "summary": "By Arathy Somasekhar HOUSTON, Dec 10 (Reuters) - Global benchmark Brent oil prices settled marginally higher on Thursday as concerns around attacks on tankers in the Middle East largely offset worries",
+    "tags": [
+     "Energy"
+    ]
+   },
    {
     "title": "BC-OILS",
     "url": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200020883.html",
@@ -953,37 +956,26 @@
      "Fed & rates",
      "AI & chips"
     ]
-   },
-   {
-    "title": "A Government Shutdown Could Start Friday Night. Here’s What It Means for Your Stocks",
-    "url": "https://247wallst.com/investing/2026/12/10/a-government-shutdown-could-start-friday-night-heres-what-it-means-for-your-stocks/",
-    "publisher": "24/7 Wall St.",
-    "at": "2026-12-10T14:43-05:00",
-    "summary": "Congress has two spending plans, zero laws, and a Friday midnight deadline tangled up with Iran war funding and foreign aid threats.",
-    "tags": [
-     "Policy & politics",
-     "Corporate"
-    ]
    }
   ],
   "movers": [
    {
     "ticker": "NAVN",
-    "changePct": -6.74,
+    "changePct": -5.81,
     "title": "Navan (NAVN) Stock Looks Overvalued After Its 142% Run",
     "url": "https://finance.yahoo.com/markets/stocks/articles/navan-navn-stock-looks-overvalued-190740970.html",
     "publisher": "Simply Wall St."
    },
    {
     "ticker": "BMI",
-    "changePct": -4.73,
+    "changePct": -4.97,
     "title": "Badger Meter shares slip after Jefferies downgrades stock on valuation",
     "url": "https://finance.yahoo.com/markets/stocks/articles/badger-meter-shares-slip-jefferies-165153845.html",
     "publisher": "Investing.com"
    },
    {
     "ticker": "SARO",
-    "changePct": -3.7,
+    "changePct": -3.56,
     "title": "Sycamore Is Reassessing StandardAero (SARO) Amid Aerospace Headwinds",
     "url": "https://finance.yahoo.com/markets/stocks/articles/sycamore-reassessing-standardaero-saro-amid-153616003.html",
     "publisher": "Insider Monkey"
