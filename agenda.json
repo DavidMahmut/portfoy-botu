@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T17:11-05:00",
+ "asOf": "2026-12-10T17:41-05:00",
  "week": {
   "start": "2026-12-07",
   "end": "2026-12-11",
@@ -200,11 +200,11 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 105.679,
+   "price": 105.666,
    "prev": 104.65,
    "date": "2026-12-10",
-   "d1": 0.98,
-   "w1": 0.61,
+   "d1": 0.97,
+   "w1": 0.6,
    "chgUnit": "%",
    "spark": [
     103.9,
@@ -221,7 +221,7 @@
     104.64,
     104.74,
     104.65,
-    105.679
+    105.666
    ]
   },
   {
@@ -324,7 +324,7 @@
    "unit": "$",
    "dec": 0,
    "why": "Güvenli liman: korku ve faiz indirimi beklentisiyle yükselir.",
-   "price": 3705.3,
+   "price": 3705.3999,
    "prev": 3801.8,
    "date": "2026-12-10",
    "d1": -2.54,
@@ -345,7 +345,7 @@
     3784.8,
     3797.1001,
     3801.8,
-    3705.3
+    3705.3999
    ]
   },
   {
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 47346.6211,
+   "price": 47221.1602,
    "prev": 50420.1289,
    "date": "2026-12-10",
-   "d1": -6.1,
-   "w1": 10.06,
+   "d1": -6.34,
+   "w1": 9.77,
    "chgUnit": "%",
    "spark": [
     60494.7109,
@@ -407,7 +407,7 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    47346.6211
+    47221.1602
    ]
   },
   {
@@ -417,11 +417,11 @@
    "unit": "",
    "dec": 4,
    "why": "Doların avroya karşı değeri.",
-   "price": 1.0768,
+   "price": 1.0769,
    "prev": 1.0866,
    "date": "2026-12-10",
-   "d1": -0.9,
-   "w1": -0.7,
+   "d1": -0.89,
+   "w1": -0.69,
    "chgUnit": "%",
    "spark": [
     1.097,
@@ -438,7 +438,7 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0768
+    1.0769
    ]
   },
   {
@@ -448,7 +448,7 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.1378,
+   "price": 51.1383,
    "prev": 51.0648,
    "date": "2026-12-10",
    "d1": 0.14,
@@ -469,11 +469,11 @@
     50.9794,
     51.0186,
     51.0648,
-    51.1378
+    51.1383
    ]
   }
  ],
- "marketsAt": "2026-12-10T17:11-05:00",
+ "marketsAt": "2026-12-10T17:41-05:00",
  "econ": [
   {
    "at": "2026-12-07T10:00-05:00",
@@ -678,35 +678,6 @@
   {
    "at": "2026-12-10T08:30-05:00",
    "day": "2026-12-10",
-   "name": "Initial Jobless Clm",
-   "tr": "Haftalık işsizlik başvuruları",
-   "imp": 2,
-   "period": null,
-   "actual": 193.0,
-   "expected": null,
-   "last": 181.0,
-   "unit": "",
-   "why": "İş piyasasının en güncel göstergesi; her perşembe 08:30.",
-   "more": [
-    {
-     "name": "Cont Jobless Clm",
-     "actual": 1.66,
-     "expected": null,
-     "last": 1.73,
-     "unit": ""
-    },
-    {
-     "name": "Jobless Clm 4Wk Avg",
-     "actual": 191.75,
-     "expected": null,
-     "last": 194.0,
-     "unit": ""
-    }
-   ]
-  },
-  {
-   "at": "2026-12-10T08:30-05:00",
-   "day": "2026-12-10",
    "name": "Real Weekly Earnings MM",
    "tr": null,
    "imp": 0,
@@ -889,7 +860,7 @@
    "more": []
   }
  ],
- "econAt": "2026-12-10T17:11-05:00",
+ "econAt": "2026-12-10T17:41-05:00",
  "earnings": [
   {
    "t": "SNPS",
@@ -897,7 +868,7 @@
    "capB": 84.3,
    "day": "2026-12-08",
    "when": null,
-   "event": NaN,
+   "event": null,
    "epsEst": 4.13,
    "epsActual": 4.42,
    "surprisePct": 6.96
@@ -908,7 +879,7 @@
    "capB": 50.4,
    "day": "2026-12-08",
    "when": null,
-   "event": NaN,
+   "event": null,
    "epsEst": 35.14,
    "epsActual": 37.51,
    "surprisePct": 6.74
@@ -919,7 +890,7 @@
    "capB": 32.1,
    "day": "2026-12-08",
    "when": null,
-   "event": NaN,
+   "event": null,
    "epsEst": 1.27,
    "epsActual": 1.42,
    "surprisePct": 12.21
@@ -930,7 +901,7 @@
    "capB": 27.3,
    "day": "2026-12-08",
    "when": null,
-   "event": NaN,
+   "event": null,
    "epsEst": 5.73,
    "epsActual": 5.95,
    "surprisePct": 3.79
@@ -941,7 +912,7 @@
    "capB": 1540.3,
    "day": "2026-12-09",
    "when": null,
-   "event": NaN,
+   "event": null,
    "epsEst": 3.83,
    "epsActual": 3.91,
    "surprisePct": 2.14
@@ -952,21 +923,10 @@
    "capB": 79.4,
    "day": "2026-12-09",
    "when": null,
-   "event": NaN,
+   "event": null,
    "epsEst": 6.33,
    "epsActual": 6.38,
    "surprisePct": 0.81
-  },
-  {
-   "t": "COST",
-   "name": "Costco Wholesale Corporation",
-   "capB": 472.5,
-   "day": "2026-12-10",
-   "when": "kapanıştan sonra",
-   "event": "Q1 2027 Earnings Announcement",
-   "epsEst": 4.94,
-   "epsActual": null,
-   "surprisePct": null
   },
   {
    "t": "CIEN",
@@ -974,13 +934,13 @@
    "capB": 33.1,
    "day": "2026-12-10",
    "when": null,
-   "event": NaN,
+   "event": null,
    "epsEst": 2.08,
    "epsActual": 1.89,
    "surprisePct": -8.99
   }
  ],
- "earningsAt": "2026-12-10T17:11-05:00",
+ "earningsAt": "2026-12-10T17:41-05:00",
  "ipos": [
   {
    "t": "SMDS",
@@ -1087,7 +1047,7 @@
    "sizeM": null
   }
  ],
- "iposAt": "2026-12-10T17:11-05:00",
+ "iposAt": "2026-12-10T17:41-05:00",
  "special": [],
  "errors": [],
  "source": {
