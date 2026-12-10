@@ -139,396 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2510.76,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "SARO",
-    "name": "StandardAero, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 44.6926,
-    "avgCost": 28.1141,
-    "costBasis": 1256.49,
-    "lastPrice": 28.495,
-    "lastPriceAt": "2026-12-10T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SARO/"
-    },
-    "marketValue": 1273.52,
-    "exposure": 1273.52,
-    "unrealized": 17.03,
-    "unrealizedPct": 1.36,
-    "openedAt": "2026-12-10",
-    "openedTs": "2026-12-10T09:35:00-05:00",
-    "lastAddDate": "2026-12-10",
-    "stopPrice": null,
-    "extremeSinceEntry": 28.100000381469727,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): SARO (StandardAero, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,00, son 20 gün +%3,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.256,49 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 29.5198,
-    "exitDate": "2026-12-10",
-    "rank": 1,
-    "pick": {
-     "t": "SARO",
-     "n": "StandardAero, Inc.",
-     "ex": "N",
-     "cap": 9.72,
-     "dv": 111.5,
-     "prevClose": 29.61,
-     "ref": 28.13,
-     "gap": -0.04998,
-     "mom": 0.03931,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.04998,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%5,00, son 20 gün +%3,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.68,
-    "lastBarTs": "2026-12-10T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "NAVN",
-    "name": "Navan, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 38.7792,
-    "avgCost": 32.4012,
-    "costBasis": 1256.49,
-    "lastPrice": 31.91,
-    "lastPriceAt": "2026-12-10T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/NAVN/"
-    },
-    "marketValue": 1237.44,
-    "exposure": 1237.44,
-    "unrealized": -19.05,
-    "unrealizedPct": -1.52,
-    "openedAt": "2026-12-10",
-    "openedTs": "2026-12-10T09:35:00-05:00",
-    "lastAddDate": "2026-12-10",
-    "stopPrice": null,
-    "extremeSinceEntry": 32.3849983215332,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): NAVN (Navan, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,90, son 20 gün +%37,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.256,49 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 34.0213,
-    "exitDate": "2026-12-10",
-    "rank": 2,
-    "pick": {
-     "t": "NAVN",
-     "n": "Navan, Inc.",
-     "ex": "Q",
-     "cap": 8.3,
-     "dv": 77.1,
-     "prevClose": 33.82,
-     "ref": 32.5,
-     "gap": -0.03903,
-     "mom": 0.37034,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03903,
-     "headline": {
-      "title": "Navan (NAVN) On Strong Results And Raised Outlook Looks Fully Valued",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/navan-navn-strong-results-raised-131311299.html",
-      "publisher": "Simply Wall St.",
-      "at": "2026-12-10T13:13:11+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%3,90, son 20 gün +%37,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.87,
-    "lastBarTs": "2026-12-10T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "BMI",
-    "name": "Badger Meter, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 7.9932,
-    "avgCost": 157.1936,
-    "costBasis": 1256.48,
-    "lastPrice": 155.85,
-    "lastPriceAt": "2026-12-10T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/BMI/"
-    },
-    "marketValue": 1245.74,
-    "exposure": 1245.74,
-    "unrealized": -10.74,
-    "unrealizedPct": -0.85,
-    "openedAt": "2026-12-10",
-    "openedTs": "2026-12-10T09:35:00-05:00",
-    "lastAddDate": "2026-12-10",
-    "stopPrice": null,
-    "extremeSinceEntry": 157.11500549316406,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): BMI (Badger Meter, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,53, son 20 gün +%4,2, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.256,49 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 165.0533,
-    "exitDate": "2026-12-10",
-    "rank": 3,
-    "pick": {
-     "t": "BMI",
-     "n": "Badger Meter, Inc.",
-     "ex": "N",
-     "cap": 4.75,
-     "dv": 56.7,
-     "prevClose": 164.19,
-     "ref": 158.401,
-     "gap": -0.03526,
-     "mom": 0.04195,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03526,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,53, son 20 gün +%4,2, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.29,
-    "lastBarTs": "2026-12-10T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 3.753,
-    "avgCost": 334.7974,
-    "costBasis": 1256.49,
-    "lastPrice": 326.96,
-    "lastPriceAt": "2026-12-10T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AVGO/"
-    },
-    "marketValue": -1227.08,
-    "exposure": 1227.08,
-    "unrealized": 29.41,
-    "unrealizedPct": 2.34,
-    "openedAt": "2026-12-10",
-    "openedTs": "2026-12-10T09:35:00-05:00",
-    "lastAddDate": "2026-12-10",
-    "stopPrice": null,
-    "extremeSinceEntry": 334.96490478515625,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): AVGO (Broadcom Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,48, son 20 gün −%4,7, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.256,49 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 318.0575,
-    "exitDate": "2026-12-10",
-    "rank": 1,
-    "pick": {
-     "t": "AVGO",
-     "n": "Broadcom Inc.",
-     "ex": "Q",
-     "cap": 1510.23,
-     "dv": 9815.0,
-     "prevClose": 316.41,
-     "ref": 330.59,
-     "gap": 0.04482,
-     "mom": -0.0469,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.04482,
-     "headline": {
-      "title": "Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles",
-      "url": "https://www.proactiveinvestors.com/companies/news/1103325/broadcom-beats-forecasts-and-lifts-ai-outlook-as-revenue-nearly-doubles-1103325.html",
-      "publisher": "Proactive",
-      "at": "2026-12-10T13:26:00+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%4,48, son 20 gün −%4,7, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.35,
-    "lastBarTs": "2026-12-10T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "GKOS",
-    "name": "Glaukos Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 4.793,
-    "avgCost": 262.1489,
-    "costBasis": 1256.48,
-    "lastPrice": 255.4,
-    "lastPriceAt": "2026-12-10T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/GKOS/"
-    },
-    "marketValue": -1224.13,
-    "exposure": 1224.13,
-    "unrealized": 32.35,
-    "unrealizedPct": 2.57,
-    "openedAt": "2026-12-10",
-    "openedTs": "2026-12-10T09:35:00-05:00",
-    "lastAddDate": "2026-12-10",
-    "stopPrice": null,
-    "extremeSinceEntry": 262.2799987792969,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): GKOS (Glaukos Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,27, son 20 gün +%6,2, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.256,49 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 249.0415,
-    "exitDate": "2026-12-10",
-    "rank": 2,
-    "pick": {
-     "t": "GKOS",
-     "n": "Glaukos Corporation",
-     "ex": "N",
-     "cap": 14.85,
-     "dv": 211.7,
-     "prevClose": 250.84,
-     "ref": 261.55,
-     "gap": 0.0427,
-     "mom": 0.06203,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.0427,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%4,27, son 20 gün +%6,2, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.21,
-    "lastBarTs": "2026-12-10T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "FIVE",
-    "name": "Five Below, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 6.368,
-    "avgCost": 197.3113,
-    "costBasis": 1256.48,
-    "lastPrice": 193.06,
-    "lastPriceAt": "2026-12-10T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/FIVE/"
-    },
-    "marketValue": -1229.41,
-    "exposure": 1229.41,
-    "unrealized": 27.07,
-    "unrealizedPct": 2.15,
-    "openedAt": "2026-12-10",
-    "openedTs": "2026-12-10T09:35:00-05:00",
-    "lastAddDate": "2026-12-10",
-    "stopPrice": null,
-    "extremeSinceEntry": 197.41000366210938,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): FIVE (Five Below, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,24, son 20 gün −%22,4, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.256,49 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 187.4457,
-    "exitDate": "2026-12-10",
-    "rank": 3,
-    "pick": {
-     "t": "FIVE",
-     "n": "Five Below, Inc.",
-     "ex": "Q",
-     "cap": 10.49,
-     "dv": 250.4,
-     "prevClose": 196.62,
-     "ref": 203.0,
-     "gap": 0.03245,
-     "mom": -0.22441,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.03245,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%3,24, son 20 gün −%22,4, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.47,
-    "lastBarTs": "2026-12-10T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -466.83,
+  "cash": 2585.9,
+  "positions": [],
+  "realizedPL": -391.7,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 79.1492,
-   "commission": 40.0,
-   "fees": 2.59,
+   "slippage": 82.8472,
+   "commission": 42.1,
+   "fees": 2.71,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3756.7,
-  "shortValue": 3680.62,
-  "positionsValue": 76.08,
-  "totalValue": 2586.84,
-  "grossExposure": 7437.32,
-  "netExposure": 76.08,
-  "leverage": 2.875,
-  "maintenanceReq": 371.87,
-  "marginBuffer": 2214.97,
-  "regTInitialReq": 743.73,
-  "regTExcess": 1843.11,
-  "buyingPower": 18431.08,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2585.9,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2585.9,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2585.9,
+  "buyingPower": 25859.0,
   "marginEligible": true,
-  "closeoutMovePct": 29.78,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -413.16,
-  "totalPLPct": -13.77,
-  "twrPct": -13.77,
-  "asOf": "2026-12-10T15:45:43-05:00",
-  "benchmarkPrice": 705.76,
-  "benchmarkValue": 2920.59,
-  "benchmarkTwrPct": -2.65
+  "totalPL": -414.1,
+  "totalPLPct": -13.8,
+  "twrPct": -13.8,
+  "asOf": "2026-12-10T15:55:47-05:00",
+  "benchmarkPrice": 704.46,
+  "benchmarkValue": 2915.21,
+  "benchmarkTwrPct": -2.83
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -543,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 635.38,
-   "at": "2026-12-10T15:45:00-05:00",
-   "ddPct": -16.36,
+   "price": 633.53,
+   "at": "2026-12-10T15:55:00-05:00",
+   "ddPct": -16.6,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -580,7 +227,7 @@
     "2026-12-10"
    ]
   },
-  "lastRunAt": "2026-12-10T15:45:43-05:00",
+  "lastRunAt": "2026-12-10T15:55:47-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-10",
@@ -5495,6 +5142,246 @@
    "runId": "2026-12-10",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261210-07",
+   "ts": "2026-12-10T15:55:47-05:00",
+   "date": "2026-12-10",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SARO",
+   "name": "SARO",
+   "kind": "Hisse",
+   "shares": 44.6926,
+   "quotePrice": 28.495,
+   "quoteAt": "2026-12-10T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 28.4808,
+   "value": 1272.88,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SARO/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SARO",
+     "url": "https://finance.yahoo.com/quote/SARO/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-10",
+   "by": "bot",
+   "realizedPL": 16.0,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261210-08",
+   "ts": "2026-12-10T15:55:47-05:00",
+   "date": "2026-12-10",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "NAVN",
+   "name": "NAVN",
+   "kind": "Hisse",
+   "shares": 38.7792,
+   "quotePrice": 31.63,
+   "quoteAt": "2026-12-10T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 31.6142,
+   "value": 1225.97,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/NAVN/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NAVN",
+     "url": "https://finance.yahoo.com/quote/NAVN/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-10",
+   "by": "bot",
+   "realizedPL": -30.91,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261210-09",
+   "ts": "2026-12-10T15:55:47-05:00",
+   "date": "2026-12-10",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "BMI",
+   "name": "BMI",
+   "kind": "Hisse",
+   "shares": 7.9932,
+   "quotePrice": 155.19,
+   "quoteAt": "2026-12-10T15:50:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 155.1124,
+   "value": 1239.84,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:50 ET)",
+    "url": "https://finance.yahoo.com/quote/BMI/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: BMI",
+     "url": "https://finance.yahoo.com/quote/BMI/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-10",
+   "by": "bot",
+   "realizedPL": -17.03,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261210-10",
+   "ts": "2026-12-10T15:55:47-05:00",
+   "date": "2026-12-10",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "kind": "Hisse",
+   "shares": 3.753,
+   "quotePrice": 324.56,
+   "quoteAt": "2026-12-10T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 324.7223,
+   "value": 1218.68,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AVGO/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AVGO",
+     "url": "https://finance.yahoo.com/quote/AVGO/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-10",
+   "by": "bot",
+   "realizedPL": 37.46,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261210-11",
+   "ts": "2026-12-10T15:55:47-05:00",
+   "date": "2026-12-10",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "GKOS",
+   "name": "GKOS",
+   "kind": "Hisse",
+   "shares": 4.793,
+   "quotePrice": 254.135,
+   "quoteAt": "2026-12-10T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 254.2621,
+   "value": 1218.68,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/GKOS/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: GKOS",
+     "url": "https://finance.yahoo.com/quote/GKOS/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-10",
+   "by": "bot",
+   "realizedPL": 37.45,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261210-12",
+   "ts": "2026-12-10T15:55:47-05:00",
+   "date": "2026-12-10",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "FIVE",
+   "name": "FIVE",
+   "kind": "Hisse",
+   "shares": 6.368,
+   "quotePrice": 192.11,
+   "quoteAt": "2026-12-10T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 192.2061,
+   "value": 1223.97,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/FIVE/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: FIVE",
+     "url": "https://finance.yahoo.com/quote/FIVE/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-10",
+   "by": "bot",
+   "realizedPL": 32.16,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -5635,61 +5522,18 @@
   },
   {
    "date": "2026-12-10",
-   "at": "2026-12-10T15:45:43-05:00",
-   "totalValue": 2586.84,
-   "cash": 2510.76,
-   "positionsValue": 76.08,
-   "plPct": -13.77,
-   "twrPct": -13.77,
+   "at": "2026-12-10T15:55:47-05:00",
+   "totalValue": 2585.9,
+   "cash": 2585.9,
+   "positionsValue": 0.0,
+   "plPct": -13.8,
+   "twrPct": -13.8,
    "netDeposits": 3000.0,
-   "leverage": 2.875,
-   "benchmarkPrice": 705.76,
-   "benchmarkValue": 2920.59,
-   "qqqPrice": 635.38,
-   "holdings": [
-    {
-     "ticker": "SARO",
-     "side": "long",
-     "value": 1273.52,
-     "u": 17.03,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "NAVN",
-     "side": "long",
-     "value": 1237.44,
-     "u": -19.05,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "BMI",
-     "side": "long",
-     "value": 1245.74,
-     "u": -10.74,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "AVGO",
-     "side": "short",
-     "value": -1227.08,
-     "u": 29.41,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "GKOS",
-     "side": "short",
-     "value": -1224.13,
-     "u": 32.35,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "FIVE",
-     "side": "short",
-     "value": -1229.41,
-     "u": 27.07,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 704.46,
+   "benchmarkValue": 2915.21,
+   "qqqPrice": 633.53,
+   "holdings": []
   }
  ],
  "checks": {
@@ -26842,6 +26686,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,88x, SPY −%2,62; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-10T15:50:46-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 705.08,
+    "spyChangePct": -2.71,
+    "qqqChangePct": -2.84,
+    "totalValue": 2586.34,
+    "benchmarkValue": 2917.77,
+    "leverage": 2.873,
+    "marginBuffer": 2214.8,
+    "positions": [
+     {
+      "ticker": "SARO",
+      "side": "long",
+      "price": 28.425,
+      "dayChangePct": -4.03,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NAVN",
+      "side": "long",
+      "price": 31.94,
+      "dayChangePct": -5.61,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BMI",
+      "side": "long",
+      "price": 155.66,
+      "dayChangePct": -5.04,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AVGO",
+      "side": "short",
+      "price": 326.715,
+      "dayChangePct": 3.27,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GKOS",
+      "side": "short",
+      "price": 255.96,
+      "dayChangePct": 2.02,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "FIVE",
+      "side": "short",
+      "price": 192.315,
+      "dayChangePct": -2.15,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,87x, SPY −%2,71; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-10T15:55:47-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 704.46,
+    "spyChangePct": -2.8,
+    "qqqChangePct": -3.08,
+    "totalValue": 2585.9,
+    "benchmarkValue": 2915.21,
+    "leverage": 0.0,
+    "marginBuffer": 2585.9,
+    "positions": [],
+    "actions": [
+     "SARO long kapatıldı (1.272,88 $)",
+     "NAVN long kapatıldı (1.225,97 $)",
+     "BMI long kapatıldı (1.239,84 $)",
+     "AVGO short kapatıldı (1.218,68 $)",
+     "GKOS short kapatıldı (1.218,68 $)",
+     "FIVE short kapatıldı (1.223,97 $)"
+    ]
    }
   ]
  },
@@ -31328,7 +31257,7 @@
    "date": "2026-12-10",
    "at": "2026-12-10T09:35:43-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 75,13 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -31338,7 +31267,8 @@
     "LONG BMI 1.256,49 $, hedef 165,05 $ (Açılış boşluk −%3,53, son 20 gün +%4,2, 200 günlük ortalamanın üstünde).",
     "SHORT AVGO 1.256,49 $, hedef 318,06 $ (Açılış boşluk +%4,48, son 20 gün −%4,7, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT GKOS 1.256,49 $, hedef 249,04 $ (Açılış boşluk +%4,27, son 20 gün +%6,2, 200 günlük ortalamanın üstünde).",
-    "SHORT FIVE 1.256,49 $, hedef 187,45 $ (Açılış boşluk +%3,24, son 20 gün −%22,4, 200 günlük ortalamanın altında)."
+    "SHORT FIVE 1.256,49 $, hedef 187,45 $ (Açılış boşluk +%3,24, son 20 gün −%22,4, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu 75,13 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -31815,8 +31745,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 42.59,
-   "shortTermRealized": -466.83
+   "commissions": 44.81,
+   "shortTermRealized": -391.7
   }
  },
  "evalHistory": [
@@ -32084,27 +32014,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 27,
-   "wins": 14,
-   "pl": -201.95,
+   "closed": 30,
+   "wins": 15,
+   "pl": -233.89,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "dayShort": {
-   "closed": 27,
-   "wins": 14,
-   "pl": -264.88,
+   "closed": 30,
+   "wins": 17,
+   "pl": -157.81,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-10T15:45:43-05:00",
+  "asOf": "2026-12-10T15:55:47-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -32206,20 +32136,20 @@
   "daysElapsed": 10,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -13.77,
-  "spyReturnPct": -2.65,
-  "excessPct": -11.12,
+  "returnPct": -13.8,
+  "spyReturnPct": -2.83,
+  "excessPct": -10.98,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -17.91,
+  "drawdownNowPct": -17.94,
   "trades": {
-   "closed": 54,
-   "wins": 28,
-   "winRatePct": 51.9,
-   "avgWin": 38.96,
-   "avgLoss": -59.91,
-   "profitFactor": 0.7,
-   "realizedPL": -466.83
+   "closed": 60,
+   "wins": 32,
+   "winRatePct": 53.3,
+   "avgWin": 37.94,
+   "avgLoss": -57.34,
+   "profitFactor": 0.76,
+   "realizedPL": -391.7
   },
   "monthly": [
    {
@@ -32230,9 +32160,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -13.86,
-    "spyPct": -3.59,
-    "excessPct": -10.27
+    "returnPct": -13.89,
+    "spyPct": -3.77,
+    "excessPct": -10.12
    }
   ],
   "uptime": {
@@ -32248,7 +32178,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -11.12,
+    "value": -10.98,
     "unit": "pct"
    },
    {
