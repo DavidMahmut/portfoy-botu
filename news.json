@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-11T12:08:48-05:00",
+ "asOf": "2026-12-11T12:38:57-05:00",
  "sections": [
   {
    "ticker": "GME",
    "name": "GameStop Corporation",
    "role": "long",
-   "dayChangePct": -12.6,
-   "unrealizedPct": 0.38,
+   "dayChangePct": -13.67,
+   "unrealizedPct": -0.85,
    "items": [
     {
      "title": "GameStop stock drops on new fundraising effort. Investors don't seem to love the idea.",
@@ -51,8 +51,8 @@
    "ticker": "APA",
    "name": "APA Corporation",
    "role": "long",
-   "dayChangePct": -6.54,
-   "unrealizedPct": 1.29,
+   "dayChangePct": -6.31,
+   "unrealizedPct": 1.54,
    "items": [
     {
      "title": "Best Momentum Stocks to Buy for December 11th",
@@ -92,8 +92,8 @@
    "ticker": "PBF",
    "name": "PBF Energy Inc.",
    "role": "long",
-   "dayChangePct": -5.36,
-   "unrealizedPct": -1.71,
+   "dayChangePct": -4.58,
+   "unrealizedPct": -0.9,
    "items": [
     {
      "title": "How Is Delek's Balance Sheet Transformation Aiding Growth?",
@@ -109,8 +109,8 @@
    "ticker": "CORT",
    "name": "Corcept Therapeutics Incorporated",
    "role": "short",
-   "dayChangePct": 7.91,
-   "unrealizedPct": 2.38,
+   "dayChangePct": 7.34,
+   "unrealizedPct": 2.89,
    "items": [
     {
      "title": "Corcept Rises as FDA Extension for Key Drug Brings Relief to Stock’s 3-Month Swoon",
@@ -150,8 +150,8 @@
    "ticker": "DUOL",
    "name": "Duolingo, Inc.",
    "role": "short",
-   "dayChangePct": 7.12,
-   "unrealizedPct": -1.5,
+   "dayChangePct": 6.71,
+   "unrealizedPct": -1.11,
    "items": [
     {
      "title": "JPMorgan Turns Bullish on 3 Popular Tech Stocks for 2027",
@@ -199,8 +199,8 @@
    "ticker": "AAL",
    "name": "American Airlines Group, Inc.",
    "role": "short",
-   "dayChangePct": 10.03,
-   "unrealizedPct": -3.32,
+   "dayChangePct": 9.48,
+   "unrealizedPct": -2.8,
    "items": [
     {
      "title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip",
@@ -401,6 +401,70 @@
  ],
  "market": [
   {
+   "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027",
+   "summary": "Two economic developments could change the Fed's next move.",
+   "publisher": "GuruFocus.com",
+   "url": "https://finance.yahoo.com/economy/policy/articles/vanguard-drops-surprising-fed-rate-172800481.html",
+   "at": "2026-12-11T12:28-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
+  },
+  {
+   "title": "Wall St bounces back as oil price slump powers AI recovery",
+   "summary": "By Anjana Jayakrishnan Nair and Purvi Agarwal Dec 11 (Reuters) - Wall Street's main indexes recovered on Friday, as investors cheered a drop in oil prices that boosted risk appetite a day after a",
+   "publisher": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+   "at": "2026-12-11T12:28-05:00",
+   "tags": [
+    "Energy",
+    "AI & chips"
+   ]
+  },
+  {
+   "title": "4 Dividend Stocks Warren Buffett Picked That Profit From Your Everyday Routine",
+   "summary": "One of these Berkshire holdings cut its payout by nearly 40% and has not raised it since. Another slashed its dividend to a penny and is now rebuilding. Which pantry and oil patch picks can income investors actually trust?",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/11/4-dividend-stocks-warren-buffett-picked-that-profit-from-your-everyday-routine/",
+   "at": "2026-12-11T12:25-05:00",
+   "tags": [
+    "Earnings",
+    "Energy"
+   ]
+  },
+  {
+   "title": "Chevron (CVX) Takes A Stake In Iraq’s West Qurna 2 Oilfield",
+   "summary": "Chevron (NYSE:CVX) has agreed to acquire Lukoil's stake in Iraq's West Qurna 2 oilfield after Lukoil's exit under US sanctions. The deal gives Chevron exposure to one of Iraq's largest producing fields in a region that remains geopolitically important for glob…",
+   "publisher": "Simply Wall St.",
+   "url": "https://finance.yahoo.com/energy/articles/chevron-cvx-takes-stake-iraq-171637999.html",
+   "at": "2026-12-11T12:16-05:00",
+   "tags": [
+    "Policy & politics",
+    "Corporate"
+   ]
+  },
+  {
+   "title": "The Nasdaq’s 2026 Gain Is Almost Gone After a 3% Plunge",
+   "summary": "A stalled West Virginia data center, hot inflation, and a surprise Fed hike have rattled the AI trade. Two specific price levels could show whether this selloff is contained or about to spread.",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/",
+   "at": "2026-12-11T12:13-05:00",
+   "tags": [
+    "Fed & rates",
+    "AI & chips"
+   ]
+  },
+  {
+   "title": "Stock Market Today: Nasdaq Jumps After Sell-Off; Broadcom, Shopify, Meta Lead Nasdaq-100 (Live Coverage)",
+   "summary": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
+   "publisher": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/?src=A00220&yptr=yahoo",
+   "at": "2026-12-11T12:03-05:00",
+   "tags": [
+    "Energy"
+   ]
+  },
+  {
    "title": "What’s Moving Markets Today?",
    "summary": "Major U.S. indexes are stabilizing after a broad selloff yesterday, triggered by investor worries that further Federal Reserve rate hikes could choke economic growth and pose fresh financing roadblocks for the AI buildout.",
    "publisher": "The Wall Street Journal",
@@ -412,26 +476,6 @@
    ]
   },
   {
-   "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
-   "summary": "By Ann Saphir Dec 11 (Reuters) - Chicago Federal Reserve President Austan Goolsbee said on Friday that a \"borderline disturbing\" rise in services prices and signs that inflation is not cooling and may",
-   "publisher": "Reuters",
-   "url": "https://ca.finance.yahoo.com/news/fed-may-more-aggressive-inflation-170135367.html",
-   "at": "2026-12-11T12:01-05:00",
-   "tags": [
-    "Fed & rates"
-   ]
-  },
-  {
-   "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
-   "summary": "Goolsbee said progress in bringing down inflation has stalled, and that inflation is \"borderline disturbing\" in services.",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html",
-   "at": "2026-12-11T11:52-05:00",
-   "tags": [
-    "Fed & rates"
-   ]
-  },
-  {
    "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors This Morning",
    "summary": "A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m. Fed announcement could decide whether the panic fades or deepens. Four forces are pulling the strings.",
    "publisher": "24/7 Wall St.",
@@ -440,27 +484,6 @@
    "tags": [
     "Fed & rates",
     "AI & chips"
-   ]
-  },
-  {
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus Heading Into Noon Trading",
-   "summary": "Stocks are clawing back after a brutal 3% selloff, but a stalled data center project and a looming Fed announcement keep the mood fragile. One mega-cap name is sliding with no explanation, and lenders are getting nervous about the AI boom.",
-   "publisher": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/",
-   "at": "2026-12-11T11:48-05:00",
-   "tags": [
-    "Fed & rates",
-    "AI & chips"
-   ]
-  },
-  {
-   "title": "European Stocks Close Lower in Friday Trading; UK GDP Stagnates Again; Oil Prices Tumble",
-   "summary": "European stock markets closed out the week lower in Friday trading, as the UK economy stagnated agai",
-   "publisher": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-lower-friday-164826352.html",
-   "at": "2026-12-11T11:48-05:00",
-   "tags": [
-    "Energy"
    ]
   },
   {
@@ -503,45 +526,190 @@
     "Fed & rates",
     "Policy & politics"
    ]
-  },
-  {
-   "title": "The S&P 500 Fell 2.9% The Day After A Fed Hike. Here's What Followed The Last 22 Drops Like It",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "publisher": "Trefis",
-   "url": "https://www.trefis.com/stock/spy/articles/633824/the-s-p-500-fell-2-9-the-day-after-a-fed-hike-here-s-what-followed-the-last-22-drops-like/2026-12-11",
-   "at": "2026-12-11T09:03-05:00",
-   "tags": [
-    "Fed & rates"
-   ]
-  },
-  {
-   "title": "Fed, inflation uncertainties persist after brutal sell-off",
-   "summary": "US stock futures (ES=F, NQ=F, YM=F) remain unsteady Friday morning after yesterday's broader market sell-off. The 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian outline the wave of uncertainty written in various economic data that investors are dige…",
-   "publisher": "Yahoo Finance Video",
-   "url": "https://finance.yahoo.com/video/fed-inflation-uncertainties-persist-after-brutal-sell-off-135423344.html",
-   "at": "2026-12-11T08:54-05:00",
-   "tags": [
-    "Fed & rates"
-   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-11T12:08:48-05:00",
+  "asOf": "2026-12-11T12:38:57-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
   "errors": [],
   "feedCounts": {
    "Piyasa haberleri": 7,
-   "Tüm yazılar": 28
+   "Tüm yazılar": 27
   },
   "market": [
    {
-    "title": "VSE advances 10%, recovering previous session's losses",
-    "url": "https://seekingalpha.com/news/4681695-vse-advances-10-recovering-previous-sessions-losses",
-    "at": "2026-12-11T12:02-05:00",
+    "title": "Nike Earnings Preview: Loses Wide Moat Rank; Still Looking For Sustainable Revenue Growth",
+    "url": "https://seekingalpha.com/article/4977182-nike-earnings-preview-loses-wide-moat-rank-still-looking-for-sustainable-revenue-growth",
+    "at": "2026-12-11T12:35-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "NKE",
+     "NKE:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "Victory RS Mid Cap Growth Fund Q3 2026 Commentary",
+    "url": "https://seekingalpha.com/article/4977188-victory-rs-mid-cap-growth-fund-q3-2026-commentary",
+    "at": "2026-12-11T12:35-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "RSMOX",
+     "RMOYX",
+     "RMOCX",
+     "RMORX",
+     "RMOMX"
+    ],
+    "author": null
+   },
+   {
+    "title": "Midday Need to Know: Anthropic’s Brown donates shares to Trump Accounts, Bill Gates warns of cyberattacks, & more",
+    "url": "https://seekingalpha.com/news/4681782-midday-need-to-know-anthropics-brown-donates-shares-to-trump-accounts-bill-gates-warns-of-cyberattacks-more",
+    "at": "2026-12-11T12:34-05:00",
     "kind": "news",
     "symbols": [],
+    "author": null
+   },
+   {
+    "title": "First Trust Nasdaq Artificial Intelligence and Robotics ETF declares $0.0219 dividend",
+    "url": "https://seekingalpha.com/news/4681783-first-trust-nasdaq-artificial-intelligence-and-robotics-etf-declares-0_0219-dividend",
+    "at": "2026-12-11T12:32-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "First Trust Latin America AlphaDEX Fund ETF declares $0.1843 dividend",
+    "url": "https://seekingalpha.com/news/4681781-first-trust-latin-america-alphadex-fund-etf-declares-0_1843-dividend",
+    "at": "2026-12-11T12:32-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "First Trust Nasdaq Artificial Intelligence and Robotics ETF declares $0.0219 dividend",
+    "url": "https://seekingalpha.com/news/4681780-first-trust-nasdaq-artificial-intelligence-and-robotics-etf-declares-0_0219-dividend",
+    "at": "2026-12-11T12:31-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "First Trust NASDAQ ABA Community Bank Index Fund ETF declares $0.5928 dividend",
+    "url": "https://seekingalpha.com/news/4681779-first-trust-nasdaq-aba-community-bank-index-fund-etf-declares-0_5928-dividend",
+    "at": "2026-12-11T12:31-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "First Trust Multi Cap Value AlphaDEX® Fund declares $0.6249 dividend",
+    "url": "https://seekingalpha.com/news/4681778-first-trust-multi-cap-value-alphadex-fund-declares-0_6249-dividend",
+    "at": "2026-12-11T12:31-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Trust Multi Cap Growth AlphaDEX Fund declares $0.1096 dividend",
+    "url": "https://seekingalpha.com/news/4681777-trust-multi-cap-growth-alphadex-fund-declares-0_1096-dividend",
+    "at": "2026-12-11T12:30-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "QuantumScape Corporation (QS) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+    "url": "https://seekingalpha.com/article/4977169-quantumscape-corporation-qs-presents-at-barclays-24th-annual-global-technology-conference",
+    "at": "2026-12-11T12:29-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "QS"
+    ],
+    "author": null
+   },
+   {
+    "title": "Bank Stock Outlook For 2027: Interest Rates And Asset Quality Are In Focus",
+    "url": "https://seekingalpha.com/article/4977052-bank-stock-outlook-for-2027-interest-rates-and-asset-quality-are-in-focus",
+    "at": "2026-12-11T12:28-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "KRE",
+     "USB",
+     "RF",
+     "JPM",
+     "BKSC",
+     "CBC"
+    ],
+    "author": null
+   },
+   {
+    "title": "Reddit: This Is The Buying Opportunity I've Been Waiting For, 'Buy' The AI Fears (Upgrade)",
+    "url": "https://seekingalpha.com/article/4977161-reddit-this-is-the-buying-opportunity-ive-been-waiting-for-buy-the-ai-fears-upgrade",
+    "at": "2026-12-11T12:27-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "RDDT",
+     "RDDT:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "Brookfield Renewable Partners: Get 4% Extra Yield By Switching To Preferreds",
+    "url": "https://seekingalpha.com/article/4977160-brookfield-renewable-partners-get-4-percent-extra-yield-by-switching-to-preferreds",
+    "at": "2026-12-11T12:22-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "BEPJ",
+     "BEP.PR.A",
+     "BEP.PR.M:CA",
+     "BEP.PR.R:CA",
+     "BEP.PR.S:CA",
+     "BEP"
+    ],
+    "author": null
+   },
+   {
+    "title": "DMO: Deep Discount Opens Up, But Risks To Consider",
+    "url": "https://seekingalpha.com/article/4977159-dmo-deep-discount-opens-up-but-risks-to-consider",
+    "at": "2026-12-11T12:20-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "MBB",
+     "DMO"
+    ],
+    "author": null
+   },
+   {
+    "title": "Agility Robotics: Project Hail Mary",
+    "url": "https://seekingalpha.com/article/4977158-agility-robotics-project-hail-mary",
+    "at": "2026-12-11T12:13-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "TSLA",
+     "AMZN",
+     "MELI",
+     "GXO",
+     "AGCO",
+     "AGLT"
+    ],
+    "author": null
+   },
+   {
+    "title": "The Bank Of Nvidia Is Closing",
+    "url": "https://seekingalpha.com/article/4977157-bank-of-nvidia-is-closing",
+    "at": "2026-12-11T12:06-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "NVDA",
+     "OWL",
+     "ANT",
+     "OPENAI",
+     "CRWV",
+     "SPCX"
+    ],
     "author": null
    },
    {
@@ -552,54 +720,6 @@
     "symbols": [
      "PRQR"
     ],
-    "author": null
-   },
-   {
-    "title": "Capitol Hill now turns focus on Trump Administration over Nvidia - report",
-    "url": "https://seekingalpha.com/news/4681745-capitol-hill-now-turns-focus-on-trump-administration-over-nvidia---report",
-    "at": "2026-12-11T11:55-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Sports shocker: Netflix may have the next two Men's World Cups behind a paywall",
-    "url": "https://seekingalpha.com/news/4681743-sports-shocker-netflix-may-have-the-next-two-mens-world-cups-behind-a-paywall",
-    "at": "2026-12-11T11:51-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Allegiant Travel climbs 13% as airline peers rally",
-    "url": "https://seekingalpha.com/news/4681697-allegiant-travel-climbs-13-percent-as-airline-peers-rally",
-    "at": "2026-12-11T11:51-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Ryanair Holdings climbs 9% as airline peers also move higher",
-    "url": "https://seekingalpha.com/news/4681710-ryanair-holdings-climbs-9-percent-as-airline-peers-also-move-higher",
-    "at": "2026-12-11T11:50-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "JetBlue Airways gains 15% as airline peers also climb",
-    "url": "https://seekingalpha.com/news/4681694-jetblue-airways-gains-15-percent-as-airline-peers-also-climb",
-    "at": "2026-12-11T11:49-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Baidu climbs 8% a day after announcing inaugural cash dividend",
-    "url": "https://seekingalpha.com/news/4681723-baidu-climbs-8-percent-a-day-after-announcing-inaugural-cash-dividend",
-    "at": "2026-12-11T11:48-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -623,124 +743,6 @@
      "SPCX",
      "SPCX:CA",
      "TSLA"
-    ],
-    "author": null
-   },
-   {
-    "title": "VWO: Less AI Than EEM, But A Comparably Cheap P/E",
-    "url": "https://seekingalpha.com/article/4977148-vwo-less-ai-than-eem-but-a-comparably-cheap-pe",
-    "at": "2026-12-11T11:42-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "EEM",
-     "VWO"
-    ],
-    "author": null
-   },
-   {
-    "title": "CarMax: Competing On Price Results In Declining Business Metrics",
-    "url": "https://seekingalpha.com/article/4977147-carmax-competing-on-price-results-in-declining-business-metrics",
-    "at": "2026-12-11T11:38-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "KMX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Darden Restaurants: Everything You Need To Know Before Q2 Earnings",
-    "url": "https://seekingalpha.com/article/4977142-darden-restaurants-everything-you-need-to-know-before-q2-earnings",
-    "at": "2026-12-11T11:21-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "TXRH",
-     "DRI"
-    ],
-    "author": null
-   },
-   {
-    "title": "Hiking Into Deflation: This Won't End Well",
-    "url": "https://seekingalpha.com/article/4977141-hiking-into-deflation-this-wont-end-well",
-    "at": "2026-12-11T11:20-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SPX",
-     "NDX",
-     "DJI",
-     "IWM",
-     "QQQ",
-     "SPY"
-    ],
-    "author": null
-   },
-   {
-    "title": "Nvidia's 10-Q Shows No Signs Of Artificial Demand: I'm Buying More",
-    "url": "https://seekingalpha.com/article/4977140-nvidia-10-q-shows-no-signs-of-artificial-demand-im-buying-more",
-    "at": "2026-12-11T11:19-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "OPENAI",
-     "NBIS",
-     "ANT",
-     "ANTR:CA",
-     "ANTH:CA",
-     "NBIS:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "Fed Raises Interest Rates As Inflation Persists - Wall Street Tumbles And The U.S. Dollar Strengthens",
-    "url": "https://seekingalpha.com/article/4977156-fed-raises-interest-rates-as-inflation-persists-wall-street-tumbles-us-dollar-strengthens",
-    "at": "2026-12-11T11:05-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SPX",
-     "SP500",
-     "DJI",
-     "NDX",
-     "RTY",
-     "SPY"
-    ],
-    "author": null
-   },
-   {
-    "title": "John Hancock Multimanager 2055 Lifetime Portfolio Q3 2026 Commentary",
-    "url": "https://seekingalpha.com/article/4977137-john-hancock-multimanager-2055-lifetime-portfolio-q3-2026-commentary",
-    "at": "2026-12-11T11:04-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "JLKLX",
-     "JHRTX",
-     "JLKNX",
-     "JLKQX",
-     "JLKSX",
-     "JLKTX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Sekisui Chemical Co., Ltd. (SKSUY) Discusses Housing Growth Strategy, M&A Focus and Capital Allocation - Slideshow",
-    "url": "https://seekingalpha.com/article/4977155-sekisui-chemical-co-ltd-sksuy-discusses-housing-growth-strategy-m-and-a-focus-and-capital",
-    "at": "2026-12-11T10:59-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SKSUY",
-     "SKSUF"
-    ],
-    "author": null
-   },
-   {
-    "title": "The Stock Market Selloff May Only Be Starting",
-    "url": "https://seekingalpha.com/article/4977134-the-stock-market-selloff-may-only-be-starting",
-    "at": "2026-12-11T10:58-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "AFMC",
-     "AFSM",
-     "ARKK",
-     "AVUV",
-     "BAPR",
-     "IVOO"
     ],
     "author": null
    }
@@ -920,92 +922,93 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-11T12:08:48-05:00"
+  "lastGood": "2026-12-11T12:38:57-05:00"
  },
  "digest": {
   "date": "2026-12-11",
   "title": "Daily brief — Friday, December 11, 2026",
-  "generatedAt": "2026-12-11T12:08-05:00",
+  "generatedAt": "2026-12-11T12:38-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 +0.89%, Nasdaq 100 +1.68%, Dow +0.54%, Russell 2000 +0.71%. VIX 23.7; 10-yr yield 4.87% (-6 bp); WTI $77.46 (-5.43%); gold $3,742 (-0.11%). Tech led the market. Volatility is elevated (VIX above 20)."
+    "text": "S&P 500 +0.72%, Nasdaq 100 +1.54%, Dow +0.35%, Russell 2000 +0.49%. VIX 23.5; 10-yr yield 4.88% (-5 bp); WTI $77.07 (-5.91%); gold $3,736 (-0.26%). Tech led the market. Volatility is elevated (VIX above 20)."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $709.77) is 3.5% below its 200-day average ($735.26). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $708.59) is 3.6% below its 200-day average ($735.26). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,551.66 (-1.32% vs the previous close); cash $2,583.63; 6 positions, leverage 3.05x. Best holding today: AAL +10.03%; weakest: GME -12.60%."
+    "text": "Net value $2,567.70 (-0.70% vs the previous close); cash $2,583.63; 6 positions, leverage 3.02x. Best holding today: AAL +9.48%; weakest: GME -13.67%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Fed & rates (9), Analysts (6), Energy (6), AI & chips (4)."
+    "text": "Energy (8), Analysts (6), Fed & rates (6), AI & chips (5)."
    }
   ],
   "headlines": [
    {
-    "title": "What’s Moving Markets Today?",
-    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/what-s-moving-markets-today--zS48zVEig0Ht0E8ZiBL1?siteid=yhoof2&yptr=yahoo",
-    "publisher": "The Wall Street Journal",
-    "at": "2026-12-11T12:02-05:00",
-    "summary": "Major U.S.",
+    "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027",
+    "url": "https://finance.yahoo.com/economy/policy/articles/vanguard-drops-surprising-fed-rate-172800481.html",
+    "publisher": "GuruFocus.com",
+    "at": "2026-12-11T12:28-05:00",
+    "summary": "Two economic developments could change the Fed's next move.",
     "tags": [
-     "Fed & rates",
-     "AI & chips"
+     "Fed & rates"
     ]
    },
    {
-    "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
-    "url": "https://ca.finance.yahoo.com/news/fed-may-more-aggressive-inflation-170135367.html",
+    "title": "Wall St bounces back as oil price slump powers AI recovery",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
     "publisher": "Reuters",
-    "at": "2026-12-11T12:01-05:00",
-    "summary": "By Ann Saphir Dec 11 (Reuters) - Chicago Federal Reserve President Austan Goolsbee said on Friday that a \"borderline disturbing\" rise in services prices and signs that inflation is not cooling and may",
+    "at": "2026-12-11T12:28-05:00",
+    "summary": "By Anjana Jayakrishnan Nair and Purvi Agarwal Dec 11 (Reuters) - Wall Street's main indexes recovered on Friday, as investors cheered a drop in oil prices that boosted risk appetite a day after a",
     "tags": [
-     "Fed & rates"
-    ]
-   },
-   {
-    "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
-    "url": "https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html",
-    "publisher": "Yahoo Finance",
-    "at": "2026-12-11T11:52-05:00",
-    "summary": "Goolsbee said progress in bringing down inflation has stalled, and that inflation is \"borderline disturbing\" in services.",
-    "tags": [
-     "Fed & rates"
-    ]
-   },
-   {
-    "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors This Morning",
-    "url": "https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/",
-    "publisher": "24/7 Wall St.",
-    "at": "2026-12-11T11:50-05:00",
-    "summary": "A sudden jolt in Wall Street's fear gauge has rattled tech, small caps, and blue chips alike, and a 2:00 p.m.",
-    "tags": [
-     "Fed & rates",
+     "Energy",
      "AI & chips"
+    ]
+   },
+   {
+    "title": "4 Dividend Stocks Warren Buffett Picked That Profit From Your Everyday Routine",
+    "url": "https://247wallst.com/investing/2026/12/11/4-dividend-stocks-warren-buffett-picked-that-profit-from-your-everyday-routine/",
+    "publisher": "24/7 Wall St.",
+    "at": "2026-12-11T12:25-05:00",
+    "summary": "One of these Berkshire holdings cut its payout by nearly 40% and has not raised it since.",
+    "tags": [
+     "Earnings",
+     "Energy"
+    ]
+   },
+   {
+    "title": "Chevron (CVX) Takes A Stake In Iraq’s West Qurna 2 Oilfield",
+    "url": "https://finance.yahoo.com/energy/articles/chevron-cvx-takes-stake-iraq-171637999.html",
+    "publisher": "Simply Wall St.",
+    "at": "2026-12-11T12:16-05:00",
+    "summary": "Chevron (NYSE:CVX) has agreed to acquire Lukoil's stake in Iraq's West Qurna 2 oilfield after Lukoil's exit under US sanctions.",
+    "tags": [
+     "Policy & politics",
+     "Corporate"
     ]
    }
   ],
   "movers": [
    {
     "ticker": "GME",
-    "changePct": -12.6,
+    "changePct": -13.67,
     "title": "GameStop stock drops on new fundraising effort. Investors don't seem to love the idea.",
     "url": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html",
     "publisher": "Yahoo Finance"
    },
    {
     "ticker": "AAL",
-    "changePct": 10.03,
+    "changePct": 9.48,
     "title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip",
     "url": "https://finance.yahoo.com/energy/articles/energy-stocks-slide-airlines-rally-145154574.html",
     "publisher": "Bloomberg"
    },
    {
     "ticker": "CORT",
-    "changePct": 7.91,
+    "changePct": 7.34,
     "title": "Corcept Rises as FDA Extension for Key Drug Brings Relief to Stock’s 3-Month Swoon",
     "url": "https://www.barrons.com/articles/corcept-stock-fda-cushings-syndrome-2171f4c2?siteid=yhoof2&yptr=yahoo",
     "publisher": "Barrons.com"
