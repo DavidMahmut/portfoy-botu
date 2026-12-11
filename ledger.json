@@ -139,396 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2583.63,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "GME",
-    "name": "GameStop Corporation",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 58.8614,
-    "avgCost": 21.966,
-    "costBasis": 1292.95,
-    "lastPrice": 21.1116,
-    "lastPriceAt": "2026-12-11T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/GME/"
-    },
-    "marketValue": 1242.66,
-    "exposure": 1242.66,
-    "unrealized": -50.29,
-    "unrealizedPct": -3.89,
-    "openedAt": "2026-12-11",
-    "openedTs": "2026-12-11T09:35:00-05:00",
-    "lastAddDate": "2026-12-11",
-    "stopPrice": null,
-    "extremeSinceEntry": 21.954999923706055,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): GME (GameStop Corporation). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%14,15, son 20 gün −%1,3, 200 günlük ortalamanın üstünde; haber: Finansal sıkıntı / sulandırma. Büyüklük hesabın 0,50 katı (1.292,95 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 23.0643,
-    "exitDate": "2026-12-11",
-    "rank": 1,
-    "pick": {
-     "t": "GME",
-     "n": "GameStop Corporation",
-     "ex": "N",
-     "cap": 12.74,
-     "dv": 180.1,
-     "prevClose": 25.23,
-     "ref": 21.66,
-     "gap": -0.1415,
-     "mom": -0.01252,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.1415,
-     "headline": {
-      "title": "GameStop Stock Sinks as Planned Offering Threatens Dilution",
-      "url": "https://www.barrons.com/articles/gamestop-stock-share-offering-09d8736f?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "at": "2026-12-11T12:39:00+00:00"
-     },
-     "cat": "Finansal sıkıntı / sulandırma",
-     "kind": "hard",
-     "why": "Açılış boşluk −%14,15, son 20 gün −%1,3, 200 günlük ortalamanın üstünde; haber: Finansal sıkıntı / sulandırma",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.13,
-    "lastBarTs": "2026-12-11T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "APA",
-    "name": "APA Corporation",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 32.1548,
-    "avgCost": 40.2101,
-    "costBasis": 1292.95,
-    "lastPrice": 40.24,
-    "lastPriceAt": "2026-12-11T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/APA/"
-    },
-    "marketValue": 1293.91,
-    "exposure": 1293.91,
-    "unrealized": 0.96,
-    "unrealizedPct": 0.07,
-    "openedAt": "2026-12-11",
-    "openedTs": "2026-12-11T09:35:00-05:00",
-    "lastAddDate": "2026-12-11",
-    "stopPrice": null,
-    "extremeSinceEntry": 40.189998626708984,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): APA (APA Corporation). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,94, son 20 gün −%6,8, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.292,95 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 42.2206,
-    "exitDate": "2026-12-11",
-    "rank": 2,
-    "pick": {
-     "t": "APA",
-     "n": "APA Corporation",
-     "ex": "Q",
-     "cap": 14.63,
-     "dv": 221.5,
-     "prevClose": 43.58,
-     "ref": 40.99,
-     "gap": -0.05943,
-     "mom": -0.06761,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.05943,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%5,94, son 20 gün −%6,8, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 64.7,
-    "lastBarTs": "2026-12-11T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "PBF",
-    "name": "PBF Energy Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 22.5454,
-    "avgCost": 57.3487,
-    "costBasis": 1292.95,
-    "lastPrice": 56.715,
-    "lastPriceAt": "2026-12-11T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/PBF/"
-    },
-    "marketValue": 1278.66,
-    "exposure": 1278.66,
-    "unrealized": -14.29,
-    "unrealizedPct": -1.11,
-    "openedAt": "2026-12-11",
-    "openedTs": "2026-12-11T09:35:00-05:00",
-    "lastAddDate": "2026-12-11",
-    "stopPrice": null,
-    "extremeSinceEntry": 57.31999969482422,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): PBF (PBF Energy Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,18, son 20 gün −%14,6, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.292,95 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 60.2161,
-    "exitDate": "2026-12-11",
-    "rank": 3,
-    "pick": {
-     "t": "PBF",
-     "n": "PBF Energy Inc.",
-     "ex": "N",
-     "cap": 7.23,
-     "dv": 122.2,
-     "prevClose": 59.56,
-     "ref": 56.4734,
-     "gap": -0.05182,
-     "mom": -0.14585,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.05182,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%5,18, son 20 gün −%14,6, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.93,
-    "lastBarTs": "2026-12-11T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CORT",
-    "name": "Corcept Therapeutics Incorporated",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 16.9402,
-    "avgCost": 76.3243,
-    "costBasis": 1292.95,
-    "lastPrice": 73.86,
-    "lastPriceAt": "2026-12-11T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CORT/"
-    },
-    "marketValue": -1251.2,
-    "exposure": 1251.2,
-    "unrealized": 41.75,
-    "unrealizedPct": 3.23,
-    "openedAt": "2026-12-11",
-    "openedTs": "2026-12-11T09:35:00-05:00",
-    "lastAddDate": "2026-12-11",
-    "stopPrice": null,
-    "extremeSinceEntry": 76.36250305175781,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): CORT (Corcept Therapeutics Incorporated). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%10,90, son 20 gün −%7,4, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.292,95 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 72.5081,
-    "exitDate": "2026-12-11",
-    "rank": 1,
-    "pick": {
-     "t": "CORT",
-     "n": "Corcept Therapeutics Incorporated",
-     "ex": "Q",
-     "cap": 7.56,
-     "dv": 67.3,
-     "prevClose": 69.04,
-     "ref": 76.565,
-     "gap": 0.10899,
-     "mom": -0.07366,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.10899,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%10,90, son 20 gün −%7,4, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.56,
-    "lastBarTs": "2026-12-11T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "DUOL",
-    "name": "Duolingo, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 7.7739,
-    "avgCost": 166.3173,
-    "costBasis": 1292.93,
-    "lastPrice": 166.22,
-    "lastPriceAt": "2026-12-11T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/DUOL/"
-    },
-    "marketValue": -1292.18,
-    "exposure": 1292.18,
-    "unrealized": 0.75,
-    "unrealizedPct": 0.06,
-    "openedAt": "2026-12-11",
-    "openedTs": "2026-12-11T09:35:00-05:00",
-    "lastAddDate": "2026-12-11",
-    "stopPrice": null,
-    "extremeSinceEntry": 166.40049743652344,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): DUOL (Duolingo, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%6,21, son 20 gün −%4,0, 200 günlük ortalamanın üstünde; haber: Not yükseltme. Büyüklük hesabın 0,50 katı (1.292,95 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 158.0014,
-    "exitDate": "2026-12-11",
-    "rank": 2,
-    "pick": {
-     "t": "DUOL",
-     "n": "Duolingo, Inc.",
-     "ex": "Q",
-     "cap": 6.43,
-     "dv": 171.9,
-     "prevClose": 157.59,
-     "ref": 167.38,
-     "gap": 0.06212,
-     "mom": -0.03979,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06212,
-     "headline": {
-      "title": "These are JPMorgan’s top internet picks for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-internet-picks-2027-125142320.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-11T12:51:42+00:00"
-     },
-     "cat": "Not yükseltme",
-     "kind": "soft",
-     "why": "Açılış boşluk +%6,21, son 20 gün −%4,0, 200 günlük ortalamanın üstünde; haber: Not yükseltme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 64.61,
-    "lastBarTs": "2026-12-11T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AAL",
-    "name": "American Airlines Group, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 102.7202,
-    "avgCost": 12.5871,
-    "costBasis": 1292.95,
-    "lastPrice": 12.895,
-    "lastPriceAt": "2026-12-11T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AAL/"
-    },
-    "marketValue": -1324.58,
-    "exposure": 1324.58,
-    "unrealized": -31.63,
-    "unrealizedPct": -2.45,
-    "openedAt": "2026-12-11",
-    "openedTs": "2026-12-11T09:35:00-05:00",
-    "lastAddDate": "2026-12-11",
-    "stopPrice": null,
-    "extremeSinceEntry": 12.593400001525879,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): AAL (American Airlines Group, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%5,33, son 20 gün −%16,2, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.292,95 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 11.9577,
-    "exitDate": "2026-12-11",
-    "rank": 3,
-    "pick": {
-     "t": "AAL",
-     "n": "American Airlines Group, Inc.",
-     "ex": "Q",
-     "cap": 7.83,
-     "dv": 758.8,
-     "prevClose": 11.82,
-     "ref": 12.45,
-     "gap": 0.0533,
-     "mom": -0.1617,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.0533,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%5,33, son 20 gün −%16,2, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 66.23,
-    "lastBarTs": "2026-12-11T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -391.7,
+  "cash": 2476.51,
+  "positions": [],
+  "realizedPL": -498.82,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 86.7293,
-   "commission": 44.21,
-   "fees": 2.85,
+   "slippage": 90.5681,
+   "commission": 46.32,
+   "fees": 2.98,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3815.23,
-  "shortValue": 3867.96,
-  "positionsValue": -52.73,
-  "totalValue": 2530.9,
-  "grossExposure": 7683.19,
-  "netExposure": -52.73,
-  "leverage": 3.036,
-  "maintenanceReq": 384.16,
-  "marginBuffer": 2146.74,
-  "regTInitialReq": 768.32,
-  "regTExcess": 1762.58,
-  "buyingPower": 17625.81,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2476.51,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2476.51,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2476.51,
+  "buyingPower": 24765.1,
   "marginEligible": true,
-  "closeoutMovePct": 27.94,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -469.1,
-  "totalPLPct": -15.64,
-  "twrPct": -15.64,
-  "asOf": "2026-12-11T15:45:41-05:00",
-  "benchmarkPrice": 707.1,
-  "benchmarkValue": 2926.13,
-  "benchmarkTwrPct": -2.46
+  "totalPL": -523.49,
+  "totalPLPct": -17.45,
+  "twrPct": -17.45,
+  "asOf": "2026-12-11T15:55:45-05:00",
+  "benchmarkPrice": 706.23,
+  "benchmarkValue": 2922.55,
+  "benchmarkTwrPct": -2.58
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -543,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 640.82,
-   "at": "2026-12-11T15:45:00-05:00",
-   "ddPct": -15.64,
+   "price": 640.91,
+   "at": "2026-12-11T15:55:00-05:00",
+   "ddPct": -15.63,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -581,7 +228,7 @@
     "2026-12-11"
    ]
   },
-  "lastRunAt": "2026-12-11T15:45:41-05:00",
+  "lastRunAt": "2026-12-11T15:55:45-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-11",
@@ -5953,6 +5600,246 @@
    "runId": "2026-12-11",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261211-07",
+   "ts": "2026-12-11T15:55:45-05:00",
+   "date": "2026-12-11",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "GME",
+   "name": "GME",
+   "kind": "Hisse",
+   "shares": 58.8614,
+   "quotePrice": 20.83,
+   "quoteAt": "2026-12-11T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 20.8196,
+   "value": 1225.47,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/GME/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: GME",
+     "url": "https://finance.yahoo.com/quote/GME/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-11",
+   "by": "bot",
+   "realizedPL": -67.88,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261211-08",
+   "ts": "2026-12-11T15:55:45-05:00",
+   "date": "2026-12-11",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "APA",
+   "name": "APA",
+   "kind": "Hisse",
+   "shares": 32.1548,
+   "quotePrice": 40.025,
+   "quoteAt": "2026-12-11T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 40.005,
+   "value": 1286.35,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/APA/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: APA",
+     "url": "https://finance.yahoo.com/quote/APA/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-11",
+   "by": "bot",
+   "realizedPL": -6.98,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261211-09",
+   "ts": "2026-12-11T15:55:45-05:00",
+   "date": "2026-12-11",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "PBF",
+   "name": "PBF",
+   "kind": "Hisse",
+   "shares": 22.5454,
+   "quotePrice": 56.495,
+   "quoteAt": "2026-12-11T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 56.4668,
+   "value": 1273.07,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/PBF/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: PBF",
+     "url": "https://finance.yahoo.com/quote/PBF/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-11",
+   "by": "bot",
+   "realizedPL": -20.27,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261211-10",
+   "ts": "2026-12-11T15:55:45-05:00",
+   "date": "2026-12-11",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "CORT",
+   "name": "CORT",
+   "kind": "Hisse",
+   "shares": 16.9402,
+   "quotePrice": 74.565,
+   "quoteAt": "2026-12-11T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 74.6023,
+   "value": 1263.78,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CORT/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CORT",
+     "url": "https://finance.yahoo.com/quote/CORT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-11",
+   "by": "bot",
+   "realizedPL": 28.82,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261211-11",
+   "ts": "2026-12-11T15:55:45-05:00",
+   "date": "2026-12-11",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "DUOL",
+   "name": "DUOL",
+   "kind": "Hisse",
+   "shares": 7.7739,
+   "quotePrice": 166.71,
+   "quoteAt": "2026-12-11T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 166.7934,
+   "value": 1296.64,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/DUOL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: DUOL",
+     "url": "https://finance.yahoo.com/quote/DUOL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-11",
+   "by": "bot",
+   "realizedPL": -4.05,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261211-12",
+   "ts": "2026-12-11T15:55:45-05:00",
+   "date": "2026-12-11",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "AAL",
+   "name": "AAL",
+   "kind": "Hisse",
+   "shares": 102.7202,
+   "quotePrice": 12.935,
+   "quoteAt": "2026-12-11T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 12.9415,
+   "value": 1329.35,
+   "commission": 0.36,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AAL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AAL",
+     "url": "https://finance.yahoo.com/quote/AAL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-11",
+   "by": "bot",
+   "realizedPL": -36.76,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -6108,61 +5995,18 @@
   },
   {
    "date": "2026-12-11",
-   "at": "2026-12-11T15:45:41-05:00",
-   "totalValue": 2530.9,
-   "cash": 2583.63,
-   "positionsValue": -52.73,
-   "plPct": -15.64,
-   "twrPct": -15.64,
+   "at": "2026-12-11T15:55:45-05:00",
+   "totalValue": 2476.51,
+   "cash": 2476.51,
+   "positionsValue": 0.0,
+   "plPct": -17.45,
+   "twrPct": -17.45,
    "netDeposits": 3000.0,
-   "leverage": 3.036,
-   "benchmarkPrice": 707.1,
-   "benchmarkValue": 2926.13,
-   "qqqPrice": 640.82,
-   "holdings": [
-    {
-     "ticker": "GME",
-     "side": "long",
-     "value": 1242.66,
-     "u": -50.29,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "APA",
-     "side": "long",
-     "value": 1293.91,
-     "u": 0.96,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "PBF",
-     "side": "long",
-     "value": 1278.66,
-     "u": -14.29,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CORT",
-     "side": "short",
-     "value": -1251.2,
-     "u": 41.75,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "DUOL",
-     "side": "short",
-     "value": -1292.18,
-     "u": 0.75,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "AAL",
-     "side": "short",
-     "value": -1324.58,
-     "u": -31.63,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 706.23,
+   "benchmarkValue": 2922.55,
+   "qqqPrice": 640.915,
+   "holdings": []
   }
  ],
  "checks": {
@@ -28539,6 +28383,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,04x, SPY +%0,51; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-11T15:50:44-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 705.99,
+    "spyChangePct": 0.35,
+    "qqqChangePct": 1.2,
+    "totalValue": 2508.89,
+    "benchmarkValue": 2921.56,
+    "leverage": 3.056,
+    "marginBuffer": 2125.58,
+    "positions": [
+     {
+      "ticker": "GME",
+      "side": "long",
+      "price": 21.025,
+      "dayChangePct": -16.67,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "APA",
+      "side": "long",
+      "price": 40.01,
+      "dayChangePct": -8.19,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "PBF",
+      "side": "long",
+      "price": 56.401,
+      "dayChangePct": -5.3,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CORT",
+      "side": "short",
+      "price": 74.07,
+      "dayChangePct": 7.27,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DUOL",
+      "side": "short",
+      "price": 165.68,
+      "dayChangePct": 5.13,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AAL",
+      "side": "short",
+      "price": 12.925,
+      "dayChangePct": 9.35,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,06x, SPY +%0,35; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-11T15:55:45-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 706.23,
+    "spyChangePct": 0.39,
+    "qqqChangePct": 1.31,
+    "totalValue": 2476.51,
+    "benchmarkValue": 2922.55,
+    "leverage": 0.0,
+    "marginBuffer": 2476.51,
+    "positions": [],
+    "actions": [
+     "GME long kapatıldı (1.225,47 $)",
+     "APA long kapatıldı (1.286,35 $)",
+     "PBF long kapatıldı (1.273,07 $)",
+     "CORT short kapatıldı (1.263,78 $)",
+     "DUOL short kapatıldı (1.296,64 $)",
+     "AAL short kapatıldı (1.329,35 $)"
+    ]
    }
   ]
  },
@@ -33504,7 +33433,7 @@
    "date": "2026-12-11",
    "at": "2026-12-11T09:35:39-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −107,12 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -33514,7 +33443,8 @@
     "LONG PBF 1.292,95 $, hedef 60,22 $ (Açılış boşluk −%5,18, son 20 gün −%14,6, 200 günlük ortalamanın üstünde).",
     "SHORT CORT 1.292,95 $, hedef 72,51 $ (Açılış boşluk +%10,90, son 20 gün −%7,4, 200 günlük ortalamanın altında).",
     "SHORT DUOL 1.292,95 $, hedef 158,00 $ (Açılış boşluk +%6,21, son 20 gün −%4,0, 200 günlük ortalamanın üstünde; haber: Not yükseltme).",
-    "SHORT AAL 1.292,95 $, hedef 11,96 $ (Açılış boşluk +%5,33, son 20 gün −%16,2, 200 günlük ortalamanın altında)."
+    "SHORT AAL 1.292,95 $, hedef 11,96 $ (Açılış boşluk +%5,33, son 20 gün −%16,2, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −107,12 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -33981,8 +33911,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 47.06,
-   "shortTermRealized": -391.7
+   "commissions": 49.3,
+   "shortTermRealized": -498.82
   }
  },
  "evalHistory": [
@@ -34250,27 +34180,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 30,
+   "closed": 33,
    "wins": 15,
-   "pl": -233.89,
+   "pl": -329.02,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "dayShort": {
-   "closed": 30,
-   "wins": 17,
-   "pl": -157.81,
+   "closed": 33,
+   "wins": 18,
+   "pl": -169.8,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-11T15:45:41-05:00",
+  "asOf": "2026-12-11T15:55:45-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -34372,20 +34302,20 @@
   "daysElapsed": 11,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -15.64,
-  "spyReturnPct": -2.46,
-  "excessPct": -13.17,
+  "returnPct": -17.45,
+  "spyReturnPct": -2.58,
+  "excessPct": -14.87,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -19.68,
+  "drawdownNowPct": -21.41,
   "trades": {
-   "closed": 60,
-   "wins": 32,
-   "winRatePct": 53.3,
-   "avgWin": 37.94,
-   "avgLoss": -57.34,
-   "profitFactor": 0.76,
-   "realizedPL": -391.7
+   "closed": 66,
+   "wins": 33,
+   "winRatePct": 50.0,
+   "avgWin": 37.66,
+   "avgLoss": -52.78,
+   "profitFactor": 0.71,
+   "realizedPL": -498.82
   },
   "monthly": [
    {
@@ -34396,9 +34326,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -15.72,
-    "spyPct": -3.41,
-    "excessPct": -12.31
+    "returnPct": -17.53,
+    "spyPct": -3.53,
+    "excessPct": -14.0
    }
   ],
   "uptime": {
@@ -34414,7 +34344,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -13.17,
+    "value": -14.87,
     "unit": "pct"
    },
    {
