@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 2474.28,
+  "cash": 1297.0,
   "positions": [
    {
     "stopMode": "day",
@@ -151,16 +151,16 @@
     "shares": 3.1338,
     "avgCost": 395.1275,
     "costBasis": 1238.25,
-    "lastPrice": 394.93,
-    "lastPriceAt": "2026-12-14T09:35:00-05:00",
+    "lastPrice": 395.24,
+    "lastPriceAt": "2026-12-14T09:45:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:45 ET)",
      "url": "https://finance.yahoo.com/quote/KNSL/"
     },
-    "marketValue": 1237.63,
-    "exposure": 1237.63,
-    "unrealized": -0.62,
-    "unrealizedPct": -0.05,
+    "marketValue": 1238.6,
+    "exposure": 1238.6,
+    "unrealized": 0.35,
+    "unrealizedPct": 0.03,
     "openedAt": "2026-12-14",
     "openedTs": "2026-12-14T09:35:00-05:00",
     "lastAddDate": "2026-12-14",
@@ -195,7 +195,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.88
+    "maintReq": 61.93,
+    "lastBarTs": "2026-12-14T09:45:00-05:00"
    },
    {
     "stopMode": "day",
@@ -207,16 +208,16 @@
     "shares": 83.2306,
     "avgCost": 14.8774,
     "costBasis": 1238.25,
-    "lastPrice": 14.87,
-    "lastPriceAt": "2026-12-14T09:35:00-05:00",
+    "lastPrice": 15.27,
+    "lastPriceAt": "2026-12-14T09:45:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:45 ET)",
      "url": "https://finance.yahoo.com/quote/SLS/"
     },
-    "marketValue": 1237.64,
-    "exposure": 1237.64,
-    "unrealized": -0.61,
-    "unrealizedPct": -0.05,
+    "marketValue": 1270.93,
+    "exposure": 1270.93,
+    "unrealized": 32.68,
+    "unrealizedPct": 2.64,
     "openedAt": "2026-12-14",
     "openedTs": "2026-12-14T09:35:00-05:00",
     "lastAddDate": "2026-12-14",
@@ -251,7 +252,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.88
+    "maintReq": 63.55,
+    "lastBarTs": "2026-12-14T09:45:00-05:00"
    },
    {
     "stopMode": "day",
@@ -264,9 +266,9 @@
     "avgCost": 18.5293,
     "costBasis": 1238.25,
     "lastPrice": 18.52,
-    "lastPriceAt": "2026-12-14T09:35:00-05:00",
+    "lastPriceAt": "2026-12-14T09:45:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:45 ET)",
      "url": "https://finance.yahoo.com/quote/BEKE/"
     },
     "marketValue": 1237.63,
@@ -307,7 +309,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.88
+    "maintReq": 61.88,
+    "lastBarTs": "2026-12-14T09:45:00-05:00"
    },
    {
     "stopMode": "day",
@@ -319,16 +322,16 @@
     "shares": 10.9027,
     "avgCost": 113.5732,
     "costBasis": 1238.25,
-    "lastPrice": 113.63,
-    "lastPriceAt": "2026-12-14T09:35:00-05:00",
+    "lastPrice": 116.635,
+    "lastPriceAt": "2026-12-14T09:45:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:45 ET)",
      "url": "https://finance.yahoo.com/quote/ORKA/"
     },
-    "marketValue": -1238.87,
-    "exposure": 1238.87,
-    "unrealized": -0.62,
-    "unrealizedPct": -0.05,
+    "marketValue": -1271.64,
+    "exposure": 1271.64,
+    "unrealized": -33.39,
+    "unrealizedPct": -2.7,
     "openedAt": "2026-12-14",
     "openedTs": "2026-12-14T09:35:00-05:00",
     "lastAddDate": "2026-12-14",
@@ -363,63 +366,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.94
-   },
-   {
-    "stopMode": "day",
-    "ticker": "LEGN",
-    "name": "Legend Biotech Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 73.1332,
-    "avgCost": 16.9315,
-    "costBasis": 1238.25,
-    "lastPrice": 16.94,
-    "lastPriceAt": "2026-12-14T09:35:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
-     "url": "https://finance.yahoo.com/quote/LEGN/"
-    },
-    "marketValue": -1238.88,
-    "exposure": 1238.88,
-    "unrealized": -0.63,
-    "unrealizedPct": -0.05,
-    "openedAt": "2026-12-14",
-    "openedTs": "2026-12-14T09:35:00-05:00",
-    "lastAddDate": "2026-12-14",
-    "stopPrice": null,
-    "extremeSinceEntry": 16.940000534057617,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): LEGN (Legend Biotech Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%7,00, son 20 gün −%9,5, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.238,26 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 16.0849,
-    "exitDate": "2026-12-14",
-    "rank": 2,
-    "pick": {
-     "t": "LEGN",
-     "n": "Legend Biotech Corporation",
-     "ex": "Q",
-     "cap": 3.26,
-     "dv": 51.8,
-     "prevClose": 16.785,
-     "ref": 17.96,
-     "gap": 0.07,
-     "mom": -0.09466,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.07,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%7,00, son 20 gün −%9,5, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.94
+    "maintReq": 63.58,
+    "lastBarTs": "2026-12-14T09:45:00-05:00"
    },
    {
     "stopMode": "day",
@@ -431,16 +379,16 @@
     "shares": 33.6742,
     "avgCost": 36.7716,
     "costBasis": 1238.25,
-    "lastPrice": 36.79,
-    "lastPriceAt": "2026-12-14T09:35:00-05:00",
+    "lastPrice": 37.27,
+    "lastPriceAt": "2026-12-14T09:45:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:45 ET)",
      "url": "https://finance.yahoo.com/quote/LNC/"
     },
-    "marketValue": -1238.87,
-    "exposure": 1238.87,
-    "unrealized": -0.62,
-    "unrealizedPct": -0.05,
+    "marketValue": -1255.04,
+    "exposure": 1255.04,
+    "unrealized": -16.79,
+    "unrealizedPct": -1.36,
     "openedAt": "2026-12-14",
     "openedTs": "2026-12-14T09:35:00-05:00",
     "lastAddDate": "2026-12-14",
@@ -475,44 +423,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.94
+    "maintReq": 62.75,
+    "lastBarTs": "2026-12-14T09:45:00-05:00"
    }
   ],
-  "realizedPL": -498.82,
+  "realizedPL": -437.84,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 94.2849,
-   "commission": 48.42,
+   "slippage": 94.87,
+   "commission": 48.77,
    "fees": 3.11,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3712.9,
-  "shortValue": 3716.62,
-  "positionsValue": -3.72,
-  "totalValue": 2470.56,
-  "grossExposure": 7429.53,
-  "netExposure": -3.72,
-  "leverage": 3.007,
-  "maintenanceReq": 371.46,
-  "marginBuffer": 2099.1,
-  "regTInitialReq": 742.95,
-  "regTExcess": 1727.61,
-  "buyingPower": 17276.07,
+  "longValue": 3747.17,
+  "shortValue": 2526.67,
+  "positionsValue": 1220.49,
+  "totalValue": 2517.49,
+  "grossExposure": 6273.84,
+  "netExposure": 1220.49,
+  "leverage": 2.492,
+  "maintenanceReq": 313.69,
+  "marginBuffer": 2203.8,
+  "regTInitialReq": 627.38,
+  "regTExcess": 1890.11,
+  "buyingPower": 18901.06,
   "marginEligible": true,
-  "closeoutMovePct": 28.25,
+  "closeoutMovePct": 35.13,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -529.44,
-  "totalPLPct": -17.65,
-  "twrPct": -17.65,
-  "asOf": "2026-12-14T09:35:31-05:00",
-  "benchmarkPrice": 709.8,
-  "benchmarkValue": 2937.31,
-  "benchmarkTwrPct": -2.09
+  "totalPL": -482.51,
+  "totalPLPct": -16.08,
+  "twrPct": -16.08,
+  "asOf": "2026-12-14T09:47:15-05:00",
+  "benchmarkPrice": 711.04,
+  "benchmarkValue": 2942.44,
+  "benchmarkTwrPct": -1.92
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -527,9 +476,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 645.97,
-   "at": "2026-12-14T09:35:00-05:00",
-   "ddPct": -14.97,
+   "price": 649.55,
+   "at": "2026-12-14T09:45:00-05:00",
+   "ddPct": -14.49,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -566,7 +515,7 @@
     "2026-12-14"
    ]
   },
-  "lastRunAt": "2026-12-14T09:35:31-05:00",
+  "lastRunAt": "2026-12-14T09:47:15-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-14",
@@ -6796,6 +6745,46 @@
    "runId": "2026-12-14",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261214-07",
+   "ts": "2026-12-14T09:47:15-05:00",
+   "date": "2026-12-14",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "LEGN",
+   "name": "LEGN",
+   "kind": "Hisse",
+   "shares": 73.1332,
+   "quotePrice": 16.0849,
+   "quoteAt": "2026-12-14T09:45:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 16.0929,
+   "value": 1176.93,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (09:45 ET)",
+    "url": "https://finance.yahoo.com/quote/LEGN/"
+   },
+   "reason": "Kâr hedefi: LEGN girişten %5 düştü (16,93 $ → 16,08 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: LEGN",
+     "url": "https://finance.yahoo.com/quote/LEGN/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-14",
+   "by": "bot",
+   "realizedPL": 60.98,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -6966,30 +6955,30 @@
   },
   {
    "date": "2026-12-14",
-   "at": "2026-12-14T09:35:31-05:00",
-   "totalValue": 2470.56,
-   "cash": 2474.28,
-   "positionsValue": -3.72,
-   "plPct": -17.65,
-   "twrPct": -17.65,
+   "at": "2026-12-14T09:47:15-05:00",
+   "totalValue": 2517.49,
+   "cash": 1297.0,
+   "positionsValue": 1220.49,
+   "plPct": -16.08,
+   "twrPct": -16.08,
    "netDeposits": 3000.0,
-   "leverage": 3.007,
-   "benchmarkPrice": 709.8,
-   "benchmarkValue": 2937.31,
-   "qqqPrice": 645.97,
+   "leverage": 2.492,
+   "benchmarkPrice": 711.04,
+   "benchmarkValue": 2942.44,
+   "qqqPrice": 649.55,
    "holdings": [
     {
      "ticker": "KNSL",
      "side": "long",
-     "value": 1237.63,
-     "u": -0.62,
+     "value": 1238.6,
+     "u": 0.35,
      "play": "dayLong"
     },
     {
      "ticker": "SLS",
      "side": "long",
-     "value": 1237.64,
-     "u": -0.61,
+     "value": 1270.93,
+     "u": 32.68,
      "play": "dayLong"
     },
     {
@@ -7002,22 +6991,15 @@
     {
      "ticker": "ORKA",
      "side": "short",
-     "value": -1238.87,
-     "u": -0.62,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "LEGN",
-     "side": "short",
-     "value": -1238.88,
-     "u": -0.63,
+     "value": -1271.64,
+     "u": -33.39,
      "play": "dayShort"
     },
     {
      "ticker": "LNC",
      "side": "short",
-     "value": -1238.87,
-     "u": -0.62,
+     "value": -1255.04,
+     "u": -16.79,
      "play": "dayShort"
     }
    ]
@@ -25293,6 +25275,127 @@
      "LEGN short (1.238,25 $)",
      "LNC short (1.238,25 $)"
     ]
+   },
+   {
+    "at": "2026-12-14T09:42:12-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 710.54,
+    "spyChangePct": 0.74,
+    "qqqChangePct": 1.28,
+    "totalValue": 2458.14,
+    "benchmarkValue": 2940.37,
+    "leverage": 3.03,
+    "marginBuffer": 2085.69,
+    "positions": [
+     {
+      "ticker": "KNSL",
+      "side": "long",
+      "price": 394.93,
+      "dayChangePct": 0.29,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SLS",
+      "side": "long",
+      "price": 14.92,
+      "dayChangePct": -9.9,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BEKE",
+      "side": "long",
+      "price": 18.51,
+      "dayChangePct": -3.39,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ORKA",
+      "side": "short",
+      "price": 117.415,
+      "dayChangePct": 24.82,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LEGN",
+      "side": "short",
+      "price": 16.6,
+      "dayChangePct": -1.13,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LNC",
+      "side": "short",
+      "price": 36.7756,
+      "dayChangePct": 7.47,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,03x, SPY +%0,74; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-14T09:47:15-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 711.04,
+    "spyChangePct": 0.82,
+    "qqqChangePct": 1.4,
+    "totalValue": 2517.49,
+    "benchmarkValue": 2942.44,
+    "leverage": 2.492,
+    "marginBuffer": 2203.8,
+    "positions": [
+     {
+      "ticker": "KNSL",
+      "side": "long",
+      "price": 395.24,
+      "dayChangePct": 0.37,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SLS",
+      "side": "long",
+      "price": 15.27,
+      "dayChangePct": -7.79,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BEKE",
+      "side": "long",
+      "price": 18.52,
+      "dayChangePct": -3.34,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ORKA",
+      "side": "short",
+      "price": 116.635,
+      "dayChangePct": 23.99,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LNC",
+      "side": "short",
+      "price": 37.27,
+      "dayChangePct": 8.91,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "LEGN short kapatıldı (1.176,93 $)"
+    ]
    }
   ]
  },
@@ -31204,8 +31307,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 51.53,
-   "shortTermRealized": -498.82
+   "commissions": 51.88,
+   "shortTermRealized": -437.84
   }
  },
  "evalHistory": [
@@ -31481,19 +31584,19 @@
    "last": "2026-12-11"
   },
   "dayShort": {
-   "closed": 33,
-   "wins": 18,
-   "pl": -169.8,
+   "closed": 34,
+   "wins": 19,
+   "pl": -108.82,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-11"
+   "last": "2026-12-14"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-14T09:35:31-05:00",
+  "asOf": "2026-12-14T09:47:15-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -31595,20 +31698,20 @@
   "daysElapsed": 12,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -17.65,
-  "spyReturnPct": -2.09,
-  "excessPct": -15.56,
+  "returnPct": -16.08,
+  "spyReturnPct": -1.92,
+  "excessPct": -14.16,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -21.6,
+  "drawdownNowPct": -20.11,
   "trades": {
-   "closed": 66,
-   "wins": 33,
-   "winRatePct": 50.0,
-   "avgWin": 37.66,
+   "closed": 67,
+   "wins": 34,
+   "winRatePct": 50.7,
+   "avgWin": 38.35,
    "avgLoss": -52.78,
-   "profitFactor": 0.71,
-   "realizedPL": -498.82
+   "profitFactor": 0.75,
+   "realizedPL": -437.84
   },
   "monthly": [
    {
@@ -31619,9 +31722,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -17.73,
-    "spyPct": -3.04,
-    "excessPct": -14.69
+    "returnPct": -16.16,
+    "spyPct": -2.87,
+    "excessPct": -13.29
    }
   ],
   "uptime": {
@@ -31637,7 +31740,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -15.56,
+    "value": -14.16,
     "unit": "pct"
    },
    {
