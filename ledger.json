@@ -139,329 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 1297.0,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "KNSL",
-    "name": "Kinsale Capital Group, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 3.1338,
-    "avgCost": 395.1275,
-    "costBasis": 1238.25,
-    "lastPrice": 397.76,
-    "lastPriceAt": "2026-12-14T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/KNSL/"
-    },
-    "marketValue": 1246.5,
-    "exposure": 1246.5,
-    "unrealized": 8.25,
-    "unrealizedPct": 0.67,
-    "openedAt": "2026-12-14",
-    "openedTs": "2026-12-14T09:35:00-05:00",
-    "lastAddDate": "2026-12-14",
-    "stopPrice": null,
-    "extremeSinceEntry": 394.92999267578125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): KNSL (Kinsale Capital Group, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,92, son 20 gün +%1,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.238,26 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 414.8839,
-    "exitDate": "2026-12-14",
-    "rank": 1,
-    "pick": {
-     "t": "KNSL",
-     "n": "Kinsale Capital Group, Inc.",
-     "ex": "N",
-     "cap": 8.86,
-     "dv": 75.7,
-     "prevClose": 393.81,
-     "ref": 378.36,
-     "gap": -0.03923,
-     "mom": 0.01018,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03923,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,92, son 20 gün +%1,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.33,
-    "lastBarTs": "2026-12-14T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SLS",
-    "name": "SELLAS Life Sciences Group, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 83.2306,
-    "avgCost": 14.8774,
-    "costBasis": 1238.25,
-    "lastPrice": 14.265,
-    "lastPriceAt": "2026-12-14T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SLS/"
-    },
-    "marketValue": 1187.28,
-    "exposure": 1187.28,
-    "unrealized": -50.97,
-    "unrealizedPct": -4.12,
-    "openedAt": "2026-12-14",
-    "openedTs": "2026-12-14T09:35:00-05:00",
-    "lastAddDate": "2026-12-14",
-    "stopPrice": null,
-    "extremeSinceEntry": 14.869999885559082,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): SLS (SELLAS Life Sciences Group, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,31, son 20 gün +%106,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.238,26 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 15.6213,
-    "exitDate": "2026-12-14",
-    "rank": 2,
-    "pick": {
-     "t": "SLS",
-     "n": "SELLAS Life Sciences Group, Inc.",
-     "ex": "Q",
-     "cap": 3.6,
-     "dv": 289.9,
-     "prevClose": 16.57,
-     "ref": 16.021,
-     "gap": -0.03313,
-     "mom": 1.06351,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03313,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,31, son 20 gün +%106,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.36,
-    "lastBarTs": "2026-12-14T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "BEKE",
-    "name": "KE Holdings Inc",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 66.8268,
-    "avgCost": 18.5293,
-    "costBasis": 1238.25,
-    "lastPrice": 18.505,
-    "lastPriceAt": "2026-12-14T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/BEKE/"
-    },
-    "marketValue": 1236.63,
-    "exposure": 1236.63,
-    "unrealized": -1.62,
-    "unrealizedPct": -0.13,
-    "openedAt": "2026-12-14",
-    "openedTs": "2026-12-14T09:35:00-05:00",
-    "lastAddDate": "2026-12-14",
-    "stopPrice": null,
-    "extremeSinceEntry": 18.520000457763672,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): BEKE (KE Holdings Inc). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,95, son 20 gün +%8,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.238,26 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 19.4558,
-    "exitDate": "2026-12-14",
-    "rank": 3,
-    "pick": {
-     "t": "BEKE",
-     "n": "KE Holdings Inc",
-     "ex": "N",
-     "cap": 20.12,
-     "dv": 80.2,
-     "prevClose": 19.155,
-     "ref": 18.59,
-     "gap": -0.0295,
-     "mom": 0.08527,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.0295,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,95, son 20 gün +%8,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.83,
-    "lastBarTs": "2026-12-14T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ORKA",
-    "name": "Oruka Therapeutics, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 10.9027,
-    "avgCost": 113.5732,
-    "costBasis": 1238.25,
-    "lastPrice": 112.0,
-    "lastPriceAt": "2026-12-14T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ORKA/"
-    },
-    "marketValue": -1221.1,
-    "exposure": 1221.1,
-    "unrealized": 17.15,
-    "unrealizedPct": 1.39,
-    "openedAt": "2026-12-14",
-    "openedTs": "2026-12-14T09:35:00-05:00",
-    "lastAddDate": "2026-12-14",
-    "stopPrice": null,
-    "extremeSinceEntry": 113.62999725341797,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): ORKA (Oruka Therapeutics, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%10,62, son 20 gün −%10,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.238,26 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 107.8945,
-    "exitDate": "2026-12-14",
-    "rank": 1,
-    "pick": {
-     "t": "ORKA",
-     "n": "Oruka Therapeutics, Inc.",
-     "ex": "Q",
-     "cap": 6.38,
-     "dv": 108.7,
-     "prevClose": 94.07,
-     "ref": 104.06,
-     "gap": 0.1062,
-     "mom": -0.10401,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.1062,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%10,62, son 20 gün −%10,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.06,
-    "lastBarTs": "2026-12-14T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "LNC",
-    "name": "Lincoln National Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 33.6742,
-    "avgCost": 36.7716,
-    "costBasis": 1238.25,
-    "lastPrice": 36.95,
-    "lastPriceAt": "2026-12-14T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/LNC/"
-    },
-    "marketValue": -1244.26,
-    "exposure": 1244.26,
-    "unrealized": -6.01,
-    "unrealizedPct": -0.49,
-    "openedAt": "2026-12-14",
-    "openedTs": "2026-12-14T09:35:00-05:00",
-    "lastAddDate": "2026-12-14",
-    "stopPrice": null,
-    "extremeSinceEntry": 36.790000915527344,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): LNC (Lincoln National Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,76, son 20 gün −%18,1, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.238,26 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 34.933,
-    "exitDate": "2026-12-14",
-    "rank": 3,
-    "pick": {
-     "t": "LNC",
-     "n": "Lincoln National Corporation",
-     "ex": "N",
-     "cap": 6.52,
-     "dv": 73.8,
-     "prevClose": 34.22,
-     "ref": 35.85,
-     "gap": 0.04763,
-     "mom": -0.18134,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.04763,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%4,76, son 20 gün −%18,1, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.21,
-    "lastBarTs": "2026-12-14T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -437.84,
+  "cash": 2502.93,
+  "positions": [],
+  "realizedPL": -470.15,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 94.87,
-   "commission": 48.77,
-   "fees": 3.11,
+   "slippage": 97.9169,
+   "commission": 50.52,
+   "fees": 3.25,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3670.41,
-  "shortValue": 2465.36,
-  "positionsValue": 1205.05,
-  "totalValue": 2502.05,
-  "grossExposure": 6135.78,
-  "netExposure": 1205.05,
-  "leverage": 2.452,
-  "maintenanceReq": 306.79,
-  "marginBuffer": 2195.26,
-  "regTInitialReq": 613.58,
-  "regTExcess": 1888.47,
-  "buyingPower": 18884.72,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2502.93,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2502.93,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2502.93,
+  "buyingPower": 25029.3,
   "marginEligible": true,
-  "closeoutMovePct": 35.78,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -497.95,
-  "totalPLPct": -16.6,
-  "twrPct": -16.6,
-  "asOf": "2026-12-14T15:45:41-05:00",
-  "benchmarkPrice": 700.26,
-  "benchmarkValue": 2897.83,
-  "benchmarkTwrPct": -3.41
+  "totalPL": -497.07,
+  "totalPLPct": -16.57,
+  "twrPct": -16.57,
+  "asOf": "2026-12-14T15:55:46-05:00",
+  "benchmarkPrice": 698.92,
+  "benchmarkValue": 2892.3,
+  "benchmarkTwrPct": -3.59
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -476,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 635.75,
-   "at": "2026-12-14T15:45:00-05:00",
-   "ddPct": -16.31,
+   "price": 633.67,
+   "at": "2026-12-14T15:55:00-05:00",
+   "ddPct": -16.59,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -515,7 +229,7 @@
     "2026-12-14"
    ]
   },
-  "lastRunAt": "2026-12-14T15:45:41-05:00",
+  "lastRunAt": "2026-12-14T15:55:46-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-14",
@@ -6785,6 +6499,206 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261214-08",
+   "ts": "2026-12-14T15:55:46-05:00",
+   "date": "2026-12-14",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "KNSL",
+   "name": "KNSL",
+   "kind": "Hisse",
+   "shares": 3.1338,
+   "quotePrice": 397.33,
+   "quoteAt": "2026-12-14T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 397.1313,
+   "value": 1244.53,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/KNSL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: KNSL",
+     "url": "https://finance.yahoo.com/quote/KNSL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-14",
+   "by": "bot",
+   "realizedPL": 5.89,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261214-09",
+   "ts": "2026-12-14T15:55:46-05:00",
+   "date": "2026-12-14",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SLS",
+   "name": "SLS",
+   "kind": "Hisse",
+   "shares": 83.2306,
+   "quotePrice": 14.0501,
+   "quoteAt": "2026-12-14T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 14.0431,
+   "value": 1168.82,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SLS/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SLS",
+     "url": "https://finance.yahoo.com/quote/SLS/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-14",
+   "by": "bot",
+   "realizedPL": -69.84,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261214-10",
+   "ts": "2026-12-14T15:55:46-05:00",
+   "date": "2026-12-14",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "BEKE",
+   "name": "BEKE",
+   "kind": "Hisse",
+   "shares": 66.8268,
+   "quotePrice": 18.545,
+   "quoteAt": "2026-12-14T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 18.5357,
+   "value": 1238.68,
+   "commission": 0.35,
+   "fees": 0.05,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/BEKE/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: BEKE",
+     "url": "https://finance.yahoo.com/quote/BEKE/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-14",
+   "by": "bot",
+   "realizedPL": 0.03,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261214-11",
+   "ts": "2026-12-14T15:55:46-05:00",
+   "date": "2026-12-14",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "ORKA",
+   "name": "ORKA",
+   "kind": "Hisse",
+   "shares": 10.9027,
+   "quotePrice": 110.21,
+   "quoteAt": "2026-12-14T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 110.2651,
+   "value": 1202.19,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ORKA/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ORKA",
+     "url": "https://finance.yahoo.com/quote/ORKA/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-14",
+   "by": "bot",
+   "realizedPL": 35.72,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261214-12",
+   "ts": "2026-12-14T15:55:46-05:00",
+   "date": "2026-12-14",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "LNC",
+   "name": "LNC",
+   "kind": "Hisse",
+   "shares": 33.6742,
+   "quotePrice": 36.865,
+   "quoteAt": "2026-12-14T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 36.8834,
+   "value": 1242.02,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/LNC/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: LNC",
+     "url": "https://finance.yahoo.com/quote/LNC/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-14",
+   "by": "bot",
+   "realizedPL": -4.11,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -6955,54 +6869,18 @@
   },
   {
    "date": "2026-12-14",
-   "at": "2026-12-14T15:45:41-05:00",
-   "totalValue": 2502.05,
-   "cash": 1297.0,
-   "positionsValue": 1205.05,
-   "plPct": -16.6,
-   "twrPct": -16.6,
+   "at": "2026-12-14T15:55:46-05:00",
+   "totalValue": 2502.93,
+   "cash": 2502.93,
+   "positionsValue": 0.0,
+   "plPct": -16.57,
+   "twrPct": -16.57,
    "netDeposits": 3000.0,
-   "leverage": 2.452,
-   "benchmarkPrice": 700.26,
-   "benchmarkValue": 2897.83,
-   "qqqPrice": 635.75,
-   "holdings": [
-    {
-     "ticker": "KNSL",
-     "side": "long",
-     "value": 1246.5,
-     "u": 8.25,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SLS",
-     "side": "long",
-     "value": 1187.28,
-     "u": -50.97,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "BEKE",
-     "side": "long",
-     "value": 1236.63,
-     "u": -1.62,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "ORKA",
-     "side": "short",
-     "value": -1221.1,
-     "u": 17.15,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "LNC",
-     "side": "short",
-     "value": -1244.26,
-     "u": -6.01,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 698.92,
+   "benchmarkValue": 2892.3,
+   "qqqPrice": 633.67,
+   "holdings": []
   }
  ],
  "checks": {
@@ -29316,6 +29194,82 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,45x, SPY −%0,71; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-14T15:50:44-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 699.91,
+    "spyChangePct": -0.76,
+    "qqqChangePct": -0.83,
+    "totalValue": 2498.24,
+    "benchmarkValue": 2896.38,
+    "leverage": 2.446,
+    "marginBuffer": 2192.73,
+    "positions": [
+     {
+      "ticker": "KNSL",
+      "side": "long",
+      "price": 397.31,
+      "dayChangePct": 0.9,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SLS",
+      "side": "long",
+      "price": 14.085,
+      "dayChangePct": -14.95,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BEKE",
+      "side": "long",
+      "price": 18.53,
+      "dayChangePct": -3.29,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ORKA",
+      "side": "short",
+      "price": 110.86,
+      "dayChangePct": 17.85,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LNC",
+      "side": "short",
+      "price": 36.995,
+      "dayChangePct": 8.11,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,45x, SPY −%0,76; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-14T15:55:46-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 698.92,
+    "spyChangePct": -0.9,
+    "qqqChangePct": -1.08,
+    "totalValue": 2502.93,
+    "benchmarkValue": 2892.3,
+    "leverage": 0.0,
+    "marginBuffer": 2502.93,
+    "positions": [],
+    "actions": [
+     "KNSL long kapatıldı (1.244,53 $)",
+     "SLS long kapatıldı (1.168,82 $)",
+     "BEKE long kapatıldı (1.238,68 $)",
+     "ORKA short kapatıldı (1.202,19 $)",
+     "LNC short kapatıldı (1.242,02 $)"
+    ]
    }
   ]
  },
@@ -34750,7 +34704,7 @@
    "date": "2026-12-14",
    "at": "2026-12-14T09:35:31-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 28,67 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -34760,7 +34714,8 @@
     "LONG BEKE 1.238,26 $, hedef 19,46 $ (Açılış boşluk −%2,95, son 20 gün +%8,5, 200 günlük ortalamanın üstünde).",
     "SHORT ORKA 1.238,26 $, hedef 107,89 $ (Açılış boşluk +%10,62, son 20 gün −%10,4, 200 günlük ortalamanın üstünde).",
     "SHORT LEGN 1.238,26 $, hedef 16,08 $ (Açılış boşluk +%7,00, son 20 gün −%9,5, 200 günlük ortalamanın altında).",
-    "SHORT LNC 1.238,26 $, hedef 34,93 $ (Açılış boşluk +%4,76, son 20 gün −%18,1, 200 günlük ortalamanın altında)."
+    "SHORT LNC 1.238,26 $, hedef 34,93 $ (Açılış boşluk +%4,76, son 20 gün −%18,1, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu 28,67 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -35227,8 +35182,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 51.88,
-   "shortTermRealized": -437.84
+   "commissions": 53.77,
+   "shortTermRealized": -470.15
   }
  },
  "evalHistory": [
@@ -35496,17 +35451,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 33,
-   "wins": 15,
-   "pl": -329.02,
+   "closed": 36,
+   "wins": 17,
+   "pl": -392.94,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-11"
+   "last": "2026-12-14"
   },
   "dayShort": {
-   "closed": 34,
-   "wins": 19,
-   "pl": -108.82,
+   "closed": 36,
+   "wins": 20,
+   "pl": -77.21,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-14"
@@ -35516,7 +35471,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-14T15:45:41-05:00",
+  "asOf": "2026-12-14T15:55:46-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -35618,20 +35573,20 @@
   "daysElapsed": 12,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -16.6,
-  "spyReturnPct": -3.41,
-  "excessPct": -13.19,
+  "returnPct": -16.57,
+  "spyReturnPct": -3.59,
+  "excessPct": -12.98,
   "maxDrawdownPct": -24.15,
   "maxDrawdownAt": "2026-12-03T10:58:26-05:00",
-  "drawdownNowPct": -20.6,
+  "drawdownNowPct": -20.57,
   "trades": {
-   "closed": 67,
-   "wins": 34,
-   "winRatePct": 50.7,
-   "avgWin": 38.35,
-   "avgLoss": -52.78,
-   "profitFactor": 0.75,
-   "realizedPL": -437.84
+   "closed": 72,
+   "wins": 37,
+   "winRatePct": 51.4,
+   "avgWin": 36.36,
+   "avgLoss": -51.87,
+   "profitFactor": 0.74,
+   "realizedPL": -470.15
   },
   "monthly": [
    {
@@ -35642,9 +35597,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -16.68,
-    "spyPct": -4.34,
-    "excessPct": -12.34
+    "returnPct": -16.65,
+    "spyPct": -4.53,
+    "excessPct": -12.12
    }
   ],
   "uptime": {
@@ -35660,7 +35615,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -13.19,
+    "value": -12.98,
     "unit": "pct"
    },
    {
