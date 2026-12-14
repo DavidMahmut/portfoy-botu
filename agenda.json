@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T17:11-05:00",
+ "asOf": "2026-12-14T17:41-05:00",
  "week": {
   "start": "2026-12-14",
   "end": "2026-12-18",
@@ -200,10 +200,10 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 105.909,
+   "price": 105.903,
    "prev": 105.51,
    "date": "2026-12-14",
-   "d1": 0.38,
+   "d1": 0.37,
    "w1": 1.21,
    "chgUnit": "%",
    "spark": [
@@ -221,7 +221,7 @@
     104.65,
     105.67,
     105.51,
-    105.909
+    105.903
    ]
   },
   {
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 46398.9805,
+   "price": 45684.1914,
    "prev": 47585.7734,
    "date": "2026-12-14",
-   "d1": -2.49,
-   "w1": -7.98,
+   "d1": -4.0,
+   "w1": -9.39,
    "chgUnit": "%",
    "spark": [
     59535.6602,
@@ -407,7 +407,7 @@
     46930.4453,
     47602.0625,
     47585.7734,
-    46398.9805
+    45684.1914
    ]
   },
   {
@@ -417,11 +417,11 @@
    "unit": "",
    "dec": 4,
    "why": "Doların avroya karşı değeri.",
-   "price": 1.0745,
+   "price": 1.0747,
    "prev": 1.0762,
    "date": "2026-12-14",
-   "d1": -0.16,
-   "w1": -0.71,
+   "d1": -0.14,
+   "w1": -0.69,
    "chgUnit": "%",
    "spark": [
     1.0908,
@@ -438,7 +438,7 @@
     1.0866,
     1.0892,
     1.0762,
-    1.0745
+    1.0747
    ]
   },
   {
@@ -448,10 +448,10 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.186,
+   "price": 51.1883,
    "prev": 51.1839,
    "date": "2026-12-14",
-   "d1": 0.0,
+   "d1": 0.01,
    "w1": 0.41,
    "chgUnit": "%",
    "spark": [
@@ -469,11 +469,11 @@
     51.0648,
     51.0024,
     51.1839,
-    51.186
+    51.1883
    ]
   }
  ],
- "marketsAt": "2026-12-14T17:11-05:00",
+ "marketsAt": "2026-12-14T17:41-05:00",
  "econ": [
   {
    "at": "2026-12-15T08:30-05:00",
@@ -896,6 +896,35 @@
   {
    "at": "2026-12-17T08:30-05:00",
    "day": "2026-12-17",
+   "name": "Initial Jobless Clm",
+   "tr": "Haftalık işsizlik başvuruları",
+   "imp": 2,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": 193.0,
+   "unit": "",
+   "why": "İş piyasasının en güncel göstergesi; her perşembe 08:30.",
+   "more": [
+    {
+     "name": "Cont Jobless Clm",
+     "actual": null,
+     "expected": null,
+     "last": 1.66,
+     "unit": ""
+    },
+    {
+     "name": "Jobless Clm 4Wk Avg",
+     "actual": null,
+     "expected": null,
+     "last": 191.75,
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "at": "2026-12-17T08:30-05:00",
+   "day": "2026-12-17",
    "name": "Housing Starts Number",
    "tr": "Konut başlangıçları / inşaat izinleri",
    "imp": 1,
@@ -905,7 +934,22 @@
    "last": 1.31,
    "unit": "",
    "why": null,
-   "more": []
+   "more": [
+    {
+     "name": "Building Permits: Number",
+     "actual": null,
+     "expected": null,
+     "last": 1.3,
+     "unit": ""
+    },
+    {
+     "name": "Build Permits: Change MM",
+     "actual": null,
+     "expected": null,
+     "last": -7.2,
+     "unit": "%"
+    }
+   ]
   },
   {
    "at": "2026-12-17T08:30-05:00",
@@ -919,7 +963,15 @@
    "last": 1.1,
    "unit": "%",
    "why": null,
-   "more": []
+   "more": [
+    {
+     "name": "Export Prices MM",
+     "actual": null,
+     "expected": null,
+     "last": 1.1,
+     "unit": "%"
+    }
+   ]
   },
   {
    "at": "2026-12-17T08:30-05:00",
@@ -939,6 +991,13 @@
      "actual": null,
      "expected": null,
      "last": 33.6,
+     "unit": ""
+    },
+    {
+     "name": "Philly Fed Capex Index",
+     "actual": null,
+     "expected": null,
+     "last": 18.9,
      "unit": ""
     },
     {
@@ -1152,19 +1211,8 @@
    "more": []
   }
  ],
- "econAt": "2026-12-14T17:11-05:00",
+ "econAt": "2026-12-14T17:41-05:00",
  "earnings": [
-  {
-   "t": "ORCL",
-   "name": "Oracle Corporation",
-   "capB": 307.5,
-   "day": "2026-12-14",
-   "when": "kapanıştan sonra",
-   "event": "Q2 2027 Earnings Announcement",
-   "epsEst": 1.89,
-   "epsActual": null,
-   "surprisePct": null
-  },
   {
    "t": "HEI",
    "name": "HEICO Corporation",
@@ -1309,7 +1357,7 @@
    "surprisePct": null
   }
  ],
- "earningsAt": "2026-12-14T17:11-05:00",
+ "earningsAt": "2026-12-14T17:41-05:00",
  "ipos": [
   {
    "t": "AASE",
@@ -1377,7 +1425,7 @@
    "sizeM": null
   }
  ],
- "iposAt": "2026-12-14T17:11-05:00",
+ "iposAt": "2026-12-14T17:41-05:00",
  "special": [
   {
    "day": "2026-12-18",
