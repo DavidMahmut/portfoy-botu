@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-15T13:39:56-05:00",
+ "asOf": "2026-12-15T14:10:08-05:00",
  "sections": [
   {
    "ticker": "MTD",
    "name": "Mettler-Toledo International, Inc.",
    "role": "long",
-   "dayChangePct": -2.52,
-   "unrealizedPct": -0.21,
+   "dayChangePct": -2.71,
+   "unrealizedPct": -0.4,
    "items": [
     {
      "title": "Is Mettler-Toledo Stock Outperforming the Dow?",
@@ -24,8 +24,8 @@
    "ticker": "SPOT",
    "name": "Spotify Technology S.A.",
    "role": "long",
-   "dayChangePct": -0.78,
-   "unrealizedPct": 0.77,
+   "dayChangePct": -0.57,
+   "unrealizedPct": 0.98,
    "items": [
     {
      "title": "BL vs. SPOT: Which Stock Is the Better Value Option?",
@@ -61,16 +61,16 @@
    "ticker": "CNK",
    "name": "Cinemark Holdings Inc Cinemark Holdings, Inc.",
    "role": "long",
-   "dayChangePct": -3.9,
-   "unrealizedPct": -4.11,
+   "dayChangePct": -4.48,
+   "unrealizedPct": -4.69,
    "items": []
   },
   {
    "ticker": "CGON",
    "name": "CG Oncology, Inc.",
    "role": "short",
-   "dayChangePct": -0.43,
-   "unrealizedPct": 2.26,
+   "dayChangePct": 0.53,
+   "unrealizedPct": 1.32,
    "items": [
     {
      "title": "5 Stocks With Heavy Insider Buying Found Using a Simple SEC Filing Trick",
@@ -89,20 +89,9 @@
    "ticker": "RLAY",
    "name": "Relay Therapeutics, Inc.",
    "role": "short",
-   "dayChangePct": 15.83,
-   "unrealizedPct": -2.4,
+   "dayChangePct": 14.79,
+   "unrealizedPct": -1.47,
    "items": [
-    {
-     "title": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
-     "summary": "The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings.",
-     "publisher": "Investor's Business Daily",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-     "at": "2026-12-15T12:33-05:00",
-     "tags": [
-      "Fed & rates",
-      "Earnings"
-     ]
-    },
     {
      "title": "RLAY Stock Surges To Near 4-Year Highs – BofA Sees ‘Best-In-Class’ Potential In Zovegalisib For Vascular Anomalies",
      "summary": "BofA raised its price target on Relay Therapeutics to $30 from $25 and maintained a ‘Buy’ rating, according to TheFly.",
@@ -128,6 +117,16 @@
      "url": "https://www.tikr.com/blog/relay-therapeutics-soars-16-on-75-response-rate-and-accelerated-fda-approval-path?ref=yahoofinance&tlnk=yf-261215-hqqx7hx5",
      "at": "2026-12-15T11:54-05:00",
      "tags": []
+    },
+    {
+     "title": "Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions",
+     "summary": "Relay Therapeutics (NASDAQ:RLAY) announced Monday updated interim clinical data from its ongoing Phase 2 ReInspire trial evaluating zovegalisib in PIK3CA-driven vascular anomalies.The company also outlined a potential accelerated regulatory pathway with the U.…",
+     "publisher": "Benzinga",
+     "url": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-outlines-accelerated-fda-123349112.html",
+     "at": "2026-12-15T07:33-05:00",
+     "tags": [
+      "Policy & politics"
+     ]
     }
    ]
   },
@@ -135,8 +134,8 @@
    "ticker": "KOD",
    "name": "Kodiak Sciences Inc",
    "role": "short",
-   "dayChangePct": 7.59,
-   "unrealizedPct": -5.9,
+   "dayChangePct": 6.39,
+   "unrealizedPct": -4.72,
    "items": [
     {
      "title": "Kodiak Sciences shares rise as Keyzelody meets goals in Phase 3 eye disease trial",
@@ -423,13 +422,15 @@
  ],
  "market": [
   {
-   "title": "Producer price data adds to Wall Street's rate worries",
-   "summary": "US stocks came under renewed pressure Tuesday after November producer price data showed underlying inflation remained stubborn, reinforcing concerns that the Federal Reserve may have little room to ease monetary policy. The Dow Jones Industrial Average fell mo…",
-   "publisher": "Proactive",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103610/producer-price-data-adds-to-wall-street-s-rate-worries-1103610.html",
-   "at": "2026-12-15T13:04-05:00",
+   "title": "Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
+   "summary": "The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings.",
+   "publisher": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+   "at": "2026-12-15T13:41-05:00",
    "tags": [
-    "Fed & rates"
+    "Fed & rates",
+    "Earnings",
+    "AI & chips"
    ]
   },
   {
@@ -546,38 +547,164 @@
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-15T13:39:56-05:00",
+  "asOf": "2026-12-15T14:10:08-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
   "errors": [],
   "feedCounts": {
    "Piyasa haberleri": 7,
-   "Tüm yazılar": 28
+   "Tüm yazılar": 27
   },
   "market": [
    {
-    "title": "Ladenburg Thalmann expects Callaway Golf to rally with its business focus narrowed",
-    "url": "https://seekingalpha.com/news/4682797-ladenburg-thalmann-expects-callaway-golf-to-rally-with-its-business-focus-narrowed",
-    "at": "2026-12-15T13:35-05:00",
+    "title": "iShares Russell 2000 Growth ETF declares quarterly distribution of $0.5767",
+    "url": "https://seekingalpha.com/news/4682944-ishares-russell-2000-growth-etf-declares-quarterly-distribution-of-05767",
+    "at": "2026-12-15T14:07-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
    },
    {
-    "title": "iShares MSCI USA Small-Cap Min Vol Factor ETF declares quarterly distribution of $0.1815",
-    "url": "https://seekingalpha.com/news/4682919-ishares-msci-usa-small-cap-min-vol-factor-etf-declares-quarterly-distribution-of-01815",
-    "at": "2026-12-15T13:35-05:00",
+    "title": "iShares Russell 2000 Value ETF declares quarterly distribution of $1.2110",
+    "url": "https://seekingalpha.com/news/4682943-ishares-russell-2000-value-etf-declares-quarterly-distribution-of-12110",
+    "at": "2026-12-15T14:06-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
    },
    {
-    "title": "Forum Energy Technologies, Greenfire Resources among small-cap energy stocks with strongest momentum grades",
-    "url": "https://seekingalpha.com/news/4682812-forum-energy-technologies-greenfire-resources-among-small-cap-energy-stocks-with-strongest-momentum-grades",
-    "at": "2026-12-15T13:35-05:00",
+    "title": "BlackBerry climbs 6% amid FIPS 140-3 encryption validation",
+    "url": "https://seekingalpha.com/news/4682924-blackberry-climbs-6-percent-amid-fips-140minus-3-encryption-validation",
+    "at": "2026-12-15T14:06-05:00",
     "kind": "news",
     "symbols": [],
+    "author": null
+   },
+   {
+    "title": "iShares Russell 2000 ETF declares quarterly distribution of $1.0540",
+    "url": "https://seekingalpha.com/news/4682942-ishares-russell-2000-etf-declares-quarterly-distribution-of-10540",
+    "at": "2026-12-15T14:06-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "iShares Russell Top 200 ETF declares quarterly distribution of $0.5350",
+    "url": "https://seekingalpha.com/news/4682941-ishares-russell-top-200-etf-declares-quarterly-distribution-of-05350",
+    "at": "2026-12-15T14:05-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "iShares Russell 1000 Growth ETF declares quarterly distribution of $0.1405",
+    "url": "https://seekingalpha.com/news/4682940-ishares-russell-1000-growth-etf-declares-quarterly-distribution-of-01405",
+    "at": "2026-12-15T14:04-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "iShares Russell 1000 Value ETF declares quarterly distribution of $1.2609",
+    "url": "https://seekingalpha.com/news/4682939-ishares-russell-1000-value-etf-declares-quarterly-distribution-of-12609",
+    "at": "2026-12-15T14:04-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss Transcript",
+    "url": "https://seekingalpha.com/article/4978002-absci-corporation-absi-discusses-interim-headline-trial-data-for-absminus-201-in-pattern-hair",
+    "at": "2026-12-15T14:04-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ABSI"
+    ],
+    "author": null
+   },
+   {
+    "title": "Stock Market Sleigh Ride: Inflation, Fed Uncertainty, And AI Volatility Close Out 2026",
+    "url": "https://seekingalpha.com/article/4978042-stock-market-sleigh-ride-inflation-fed-uncertainty-ai-volatility-close-out-2026",
+    "at": "2026-12-15T14:02-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "KBE",
+     "BAC",
+     "TFC",
+     "CFG",
+     "DAL",
+     "JPM"
+    ],
+    "author": null
+   },
+   {
+    "title": "Electrovaya: Down 75%, But Not Out Of Business (Earnings Review)",
+    "url": "https://seekingalpha.com/article/4978040-electrovaya-down-75-percent-but-not-out-of-business-earnings-review",
+    "at": "2026-12-15T13:51-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ELVA",
+     "ELVA:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "PetroTal Corp. (TAL:CA) Discusses Budget, Production Growth and Capital Investment Guidance Transcript",
+    "url": "https://seekingalpha.com/article/4978012-petrotal-corp-tal-ca-discusses-budget-production-growth-and-capital-investment-guidance",
+    "at": "2026-12-15T13:44-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "TAL:CA",
+     "PTALF"
+    ],
+    "author": null
+   },
+   {
+    "title": "Banco Santander, S.A. (SAN) Shareholder/Analyst Call Transcript",
+    "url": "https://seekingalpha.com/article/4978003-banco-santander-s-a-san-shareholder-analyst-call-transcript",
+    "at": "2026-12-15T13:44-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SAN",
+     "BCDRF"
+    ],
+    "author": null
+   },
+   {
+    "title": "Vecima Networks Inc. (VCM:CA) Shareholder/Analyst Call Prepared Remarks Transcript",
+    "url": "https://seekingalpha.com/article/4978043-vecima-networks-inc-vcm-ca-shareholder-analyst-call-prepared-remarks-transcript",
+    "at": "2026-12-15T13:44-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "VCM:CA",
+     "VNWTF"
+    ],
+    "author": null
+   },
+   {
+    "title": "AstraZeneca PLC (AZN) M&A Call Transcript",
+    "url": "https://seekingalpha.com/article/4977994-astrazeneca-plc-azn-m-and-a-call-transcript",
+    "at": "2026-12-15T13:44-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "AZN"
+    ],
+    "author": null
+   },
+   {
+    "title": "Market Chartbooks, November 2026 - It Pays To Play Outside Tech, For Now",
+    "url": "https://seekingalpha.com/article/4978046-market-chartbooks-november-2026-it-pays-to-play-outside-tech-for-now",
+    "at": "2026-12-15T13:40-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "AFMC",
+     "AFSM",
+     "ARKK",
+     "AVUV",
+     "BAPR",
+     "IVOO"
+    ],
     "author": null
    },
    {
@@ -588,14 +715,6 @@
     "symbols": [
      "MKSI"
     ],
-    "author": null
-   },
-   {
-    "title": "iShares PHLX Semiconductor ETF declares quarterly distribution of $0.1981",
-    "url": "https://seekingalpha.com/news/4682917-ishares-phlx-semiconductor-etf-declares-quarterly-distribution-of-01981",
-    "at": "2026-12-15T13:34-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -622,126 +741,12 @@
     "author": null
    },
    {
-    "title": "iShares MSCI USA ESG Select ETF declares quarterly distribution of $0.4816",
-    "url": "https://seekingalpha.com/news/4682916-ishares-msci-usa-esg-select-etf-declares-quarterly-distribution-of-04816",
-    "at": "2026-12-15T13:33-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "iShares ESG MSCI USA Leaders ETF declares quarterly distribution of $0.5124",
-    "url": "https://seekingalpha.com/news/4682915-ishares-esg-msci-usa-leaders-etf-declares-quarterly-distribution-of-05124",
-    "at": "2026-12-15T13:32-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "iShares US Small Cap Value Factor ETF declares quarterly distribution of $0.1584",
-    "url": "https://seekingalpha.com/news/4682914-ishares-us-small-cap-value-factor-etf-declares-quarterly-distribution-of-01584",
-    "at": "2026-12-15T13:31-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "AstraZeneca PLC (AZN) Rhythm Pharmaceuticals, Inc. - M&A Call - Slideshow",
     "url": "https://seekingalpha.com/article/4978054-astrazeneca-plc-azn-rhythm-pharmaceuticals-inc-m-and-a-call-slideshow",
     "at": "2026-12-15T13:31-05:00",
     "kind": "analysis",
     "symbols": [
      "AZN"
-    ],
-    "author": null
-   },
-   {
-    "title": "LSI Industries Inc. (LYTS) Discusses Category of One Strategic Value Creation Roadmap - Slideshow",
-    "url": "https://seekingalpha.com/article/4978053-lsi-industries-inc-lyts-discusses-category-of-one-strategic-value-creation-roadmap-slideshow",
-    "at": "2026-12-15T13:31-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "LYTS"
-    ],
-    "author": null
-   },
-   {
-    "title": "Ichor: The Stock Collapsed 75%, The Business Improved",
-    "url": "https://seekingalpha.com/article/4978032-ichor-the-stock-collapsed-75-percent-the-business-improved",
-    "at": "2026-12-15T13:27-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "ICHR"
-    ],
-    "author": null
-   },
-   {
-    "title": "Altria: Big Yield, Fair Value, And Intense 2026 Alpha (Downgrade)",
-    "url": "https://seekingalpha.com/article/4978031-altria-big-yield-fair-value-and-intense-2026-alpha-downgrade",
-    "at": "2026-12-15T13:24-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "MO"
-    ],
-    "author": null
-   },
-   {
-    "title": "MillerKnoll: A 50% Sector Discount And 3.9% Yield Backed By Iconic Design IP",
-    "url": "https://seekingalpha.com/article/4978030-millerknoll-a-50-percent-sector-discount-and-3-9-percent-yield-backed-by-iconic-design-ip",
-    "at": "2026-12-15T13:22-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "MLKN"
-    ],
-    "author": null
-   },
-   {
-    "title": "ValuEngine Weekly Market Commentary",
-    "url": "https://seekingalpha.com/article/4978041-valuengine-weekly-market-commentary",
-    "at": "2026-12-15T13:20-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "QQQM",
-     "SCHD",
-     "SPYM",
-     "VB",
-     "XLB",
-     "XLC"
-    ],
-    "author": null
-   },
-   {
-    "title": "Expro's $3.5 Billion Subsea Deal Would Give Baker Hughes A 47% Stake",
-    "url": "https://seekingalpha.com/article/4978029-expro-3-5-billion-subsea-deal-would-give-baker-hughes-a-47-percent-stake",
-    "at": "2026-12-15T13:17-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "FTI",
-     "OII",
-     "XPRO",
-     "BKR"
-    ],
-    "author": null
-   },
-   {
-    "title": "UNIQA Insurance Group AG (UNIXY) M&A Call Transcript",
-    "url": "https://seekingalpha.com/article/4977876-uniqa-insurance-group-ag-unixy-m-and-a-call-transcript",
-    "at": "2026-12-15T13:14-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "UNIXY"
-    ],
-    "author": null
-   },
-   {
-    "title": "Nomura Growth And Income Fund Q3 2026 Commentary",
-    "url": "https://seekingalpha.com/article/4978027-nomura-growth-and-income-fund-q3-2026-commentary",
-    "at": "2026-12-15T13:10-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "FGIPX",
-     "FGINX",
-     "FGIQX"
     ],
     "author": null
    }
@@ -842,39 +847,41 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-15T13:39:56-05:00"
+  "lastGood": "2026-12-15T14:10:08-05:00"
  },
  "digest": {
   "date": "2026-12-15",
   "title": "Daily brief — Tuesday, December 15, 2026",
-  "generatedAt": "2026-12-15T13:39-05:00",
+  "generatedAt": "2026-12-15T14:10-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -0.76%, Nasdaq 100 -0.11%, Dow -1.30%, Russell 2000 -0.94%. VIX 24.8; 10-yr yield 4.83% (-3 bp); WTI $75.95 (-2.03%); gold $3,738 (+1.30%). Tech led the market. Volatility is elevated (VIX above 20)."
+    "text": "S&P 500 -0.74%, Nasdaq 100 -0.10%, Dow -1.29%, Russell 2000 -0.92%. VIX 25.1; 10-yr yield 4.83% (-3 bp); WTI $75.85 (-2.15%); gold $3,740 (+1.36%). Tech led the market. Volatility is high (VIX above 20)."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $692.12) is 5.9% below its 200-day average ($735.39). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $692.27) is 5.9% below its 200-day average ($735.39). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,380.73 (-4.88% vs the previous close); cash $2,500.72; 6 positions, leverage 3.17x. Best holding today: RLAY +15.83%; weakest: CNK -3.90%."
+    "text": "Net value $2,388.37 (-4.58% vs the previous close); cash $2,500.72; 6 positions, leverage 3.15x. Best holding today: RLAY +14.79%; weakest: CNK -4.48%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Earnings (16), Fed & rates (8), AI & chips (5), Policy & politics (4)."
+    "text": "Earnings (16), Fed & rates (7), AI & chips (6), Policy & politics (5)."
    }
   ],
   "headlines": [
    {
-    "title": "Producer price data adds to Wall Street's rate worries",
-    "url": "https://www.proactiveinvestors.com/companies/news/1103610/producer-price-data-adds-to-wall-street-s-rate-worries-1103610.html",
-    "publisher": "Proactive",
-    "at": "2026-12-15T13:04-05:00",
-    "summary": "US stocks came under renewed pressure Tuesday after November producer price data showed underlying inflation remained stubborn, reinforcing concerns that the Federal Reserve may have little room to ea…",
+    "title": "Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
+    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+    "publisher": "Investor's Business Daily",
+    "at": "2026-12-15T13:41-05:00",
+    "summary": "The Dow Jones index falls Tuesday on wholesale inflation worries.",
     "tags": [
-     "Fed & rates"
+     "Fed & rates",
+     "Earnings",
+     "AI & chips"
     ]
    },
    {
@@ -911,21 +918,21 @@
   "movers": [
    {
     "ticker": "RLAY",
-    "changePct": 15.83,
-    "title": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
-    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-    "publisher": "Investor's Business Daily"
+    "changePct": 14.79,
+    "title": "RLAY Stock Surges To Near 4-Year Highs – BofA Sees ‘Best-In-Class’ Potential In Zovegalisib For Vascular Anomalies",
+    "url": "https://stocktwits.com/news-articles/markets/equity/rlay-stock-surges-to-near-4-year-highs-bof-a-sees-best-in-class-potential-in-zovegalisib-for-vascular-anomalies/cN5yJPORabN",
+    "publisher": "Stocktwits"
    },
    {
     "ticker": "KOD",
-    "changePct": 7.59,
+    "changePct": 6.39,
     "title": "Kodiak Sciences shares rise as Keyzelody meets goals in Phase 3 eye disease trial",
     "url": "https://www.proactiveinvestors.com/companies/news/1103601/kodiak-sciences-shares-rise-as-keyzelody-meets-goals-in-phase-3-eye-disease-trial-1103601.html",
     "publisher": "Proactive"
    },
    {
     "ticker": "CNK",
-    "changePct": -3.9,
+    "changePct": -4.48,
     "title": null,
     "url": null,
     "publisher": null
