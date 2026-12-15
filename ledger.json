@@ -139,396 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2500.72,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "MTD",
-    "name": "Mettler-Toledo International, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 0.7702,
-    "avgCost": 1624.832,
-    "costBasis": 1251.45,
-    "lastPrice": 1616.47,
-    "lastPriceAt": "2026-12-15T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MTD/"
-    },
-    "marketValue": 1245.01,
-    "exposure": 1245.01,
-    "unrealized": -6.44,
-    "unrealizedPct": -0.51,
-    "openedAt": "2026-12-15",
-    "openedTs": "2026-12-15T09:35:00-05:00",
-    "lastAddDate": "2026-12-15",
-    "stopPrice": null,
-    "extremeSinceEntry": 1624.02001953125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): MTD (Mettler-Toledo International, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,58, son 20 gün −%4,3, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.251,46 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 1706.0736,
-    "exitDate": "2026-12-15",
-    "rank": 1,
-    "pick": {
-     "t": "MTD",
-     "n": "Mettler-Toledo International, Inc.",
-     "ex": "N",
-     "cap": 33.1,
-     "dv": 238.9,
-     "prevClose": 1663.54,
-     "ref": 1603.9557,
-     "gap": -0.03582,
-     "mom": -0.04334,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.03582,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,58, son 20 gün −%4,3, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.25,
-    "lastBarTs": "2026-12-15T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SPOT",
-    "name": "Spotify Technology S.A.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 2.0512,
-    "avgCost": 610.1049,
-    "costBasis": 1251.45,
-    "lastPrice": 616.68,
-    "lastPriceAt": "2026-12-15T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SPOT/"
-    },
-    "marketValue": 1264.93,
-    "exposure": 1264.93,
-    "unrealized": 13.48,
-    "unrealizedPct": 1.08,
-    "openedAt": "2026-12-15",
-    "openedTs": "2026-12-15T09:35:00-05:00",
-    "lastAddDate": "2026-12-15",
-    "stopPrice": null,
-    "extremeSinceEntry": 609.7999877929688,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): SPOT (Spotify Technology S.A.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,01, son 20 gün +%1,1, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.251,46 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 640.6101,
-    "exitDate": "2026-12-15",
-    "rank": 2,
-    "pick": {
-     "t": "SPOT",
-     "n": "Spotify Technology S.A.",
-     "ex": "N",
-     "cap": 127.35,
-     "dv": 750.6,
-     "prevClose": 619.64,
-     "ref": 601.0,
-     "gap": -0.03008,
-     "mom": 0.01144,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03008,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,01, son 20 gün +%1,1, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.25,
-    "lastBarTs": "2026-12-15T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CNK",
-    "name": "Cinemark Holdings Inc Cinemark Holdings, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 30.718,
-    "avgCost": 40.7404,
-    "costBasis": 1251.46,
-    "lastPrice": 37.85,
-    "lastPriceAt": "2026-12-15T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CNK/"
-    },
-    "marketValue": 1162.68,
-    "exposure": 1162.68,
-    "unrealized": -88.78,
-    "unrealizedPct": -7.09,
-    "openedAt": "2026-12-15",
-    "openedTs": "2026-12-15T09:35:00-05:00",
-    "lastAddDate": "2026-12-15",
-    "stopPrice": null,
-    "extremeSinceEntry": 40.720001220703125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): CNK (Cinemark Holdings Inc Cinemark Holdings, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,84, son 20 gün −%0,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.251,46 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 42.7774,
-    "exitDate": "2026-12-15",
-    "rank": 3,
-    "pick": {
-     "t": "CNK",
-     "n": "Cinemark Holdings Inc Cinemark Holdings, Inc.",
-     "ex": "N",
-     "cap": 4.71,
-     "dv": 62.9,
-     "prevClose": 40.65,
-     "ref": 39.4942,
-     "gap": -0.02843,
-     "mom": -0.00368,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02843,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,84, son 20 gün −%0,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.13,
-    "lastBarTs": "2026-12-15T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CGON",
-    "name": "CG Oncology, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 15.8643,
-    "avgCost": 78.8855,
-    "costBasis": 1251.46,
-    "lastPrice": 77.265,
-    "lastPriceAt": "2026-12-15T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CGON/"
-    },
-    "marketValue": -1225.76,
-    "exposure": 1225.76,
-    "unrealized": 25.7,
-    "unrealizedPct": 2.05,
-    "openedAt": "2026-12-15",
-    "openedTs": "2026-12-15T09:35:00-05:00",
-    "lastAddDate": "2026-12-15",
-    "stopPrice": null,
-    "extremeSinceEntry": 78.92500305175781,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): CGON (CG Oncology, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%11,85, son 20 gün +%4,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.251,46 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 74.9412,
-    "exitDate": "2026-12-15",
-    "rank": 1,
-    "pick": {
-     "t": "CGON",
-     "n": "CG Oncology, Inc.",
-     "ex": "Q",
-     "cap": 6.92,
-     "dv": 200.8,
-     "prevClose": 77.41,
-     "ref": 86.5832,
-     "gap": 0.1185,
-     "mom": 0.04046,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.1185,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%11,85, son 20 gün +%4,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.29,
-    "lastBarTs": "2026-12-15T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "RLAY",
-    "name": "Relay Therapeutics, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 56.5023,
-    "avgCost": 22.1489,
-    "costBasis": 1251.46,
-    "lastPrice": 22.81,
-    "lastPriceAt": "2026-12-15T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/RLAY/"
-    },
-    "marketValue": -1288.82,
-    "exposure": 1288.82,
-    "unrealized": -37.36,
-    "unrealizedPct": -2.99,
-    "openedAt": "2026-12-15",
-    "openedTs": "2026-12-15T09:35:00-05:00",
-    "lastAddDate": "2026-12-15",
-    "stopPrice": null,
-    "extremeSinceEntry": 22.15999984741211,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): RLAY (Relay Therapeutics, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%9,86, son 20 gün +%8,2, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme. Büyüklük hesabın 0,50 katı (1.251,46 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 21.0415,
-    "exitDate": "2026-12-15",
-    "rank": 2,
-    "pick": {
-     "t": "RLAY",
-     "n": "Relay Therapeutics, Inc.",
-     "ex": "Q",
-     "cap": 4.33,
-     "dv": 54.4,
-     "prevClose": 19.57,
-     "ref": 21.5,
-     "gap": 0.09862,
-     "mom": 0.08181,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.09862,
-     "headline": {
-      "title": "Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions",
-      "url": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-outlines-accelerated-fda-123349112.html",
-      "publisher": "Benzinga",
-      "at": "2026-12-15T12:33:49+00:00"
-     },
-     "cat": "FDA onayı / başarılı deneme",
-     "kind": "hard",
-     "why": "Açılış boşluk +%9,86, son 20 gün +%8,2, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 64.44,
-    "lastBarTs": "2026-12-15T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "KOD",
-    "name": "Kodiak Sciences Inc",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 10.3478,
-    "avgCost": 120.9395,
-    "costBasis": 1251.46,
-    "lastPrice": 123.38,
-    "lastPriceAt": "2026-12-15T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/KOD/"
-    },
-    "marketValue": -1276.71,
-    "exposure": 1276.71,
-    "unrealized": -25.25,
-    "unrealizedPct": -2.02,
-    "openedAt": "2026-12-15",
-    "openedTs": "2026-12-15T09:35:00-05:00",
-    "lastAddDate": "2026-12-15",
-    "stopPrice": null,
-    "extremeSinceEntry": 121.0,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): KOD (Kodiak Sciences Inc). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%8,68, son 20 gün +%7,2, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme. Büyüklük hesabın 0,50 katı (1.251,46 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 114.8925,
-    "exitDate": "2026-12-15",
-    "rank": 3,
-    "pick": {
-     "t": "KOD",
-     "n": "Kodiak Sciences Inc",
-     "ex": "Q",
-     "cap": 7.78,
-     "dv": 86.4,
-     "prevClose": 119.16,
-     "ref": 129.5,
-     "gap": 0.08677,
-     "mom": 0.07168,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.08677,
-     "headline": {
-      "title": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
-      "url": "https://investorshub.advfn.com/market-news/article/41900/kodiak-sciences-shares-rise-14-as-keyzelody-meets-primary-and-secondary-endpoints-in-phase-3-trial",
-      "publisher": "InvestorsHub",
-      "at": "2026-12-15T14:00:07+00:00"
-     },
-     "cat": "FDA onayı / başarılı deneme",
-     "kind": "hard",
-     "why": "Açılış boşluk +%8,68, son 20 gün +%7,2, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.84,
-    "lastBarTs": "2026-12-15T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -470.15,
+  "cash": 2364.45,
+  "positions": [],
+  "realizedPL": -606.39,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 101.6742,
-   "commission": 52.62,
-   "fees": 3.38,
+   "slippage": 105.3954,
+   "commission": 54.72,
+   "fees": 3.5,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3672.62,
-  "shortValue": 3791.28,
-  "positionsValue": -118.67,
-  "totalValue": 2382.05,
-  "grossExposure": 7463.9,
-  "netExposure": -118.67,
-  "leverage": 3.133,
-  "maintenanceReq": 373.2,
-  "marginBuffer": 2008.85,
-  "regTInitialReq": 746.39,
-  "regTExcess": 1635.66,
-  "buyingPower": 16356.6,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2364.45,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2364.45,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2364.45,
+  "buyingPower": 23644.5,
   "marginEligible": true,
-  "closeoutMovePct": 26.91,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -617.95,
-  "totalPLPct": -20.6,
-  "twrPct": -20.6,
-  "asOf": "2026-12-15T15:45:37-05:00",
-  "benchmarkPrice": 692.51,
-  "benchmarkValue": 2865.76,
-  "benchmarkTwrPct": -4.47
+  "totalPL": -635.55,
+  "totalPLPct": -21.19,
+  "twrPct": -21.19,
+  "asOf": "2026-12-15T15:55:42-05:00",
+  "benchmarkPrice": 689.93,
+  "benchmarkValue": 2855.08,
+  "benchmarkTwrPct": -4.83
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -543,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 631.5,
-   "at": "2026-12-15T15:45:00-05:00",
-   "ddPct": -16.87,
+   "price": 628.33,
+   "at": "2026-12-15T15:55:00-05:00",
+   "ddPct": -17.29,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -583,7 +230,7 @@
     "2026-12-15"
    ]
   },
-  "lastRunAt": "2026-12-15T15:45:37-05:00",
+  "lastRunAt": "2026-12-15T15:55:42-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-15",
@@ -7290,6 +6937,246 @@
    "runId": "2026-12-15",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261215-07",
+   "ts": "2026-12-15T15:55:42-05:00",
+   "date": "2026-12-15",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "MTD",
+   "name": "MTD",
+   "kind": "Hisse",
+   "shares": 0.7702,
+   "quotePrice": 1613.04,
+   "quoteAt": "2026-12-15T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 1612.2335,
+   "value": 1241.74,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MTD/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MTD",
+     "url": "https://finance.yahoo.com/quote/MTD/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-15",
+   "by": "bot",
+   "realizedPL": -10.09,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261215-08",
+   "ts": "2026-12-15T15:55:42-05:00",
+   "date": "2026-12-15",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SPOT",
+   "name": "SPOT",
+   "kind": "Hisse",
+   "shares": 2.0512,
+   "quotePrice": 613.34,
+   "quoteAt": "2026-12-15T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 613.0334,
+   "value": 1257.45,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SPOT/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SPOT",
+     "url": "https://finance.yahoo.com/quote/SPOT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-15",
+   "by": "bot",
+   "realizedPL": 5.62,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261215-09",
+   "ts": "2026-12-15T15:55:42-05:00",
+   "date": "2026-12-15",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "CNK",
+   "name": "CNK",
+   "kind": "Hisse",
+   "shares": 30.718,
+   "quotePrice": 37.695,
+   "quoteAt": "2026-12-15T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 37.6762,
+   "value": 1157.34,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CNK/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CNK",
+     "url": "https://finance.yahoo.com/quote/CNK/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-15",
+   "by": "bot",
+   "realizedPL": -94.52,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261215-10",
+   "ts": "2026-12-15T15:55:42-05:00",
+   "date": "2026-12-15",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "CGON",
+   "name": "CGON",
+   "kind": "Hisse",
+   "shares": 15.8643,
+   "quotePrice": 77.075,
+   "quoteAt": "2026-12-15T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 77.1135,
+   "value": 1223.35,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CGON/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CGON",
+     "url": "https://finance.yahoo.com/quote/CGON/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-15",
+   "by": "bot",
+   "realizedPL": 27.76,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261215-11",
+   "ts": "2026-12-15T15:55:42-05:00",
+   "date": "2026-12-15",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "RLAY",
+   "name": "RLAY",
+   "kind": "Hisse",
+   "shares": 56.5023,
+   "quotePrice": 22.8,
+   "quoteAt": "2026-12-15T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 22.8114,
+   "value": 1288.9,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/RLAY/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: RLAY",
+     "url": "https://finance.yahoo.com/quote/RLAY/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-15",
+   "by": "bot",
+   "realizedPL": -37.78,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261215-12",
+   "ts": "2026-12-15T15:55:42-05:00",
+   "date": "2026-12-15",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "KOD",
+   "name": "KOD",
+   "kind": "Hisse",
+   "shares": 10.3478,
+   "quotePrice": 123.475,
+   "quoteAt": "2026-12-15T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 123.5367,
+   "value": 1278.33,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/KOD/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: KOD",
+     "url": "https://finance.yahoo.com/quote/KOD/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-15",
+   "by": "bot",
+   "realizedPL": -27.23,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -7475,61 +7362,18 @@
   },
   {
    "date": "2026-12-15",
-   "at": "2026-12-15T15:45:37-05:00",
-   "totalValue": 2382.05,
-   "cash": 2500.72,
-   "positionsValue": -118.67,
-   "plPct": -20.6,
-   "twrPct": -20.6,
+   "at": "2026-12-15T15:55:42-05:00",
+   "totalValue": 2364.45,
+   "cash": 2364.45,
+   "positionsValue": 0.0,
+   "plPct": -21.19,
+   "twrPct": -21.19,
    "netDeposits": 3000.0,
-   "leverage": 3.133,
-   "benchmarkPrice": 692.51,
-   "benchmarkValue": 2865.76,
-   "qqqPrice": 631.4989,
-   "holdings": [
-    {
-     "ticker": "MTD",
-     "side": "long",
-     "value": 1245.01,
-     "u": -6.44,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SPOT",
-     "side": "long",
-     "value": 1264.93,
-     "u": 13.48,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CNK",
-     "side": "long",
-     "value": 1162.68,
-     "u": -88.78,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CGON",
-     "side": "short",
-     "value": -1225.76,
-     "u": 25.7,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "RLAY",
-     "side": "short",
-     "value": -1288.82,
-     "u": -37.36,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "KOD",
-     "side": "short",
-     "value": -1276.71,
-     "u": -25.25,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 689.93,
+   "benchmarkValue": 2855.08,
+   "qqqPrice": 628.33,
+   "holdings": []
   }
  ],
  "checks": {
@@ -30826,6 +30670,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,13x, SPY −%0,71; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-15T15:50:40-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 691.04,
+    "spyChangePct": -0.92,
+    "qqqChangePct": -0.32,
+    "totalValue": 2384.95,
+    "benchmarkValue": 2859.69,
+    "leverage": 3.12,
+    "marginBuffer": 2012.86,
+    "positions": [
+     {
+      "ticker": "MTD",
+      "side": "long",
+      "price": 1613.0699,
+      "dayChangePct": -3.03,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SPOT",
+      "side": "long",
+      "price": 614.1,
+      "dayChangePct": -0.89,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CNK",
+      "side": "long",
+      "price": 37.795,
+      "dayChangePct": -7.02,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CGON",
+      "side": "short",
+      "price": 76.87,
+      "dayChangePct": -0.72,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "RLAY",
+      "side": "short",
+      "price": 22.88,
+      "dayChangePct": 16.85,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "KOD",
+      "side": "short",
+      "price": 122.395,
+      "dayChangePct": 2.82,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,12x, SPY −%0,92; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-15T15:55:42-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 689.93,
+    "spyChangePct": -1.08,
+    "qqqChangePct": -0.55,
+    "totalValue": 2364.45,
+    "benchmarkValue": 2855.08,
+    "leverage": 0.0,
+    "marginBuffer": 2364.45,
+    "positions": [],
+    "actions": [
+     "MTD long kapatıldı (1.241,74 $)",
+     "SPOT long kapatıldı (1.257,45 $)",
+     "CNK long kapatıldı (1.157,34 $)",
+     "CGON short kapatıldı (1.223,35 $)",
+     "RLAY short kapatıldı (1.288,90 $)",
+     "KOD short kapatıldı (1.278,33 $)"
+    ]
    }
   ]
  },
@@ -36729,7 +36658,7 @@
    "date": "2026-12-15",
    "at": "2026-12-15T09:35:41-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −136,24 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -36739,7 +36668,8 @@
     "LONG CNK 1.251,46 $, hedef 42,78 $ (Açılış boşluk −%2,84, son 20 gün −%0,4, 200 günlük ortalamanın üstünde).",
     "SHORT CGON 1.251,46 $, hedef 74,94 $ (Açılış boşluk +%11,85, son 20 gün +%4,0, 200 günlük ortalamanın üstünde).",
     "SHORT RLAY 1.251,46 $, hedef 21,04 $ (Açılış boşluk +%9,86, son 20 gün +%8,2, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme).",
-    "SHORT KOD 1.251,46 $, hedef 114,89 $ (Açılış boşluk +%8,68, son 20 gün +%7,2, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme)."
+    "SHORT KOD 1.251,46 $, hedef 114,89 $ (Açılış boşluk +%8,68, son 20 gün +%7,2, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −136,24 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -37216,8 +37146,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 56.0,
-   "shortTermRealized": -470.15
+   "commissions": 58.22,
+   "shortTermRealized": -606.39
   }
  },
  "evalHistory": [
@@ -37485,27 +37415,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 36,
-   "wins": 17,
-   "pl": -392.94,
+   "closed": 39,
+   "wins": 18,
+   "pl": -491.93,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "dayShort": {
-   "closed": 36,
-   "wins": 20,
-   "pl": -77.21,
+   "closed": 39,
+   "wins": 21,
+   "pl": -114.46,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-15T15:45:37-05:00",
+  "asOf": "2026-12-15T15:55:42-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -37607,20 +37537,20 @@
   "daysElapsed": 13,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -20.6,
-  "spyReturnPct": -4.47,
-  "excessPct": -16.12,
+  "returnPct": -21.19,
+  "spyReturnPct": -4.83,
+  "excessPct": -16.35,
   "maxDrawdownPct": -25.51,
   "maxDrawdownAt": "2026-12-15T15:00:10-05:00",
-  "drawdownNowPct": -24.41,
+  "drawdownNowPct": -24.97,
   "trades": {
-   "closed": 72,
-   "wins": 37,
-   "winRatePct": 51.4,
-   "avgWin": 36.36,
-   "avgLoss": -51.87,
-   "profitFactor": 0.74,
-   "realizedPL": -470.15
+   "closed": 78,
+   "wins": 39,
+   "winRatePct": 50.0,
+   "avgWin": 35.35,
+   "avgLoss": -50.9,
+   "profitFactor": 0.69,
+   "realizedPL": -606.39
   },
   "monthly": [
    {
@@ -37631,9 +37561,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -20.68,
-    "spyPct": -5.4,
-    "excessPct": -15.28
+    "returnPct": -21.27,
+    "spyPct": -5.75,
+    "excessPct": -15.52
    }
   ],
   "uptime": {
@@ -37649,7 +37579,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -16.12,
+    "value": -16.35,
     "unit": "pct"
    },
    {
