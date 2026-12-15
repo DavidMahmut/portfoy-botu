@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15T17:11-05:00",
+ "asOf": "2026-12-15T17:41-05:00",
  "week": {
   "start": "2026-12-14",
   "end": "2026-12-18",
@@ -200,10 +200,10 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 105.8,
+   "price": 105.797,
    "prev": 105.92,
    "date": "2026-12-15",
-   "d1": -0.11,
+   "d1": -0.12,
    "w1": 1.01,
    "chgUnit": "%",
    "spark": [
@@ -221,7 +221,7 @@
     105.67,
     105.51,
     105.92,
-    105.8
+    105.797
    ]
   },
   {
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 45138.5,
+   "price": 44971.8906,
    "prev": 45696.6406,
    "date": "2026-12-15",
-   "d1": -1.22,
-   "w1": -3.71,
+   "d1": -1.59,
+   "w1": -4.06,
    "chgUnit": "%",
    "spark": [
     59621.582,
@@ -407,7 +407,7 @@
     47602.0625,
     47585.7734,
     45696.6406,
-    45138.5
+    44971.8906
    ]
   },
   {
@@ -448,11 +448,11 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.2568,
+   "price": 51.2428,
    "prev": 51.2009,
    "date": "2026-12-15",
-   "d1": 0.11,
-   "w1": 0.47,
+   "d1": 0.08,
+   "w1": 0.44,
    "chgUnit": "%",
    "spark": [
     50.6669,
@@ -469,11 +469,11 @@
     51.0024,
     51.1839,
     51.2009,
-    51.2568
+    51.2428
    ]
   }
  ],
- "marketsAt": "2026-12-15T17:11-05:00",
+ "marketsAt": "2026-12-15T17:41-05:00",
  "econ": [
   {
    "at": "2026-12-15T08:30-05:00",
@@ -904,6 +904,20 @@
   {
    "at": "2026-12-17T08:30-05:00",
    "day": "2026-12-17",
+   "name": "Export Prices MM",
+   "tr": "İthalat / ihracat fiyatları",
+   "imp": 1,
+   "period": "Nov",
+   "actual": null,
+   "expected": null,
+   "last": 1.1,
+   "unit": "%",
+   "why": null,
+   "more": []
+  },
+  {
+   "at": "2026-12-17T08:30-05:00",
+   "day": "2026-12-17",
    "name": "Housing Starts Number",
    "tr": "Konut başlangıçları / inşaat izinleri",
    "imp": 1,
@@ -913,44 +927,7 @@
    "last": 1.31,
    "unit": "",
    "why": null,
-   "more": [
-    {
-     "name": "Building Permits: Number",
-     "actual": null,
-     "expected": null,
-     "last": 1.3,
-     "unit": ""
-    },
-    {
-     "name": "Build Permits: Change MM",
-     "actual": null,
-     "expected": null,
-     "last": -7.2,
-     "unit": "%"
-    }
-   ]
-  },
-  {
-   "at": "2026-12-17T08:30-05:00",
-   "day": "2026-12-17",
-   "name": "Import Prices MM",
-   "tr": "İthalat / ihracat fiyatları",
-   "imp": 1,
-   "period": "Nov",
-   "actual": null,
-   "expected": null,
-   "last": 1.1,
-   "unit": "%",
-   "why": null,
-   "more": [
-    {
-     "name": "Export Prices MM",
-     "actual": null,
-     "expected": null,
-     "last": 1.1,
-     "unit": "%"
-    }
-   ]
+   "more": []
   },
   {
    "at": "2026-12-17T08:30-05:00",
@@ -1190,7 +1167,7 @@
    "more": []
   }
  ],
- "econAt": "2026-12-15T17:11-05:00",
+ "econAt": "2026-12-15T17:41-05:00",
  "earnings": [
   {
    "t": "ORCL",
@@ -1202,39 +1179,6 @@
    "epsEst": 1.89,
    "epsActual": 2.04,
    "surprisePct": 7.96
-  },
-  {
-   "t": "HEI",
-   "name": "HEICO Corporation",
-   "capB": 50.0,
-   "day": "2026-12-15",
-   "when": "kapanıştan sonra",
-   "event": "Q4 2026 Earnings Announcement",
-   "epsEst": 1.64,
-   "epsActual": null,
-   "surprisePct": null
-  },
-  {
-   "t": "HEI-A",
-   "name": "HEICO Corporation",
-   "capB": 36.0,
-   "day": "2026-12-15",
-   "when": "kapanıştan sonra",
-   "event": "Q4 2026 Earnings Announcement",
-   "epsEst": null,
-   "epsActual": null,
-   "surprisePct": null
-  },
-  {
-   "t": "NDSN",
-   "name": "Nordson Corporation",
-   "capB": 17.8,
-   "day": "2026-12-15",
-   "when": "kapanıştan sonra",
-   "event": "Q4 2026 Earnings Announcement",
-   "epsEst": 3.46,
-   "epsActual": null,
-   "surprisePct": null
   },
   {
    "t": "JBL",
@@ -1272,7 +1216,7 @@
   {
    "t": "MU",
    "name": "Micron Technology, Inc.",
-   "capB": 843.0,
+   "capB": 843.2,
    "day": "2026-12-17",
    "when": "kapanıştan sonra",
    "event": "Q1 2027 Earnings Announcement",
@@ -1347,7 +1291,7 @@
    "surprisePct": null
   }
  ],
- "earningsAt": "2026-12-15T17:11-05:00",
+ "earningsAt": "2026-12-15T17:41-05:00",
  "ipos": [
   {
    "t": "AASE",
@@ -1428,7 +1372,7 @@
    "sizeM": null
   }
  ],
- "iposAt": "2026-12-15T17:11-05:00",
+ "iposAt": "2026-12-15T17:41-05:00",
  "special": [
   {
    "day": "2026-12-18",
