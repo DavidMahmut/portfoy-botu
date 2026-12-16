@@ -139,69 +139,8 @@
   }
  },
  "portfolio": {
-  "cash": 2362.23,
+  "cash": 3602.55,
   "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "PRAX",
-    "name": "Praxis Precision Medicines, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 3.4151,
-    "avgCost": 346.173,
-    "costBasis": 1182.22,
-    "lastPrice": 346.0,
-    "lastPriceAt": "2026-12-16T09:35:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
-     "url": "https://finance.yahoo.com/quote/PRAX/"
-    },
-    "marketValue": 1181.62,
-    "exposure": 1181.62,
-    "unrealized": -0.6,
-    "unrealizedPct": -0.05,
-    "openedAt": "2026-12-16",
-    "openedTs": "2026-12-16T09:35:00-05:00",
-    "lastAddDate": "2026-12-16",
-    "stopPrice": null,
-    "extremeSinceEntry": 346.0,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): PRAX (Praxis Precision Medicines, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%16,00, son 20 gün +%25,3, 200 günlük ortalamanın üstünde; haber: Klinik deneme başarısız / FDA reddi. Büyüklük hesabın 0,50 katı (1.182,22 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 363.4817,
-    "exitDate": "2026-12-16",
-    "rank": 1,
-    "pick": {
-     "t": "PRAX",
-     "n": "Praxis Precision Medicines, Inc.",
-     "ex": "Q",
-     "cap": 10.15,
-     "dv": 220.1,
-     "prevClose": 388.68,
-     "ref": 326.5,
-     "gap": -0.15998,
-     "mom": 0.25272,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.15998,
-     "headline": {
-      "title": "Why Is Praxis Precision Medicines Stock Tumbling Today?",
-      "url": "https://investorshub.advfn.com/market-news/article/41974/why-is-praxis-precision-medicines-stock-tumbling-today",
-      "publisher": "InvestorsHub",
-      "at": "2026-12-16T13:37:16+00:00"
-     },
-     "cat": "Klinik deneme başarısız / FDA reddi",
-     "kind": "hard",
-     "why": "Açılış boşluk −%16,00, son 20 gün +%25,3, 200 günlük ortalamanın üstünde; haber: Klinik deneme başarısız / FDA reddi",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.08
-   },
    {
     "stopMode": "day",
     "ticker": "HEI",
@@ -212,16 +151,16 @@
     "shares": 3.4779,
     "avgCost": 339.9199,
     "costBasis": 1182.21,
-    "lastPrice": 339.75,
-    "lastPriceAt": "2026-12-16T09:35:00-05:00",
+    "lastPrice": 340.76,
+    "lastPriceAt": "2026-12-16T09:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:40 ET)",
      "url": "https://finance.yahoo.com/quote/HEI/"
     },
-    "marketValue": 1181.62,
-    "exposure": 1181.62,
-    "unrealized": -0.59,
-    "unrealizedPct": -0.05,
+    "marketValue": 1185.13,
+    "exposure": 1185.13,
+    "unrealized": 2.92,
+    "unrealizedPct": 0.25,
     "openedAt": "2026-12-16",
     "openedTs": "2026-12-16T09:35:00-05:00",
     "lastAddDate": "2026-12-16",
@@ -261,7 +200,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 59.08
+    "maintReq": 59.26,
+    "lastBarTs": "2026-12-16T09:40:00-05:00"
    },
    {
     "stopMode": "day",
@@ -273,16 +213,16 @@
     "shares": 4.7562,
     "avgCost": 248.5642,
     "costBasis": 1182.22,
-    "lastPrice": 248.44,
-    "lastPriceAt": "2026-12-16T09:35:00-05:00",
+    "lastPrice": 243.855,
+    "lastPriceAt": "2026-12-16T09:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:40 ET)",
      "url": "https://finance.yahoo.com/quote/HEI-A/"
     },
-    "marketValue": 1181.63,
-    "exposure": 1181.63,
-    "unrealized": -0.59,
-    "unrealizedPct": -0.05,
+    "marketValue": 1159.82,
+    "exposure": 1159.82,
+    "unrealized": -22.4,
+    "unrealizedPct": -1.89,
     "openedAt": "2026-12-16",
     "openedTs": "2026-12-16T09:35:00-05:00",
     "lastAddDate": "2026-12-16",
@@ -322,7 +262,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 59.08
+    "maintReq": 57.99,
+    "lastBarTs": "2026-12-16T09:40:00-05:00"
    },
    {
     "stopMode": "day",
@@ -334,16 +275,16 @@
     "shares": 21.6227,
     "avgCost": 54.6751,
     "costBasis": 1182.22,
-    "lastPrice": 54.7025,
-    "lastPriceAt": "2026-12-16T09:35:00-05:00",
+    "lastPrice": 54.16,
+    "lastPriceAt": "2026-12-16T09:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:40 ET)",
      "url": "https://finance.yahoo.com/quote/XENE/"
     },
-    "marketValue": -1182.82,
-    "exposure": 1182.82,
-    "unrealized": -0.6,
-    "unrealizedPct": -0.05,
+    "marketValue": -1171.09,
+    "exposure": 1171.09,
+    "unrealized": 11.13,
+    "unrealizedPct": 0.94,
     "openedAt": "2026-12-16",
     "openedTs": "2026-12-16T09:35:00-05:00",
     "lastAddDate": "2026-12-16",
@@ -383,7 +324,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 59.14
+    "maintReq": 58.55,
+    "lastBarTs": "2026-12-16T09:40:00-05:00"
    },
    {
     "stopMode": "day",
@@ -395,16 +337,16 @@
     "shares": 4.2936,
     "avgCost": 275.3423,
     "costBasis": 1182.21,
-    "lastPrice": 275.48,
-    "lastPriceAt": "2026-12-16T09:35:00-05:00",
+    "lastPrice": 270.505,
+    "lastPriceAt": "2026-12-16T09:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:40 ET)",
      "url": "https://finance.yahoo.com/quote/JBL/"
     },
-    "marketValue": -1182.8,
-    "exposure": 1182.8,
-    "unrealized": -0.59,
-    "unrealizedPct": -0.05,
+    "marketValue": -1161.44,
+    "exposure": 1161.44,
+    "unrealized": 20.77,
+    "unrealizedPct": 1.76,
     "openedAt": "2026-12-16",
     "openedTs": "2026-12-16T09:35:00-05:00",
     "lastAddDate": "2026-12-16",
@@ -444,7 +386,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 59.14
+    "maintReq": 58.07,
+    "lastBarTs": "2026-12-16T09:40:00-05:00"
    },
    {
     "stopMode": "day",
@@ -456,16 +399,16 @@
     "shares": 18.7793,
     "avgCost": 62.9535,
     "costBasis": 1182.22,
-    "lastPrice": 62.985,
-    "lastPriceAt": "2026-12-16T09:35:00-05:00",
+    "lastPrice": 64.0724,
+    "lastPriceAt": "2026-12-16T09:40:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (09:35 ET)",
+     "title": "Yahoo Finance 5 dk mum (09:40 ET)",
      "url": "https://finance.yahoo.com/quote/ALKS/"
     },
-    "marketValue": -1182.81,
-    "exposure": 1182.81,
-    "unrealized": -0.59,
-    "unrealizedPct": -0.05,
+    "marketValue": -1203.23,
+    "exposure": 1203.23,
+    "unrealized": -21.01,
+    "unrealizedPct": -1.78,
     "openedAt": "2026-12-16",
     "openedTs": "2026-12-16T09:35:00-05:00",
     "lastAddDate": "2026-12-16",
@@ -505,44 +448,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 59.14
+    "maintReq": 60.16,
+    "lastBarTs": "2026-12-16T09:40:00-05:00"
    }
   ],
-  "realizedPL": -606.39,
+  "realizedPL": -548.29,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 108.9431,
-   "commission": 56.82,
-   "fees": 3.62,
+   "slippage": 109.5636,
+   "commission": 57.17,
+   "fees": 3.66,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3544.87,
-  "shortValue": 3548.43,
-  "positionsValue": -3.56,
-  "totalValue": 2358.67,
-  "grossExposure": 7093.3,
-  "netExposure": -3.56,
-  "leverage": 3.007,
-  "maintenanceReq": 354.66,
-  "marginBuffer": 2004.01,
-  "regTInitialReq": 709.33,
-  "regTExcess": 1649.34,
-  "buyingPower": 16493.4,
+  "longValue": 2344.95,
+  "shortValue": 3535.76,
+  "positionsValue": -1190.81,
+  "totalValue": 2411.74,
+  "grossExposure": 5880.71,
+  "netExposure": -1190.81,
+  "leverage": 2.438,
+  "maintenanceReq": 294.03,
+  "marginBuffer": 2117.71,
+  "regTInitialReq": 588.07,
+  "regTExcess": 1823.67,
+  "buyingPower": 18236.69,
   "marginEligible": true,
-  "closeoutMovePct": 28.25,
+  "closeoutMovePct": 36.01,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -641.33,
-  "totalPLPct": -21.38,
-  "twrPct": -21.38,
-  "asOf": "2026-12-16T09:35:32-05:00",
-  "benchmarkPrice": 691.4,
-  "benchmarkValue": 2861.16,
-  "benchmarkTwrPct": -4.63
+  "totalPL": -588.26,
+  "totalPLPct": -19.61,
+  "twrPct": -19.61,
+  "asOf": "2026-12-16T09:42:23-05:00",
+  "benchmarkPrice": 691.57,
+  "benchmarkValue": 2861.87,
+  "benchmarkTwrPct": -4.6
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -557,9 +501,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 635.39,
-   "at": "2026-12-16T09:35:00-05:00",
-   "ddPct": -16.36,
+   "price": 634.59,
+   "at": "2026-12-16T09:40:00-05:00",
+   "ddPct": -16.46,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -598,7 +542,7 @@
     "2026-12-16"
    ]
   },
-  "lastRunAt": "2026-12-16T09:35:32-05:00",
+  "lastRunAt": "2026-12-16T09:42:23-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-16",
@@ -7833,6 +7777,46 @@
    "runId": "2026-12-16",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261216-07",
+   "ts": "2026-12-16T09:42:23-05:00",
+   "date": "2026-12-16",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "PRAX",
+   "name": "PRAX",
+   "kind": "Hisse",
+   "shares": 3.4151,
+   "quotePrice": 363.4817,
+   "quoteAt": "2026-12-16T09:40:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 363.3,
+   "value": 1240.71,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (09:40 ET)",
+    "url": "https://finance.yahoo.com/quote/PRAX/"
+   },
+   "reason": "Kâr hedefi: PRAX girişten %5 yükseldi (346,17 $ → 363,48 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: PRAX",
+     "url": "https://finance.yahoo.com/quote/PRAX/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-16",
+   "by": "bot",
+   "realizedPL": 58.1,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
   }
  ],
  "snapshots": [
@@ -8033,58 +8017,51 @@
   },
   {
    "date": "2026-12-16",
-   "at": "2026-12-16T09:35:32-05:00",
-   "totalValue": 2358.67,
-   "cash": 2362.23,
-   "positionsValue": -3.56,
-   "plPct": -21.38,
-   "twrPct": -21.38,
+   "at": "2026-12-16T09:42:23-05:00",
+   "totalValue": 2411.74,
+   "cash": 3602.55,
+   "positionsValue": -1190.81,
+   "plPct": -19.61,
+   "twrPct": -19.61,
    "netDeposits": 3000.0,
-   "leverage": 3.007,
-   "benchmarkPrice": 691.4,
-   "benchmarkValue": 2861.16,
-   "qqqPrice": 635.39,
+   "leverage": 2.438,
+   "benchmarkPrice": 691.57,
+   "benchmarkValue": 2861.87,
+   "qqqPrice": 634.59,
    "holdings": [
-    {
-     "ticker": "PRAX",
-     "side": "long",
-     "value": 1181.62,
-     "u": -0.6,
-     "play": "dayLong"
-    },
     {
      "ticker": "HEI",
      "side": "long",
-     "value": 1181.62,
-     "u": -0.59,
+     "value": 1185.13,
+     "u": 2.92,
      "play": "dayLong"
     },
     {
      "ticker": "HEI-A",
      "side": "long",
-     "value": 1181.63,
-     "u": -0.59,
+     "value": 1159.82,
+     "u": -22.4,
      "play": "dayLong"
     },
     {
      "ticker": "XENE",
      "side": "short",
-     "value": -1182.82,
-     "u": -0.6,
+     "value": -1171.09,
+     "u": 11.13,
      "play": "dayShort"
     },
     {
      "ticker": "JBL",
      "side": "short",
-     "value": -1182.8,
-     "u": -0.59,
+     "value": -1161.44,
+     "u": 20.77,
      "play": "dayShort"
     },
     {
      "ticker": "ALKS",
      "side": "short",
-     "value": -1182.81,
-     "u": -0.59,
+     "value": -1203.23,
+     "u": -21.01,
      "play": "dayShort"
     }
    ]
@@ -26840,6 +26817,63 @@
      "JBL short (1.182,21 $)",
      "ALKS short (1.182,22 $)"
     ]
+   },
+   {
+    "at": "2026-12-16T09:42:23-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 691.57,
+    "spyChangePct": 0.44,
+    "qqqChangePct": 1.29,
+    "totalValue": 2411.74,
+    "benchmarkValue": 2861.87,
+    "leverage": 2.438,
+    "marginBuffer": 2117.71,
+    "positions": [
+     {
+      "ticker": "HEI",
+      "side": "long",
+      "price": 340.76,
+      "dayChangePct": -4.68,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HEI-A",
+      "side": "long",
+      "price": 243.855,
+      "dayChangePct": -5.23,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "XENE",
+      "side": "short",
+      "price": 54.16,
+      "dayChangePct": 27.95,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "JBL",
+      "side": "short",
+      "price": 270.505,
+      "dayChangePct": 13.87,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ALKS",
+      "side": "short",
+      "price": 64.0724,
+      "dayChangePct": 20.01,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "PRAX long kapatıldı (1.240,71 $)"
+    ]
    }
   ]
  },
@@ -33754,8 +33788,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 60.44,
-   "shortTermRealized": -606.39
+   "commissions": 60.83,
+   "shortTermRealized": -548.29
   }
  },
  "evalHistory": [
@@ -34023,12 +34057,12 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 39,
-   "wins": 18,
-   "pl": -491.93,
+   "closed": 40,
+   "wins": 19,
+   "pl": -433.83,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "dayShort": {
    "closed": 39,
@@ -34043,7 +34077,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-16T09:35:32-05:00",
+  "asOf": "2026-12-16T09:42:23-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -34145,20 +34179,20 @@
   "daysElapsed": 14,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -21.38,
-  "spyReturnPct": -4.63,
-  "excessPct": -16.75,
+  "returnPct": -19.61,
+  "spyReturnPct": -4.6,
+  "excessPct": -15.0,
   "maxDrawdownPct": -25.51,
   "maxDrawdownAt": "2026-12-15T15:00:10-05:00",
-  "drawdownNowPct": -25.15,
+  "drawdownNowPct": -23.46,
   "trades": {
-   "closed": 78,
-   "wins": 39,
-   "winRatePct": 50.0,
-   "avgWin": 35.35,
+   "closed": 79,
+   "wins": 40,
+   "winRatePct": 50.6,
+   "avgWin": 35.92,
    "avgLoss": -50.9,
-   "profitFactor": 0.69,
-   "realizedPL": -606.39
+   "profitFactor": 0.72,
+   "realizedPL": -548.29
   },
   "monthly": [
    {
@@ -34169,9 +34203,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -21.46,
-    "spyPct": -5.55,
-    "excessPct": -15.91
+    "returnPct": -19.69,
+    "spyPct": -5.53,
+    "excessPct": -14.16
    }
   ],
   "uptime": {
@@ -34187,7 +34221,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -16.75,
+    "value": -15.0,
     "unit": "pct"
    },
    {
