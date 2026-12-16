@@ -139,292 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2478.53,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "HEI",
-    "name": "Heico Corporation",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 3.4779,
-    "avgCost": 339.9199,
-    "costBasis": 1182.21,
-    "lastPrice": 334.66,
-    "lastPriceAt": "2026-12-16T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/HEI/"
-    },
-    "marketValue": 1163.91,
-    "exposure": 1163.91,
-    "unrealized": -18.3,
-    "unrealizedPct": -1.55,
-    "openedAt": "2026-12-16",
-    "openedTs": "2026-12-16T09:35:00-05:00",
-    "lastAddDate": "2026-12-16",
-    "stopPrice": null,
-    "extremeSinceEntry": 339.75,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): HEI (Heico Corporation). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,84, son 20 gün +%5,9, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.182,22 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 356.9159,
-    "exitDate": "2026-12-16",
-    "rank": 2,
-    "pick": {
-     "t": "HEI",
-     "n": "Heico Corporation",
-     "ex": "N",
-     "cap": 20.16,
-     "dv": 150.5,
-     "prevClose": 357.07,
-     "ref": 336.205,
-     "gap": -0.05843,
-     "mom": 0.05871,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.05843,
-     "headline": {
-      "title": "HEICO stock drops despite fourth-quarter earnings beat",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-drops-despite-fourth-223626133.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-15T22:36:26+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%5,84, son 20 gün +%5,9, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.2,
-    "lastBarTs": "2026-12-16T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "HEI-A",
-    "name": "Heico Corporation",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 4.7562,
-    "avgCost": 248.5642,
-    "costBasis": 1182.22,
-    "lastPrice": 244.715,
-    "lastPriceAt": "2026-12-16T15:40:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:40 ET)",
-     "url": "https://finance.yahoo.com/quote/HEI-A/"
-    },
-    "marketValue": 1163.91,
-    "exposure": 1163.91,
-    "unrealized": -18.31,
-    "unrealizedPct": -1.55,
-    "openedAt": "2026-12-16",
-    "openedTs": "2026-12-16T09:35:00-05:00",
-    "lastAddDate": "2026-12-16",
-    "stopPrice": null,
-    "extremeSinceEntry": 248.44000244140625,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): HEI-A (Heico Corporation). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%4,75, son 20 gün +%2,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.182,22 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 260.9924,
-    "exitDate": "2026-12-16",
-    "rank": 3,
-    "pick": {
-     "t": "HEI-A",
-     "n": "Heico Corporation",
-     "ex": "N",
-     "cap": 22.29,
-     "dv": 83.1,
-     "prevClose": 257.14,
-     "ref": 244.92,
-     "gap": -0.04752,
-     "mom": 0.02202,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.04752,
-     "headline": {
-      "title": "HEICO stock drops despite fourth-quarter earnings beat",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-drops-despite-fourth-223626133.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-15T22:36:26+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%4,75, son 20 gün +%2,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.2,
-    "lastBarTs": "2026-12-16T15:40:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "JBL",
-    "name": "Jabil Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 4.2936,
-    "avgCost": 275.3423,
-    "costBasis": 1182.21,
-    "lastPrice": 285.8275,
-    "lastPriceAt": "2026-12-16T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/JBL/"
-    },
-    "marketValue": -1227.23,
-    "exposure": 1227.23,
-    "unrealized": -45.02,
-    "unrealizedPct": -3.81,
-    "openedAt": "2026-12-16",
-    "openedTs": "2026-12-16T09:35:00-05:00",
-    "lastAddDate": "2026-12-16",
-    "stopPrice": null,
-    "extremeSinceEntry": 275.4800109863281,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): JBL (Jabil Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%20,57, son 20 gün −%3,6, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.182,22 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 261.5752,
-    "exitDate": "2026-12-16",
-    "rank": 2,
-    "pick": {
-     "t": "JBL",
-     "n": "Jabil Inc.",
-     "ex": "N",
-     "cap": 23.96,
-     "dv": 264.8,
-     "prevClose": 237.82,
-     "ref": 286.745,
-     "gap": 0.20572,
-     "mom": -0.03623,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.20572,
-     "headline": {
-      "title": "Jabil raises 2027 outlook after revenue climbs on accelerating demand",
-      "url": "https://www.proactiveinvestors.com/companies/news/1103671/jabil-raises-2027-outlook-after-revenue-climbs-on-accelerating-demand-1103671.html",
-      "publisher": "Proactive",
-      "at": "2026-12-16T13:34:00+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%20,57, son 20 gün −%3,6, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.36,
-    "lastBarTs": "2026-12-16T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ALKS",
-    "name": "Alkermes plc",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 18.7793,
-    "avgCost": 62.9535,
-    "costBasis": 1182.22,
-    "lastPrice": 67.87,
-    "lastPriceAt": "2026-12-16T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ALKS/"
-    },
-    "marketValue": -1274.55,
-    "exposure": 1274.55,
-    "unrealized": -92.33,
-    "unrealizedPct": -7.81,
-    "openedAt": "2026-12-16",
-    "openedTs": "2026-12-16T09:35:00-05:00",
-    "lastAddDate": "2026-12-16",
-    "stopPrice": null,
-    "extremeSinceEntry": 62.98500061035156,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): ALKS (Alkermes plc). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%14,25, son 20 gün +%14,7, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme. Büyüklük hesabın 0,50 katı (1.182,22 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 59.8058,
-    "exitDate": "2026-12-16",
-    "rank": 3,
-    "pick": {
-     "t": "ALKS",
-     "n": "Alkermes plc",
-     "ex": "Q",
-     "cap": 8.96,
-     "dv": 83.8,
-     "prevClose": 53.39,
-     "ref": 61.0,
-     "gap": 0.14254,
-     "mom": 0.14743,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.14254,
-     "headline": {
-      "title": "Why Is Alkermes Stock Surging Today?",
-      "url": "https://investorshub.advfn.com/market-news/article/41972/why-is-alkermes-stock-surging-today",
-      "publisher": "InvestorsHub",
-      "at": "2026-12-16T13:36:22+00:00"
-     },
-     "cat": "FDA onayı / başarılı deneme",
-     "kind": "hard",
-     "why": "Açılış boşluk +%14,25, son 20 gün +%14,7, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.73,
-    "lastBarTs": "2026-12-16T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -490.09,
+  "cash": 2302.8,
+  "positions": [],
+  "realizedPL": -665.8,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 110.1258,
-   "commission": 57.52,
-   "fees": 3.66,
+   "slippage": 112.5493,
+   "commission": 58.92,
+   "fees": 3.74,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 2327.83,
-  "shortValue": 2501.78,
-  "positionsValue": -173.95,
-  "totalValue": 2304.58,
-  "grossExposure": 4829.61,
-  "netExposure": -173.95,
-  "leverage": 2.096,
-  "maintenanceReq": 241.49,
-  "marginBuffer": 2063.09,
-  "regTInitialReq": 482.96,
-  "regTExcess": 1821.62,
-  "buyingPower": 18216.19,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2302.8,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2302.8,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2302.8,
+  "buyingPower": 23028.0,
   "marginEligible": true,
-  "closeoutMovePct": 42.72,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -695.42,
-  "totalPLPct": -23.18,
-  "twrPct": -23.18,
-  "asOf": "2026-12-16T15:45:40-05:00",
-  "benchmarkPrice": 697.04,
-  "benchmarkValue": 2884.5,
-  "benchmarkTwrPct": -3.85
+  "totalPL": -697.2,
+  "totalPLPct": -23.24,
+  "twrPct": -23.24,
+  "asOf": "2026-12-16T15:55:45-05:00",
+  "benchmarkPrice": 697.84,
+  "benchmarkValue": 2887.81,
+  "benchmarkTwrPct": -3.74
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -439,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 640.54,
-   "at": "2026-12-16T15:45:00-05:00",
-   "ddPct": -15.68,
+   "price": 641.45,
+   "at": "2026-12-16T15:55:00-05:00",
+   "ddPct": -15.56,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -480,7 +231,7 @@
     "2026-12-16"
    ]
   },
-  "lastRunAt": "2026-12-16T15:45:40-05:00",
+  "lastRunAt": "2026-12-16T15:55:45-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-16",
@@ -7795,6 +7546,166 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261216-09",
+   "ts": "2026-12-16T15:55:45-05:00",
+   "date": "2026-12-16",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "HEI",
+   "name": "HEI",
+   "kind": "Hisse",
+   "shares": 3.4779,
+   "quotePrice": 336.205,
+   "quoteAt": "2026-12-16T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 336.0369,
+   "value": 1168.7,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/HEI/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: HEI",
+     "url": "https://finance.yahoo.com/quote/HEI/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-16",
+   "by": "bot",
+   "realizedPL": -13.89,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261216-10",
+   "ts": "2026-12-16T15:55:45-05:00",
+   "date": "2026-12-16",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "HEI-A",
+   "name": "HEI-A",
+   "kind": "Hisse",
+   "shares": 4.7562,
+   "quotePrice": 245.695,
+   "quoteAt": "2026-12-16T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 245.5722,
+   "value": 1167.99,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/HEI-A/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: HEI-A",
+     "url": "https://finance.yahoo.com/quote/HEI-A/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-16",
+   "by": "bot",
+   "realizedPL": -14.62,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261216-11",
+   "ts": "2026-12-16T15:55:45-05:00",
+   "date": "2026-12-16",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "JBL",
+   "name": "JBL",
+   "kind": "Hisse",
+   "shares": 4.2936,
+   "quotePrice": 286.18,
+   "quoteAt": "2026-12-16T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 286.3231,
+   "value": 1229.36,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/JBL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: JBL",
+     "url": "https://finance.yahoo.com/quote/JBL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-16",
+   "by": "bot",
+   "realizedPL": -47.5,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261216-12",
+   "ts": "2026-12-16T15:55:45-05:00",
+   "date": "2026-12-16",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "ALKS",
+   "name": "ALKS",
+   "kind": "Hisse",
+   "shares": 18.7793,
+   "quotePrice": 68.21,
+   "quoteAt": "2026-12-16T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 68.2441,
+   "value": 1281.58,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ALKS/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ALKS",
+     "url": "https://finance.yahoo.com/quote/ALKS/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-16",
+   "by": "bot",
+   "realizedPL": -99.7,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -7995,47 +7906,18 @@
   },
   {
    "date": "2026-12-16",
-   "at": "2026-12-16T15:45:40-05:00",
-   "totalValue": 2304.58,
-   "cash": 2478.53,
-   "positionsValue": -173.95,
-   "plPct": -23.18,
-   "twrPct": -23.18,
+   "at": "2026-12-16T15:55:45-05:00",
+   "totalValue": 2302.8,
+   "cash": 2302.8,
+   "positionsValue": 0.0,
+   "plPct": -23.24,
+   "twrPct": -23.24,
    "netDeposits": 3000.0,
-   "leverage": 2.096,
-   "benchmarkPrice": 697.04,
-   "benchmarkValue": 2884.5,
-   "qqqPrice": 640.54,
-   "holdings": [
-    {
-     "ticker": "HEI",
-     "side": "long",
-     "value": 1163.91,
-     "u": -18.3,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "HEI-A",
-     "side": "long",
-     "value": 1163.91,
-     "u": -18.31,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "JBL",
-     "side": "short",
-     "value": -1227.23,
-     "u": -45.02,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "ALKS",
-     "side": "short",
-     "value": -1274.55,
-     "u": -92.33,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 697.84,
+   "benchmarkValue": 2887.81,
+   "qqqPrice": 641.45,
+   "holdings": []
   }
  ],
  "checks": {
@@ -30510,6 +30392,73 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,10x, SPY +%1,23; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-16T15:50:44-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 697.13,
+    "spyChangePct": 1.24,
+    "qqqChangePct": 2.24,
+    "totalValue": 2301.66,
+    "benchmarkValue": 2884.87,
+    "leverage": 2.1,
+    "marginBuffer": 2060.0,
+    "positions": [
+     {
+      "ticker": "HEI",
+      "side": "long",
+      "price": 334.295,
+      "dayChangePct": -6.49,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HEI-A",
+      "side": "long",
+      "price": 245.05,
+      "dayChangePct": -4.76,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "JBL",
+      "side": "short",
+      "price": 285.4454,
+      "dayChangePct": 20.16,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ALKS",
+      "side": "short",
+      "price": 68.13,
+      "dayChangePct": 27.61,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,10x, SPY +%1,24; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-16T15:55:45-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 697.84,
+    "spyChangePct": 1.35,
+    "qqqChangePct": 2.38,
+    "totalValue": 2302.8,
+    "benchmarkValue": 2887.81,
+    "leverage": 0.0,
+    "marginBuffer": 2302.8,
+    "positions": [],
+    "actions": [
+     "HEI long kapatıldı (1.168,70 $)",
+     "HEI-A long kapatıldı (1.167,99 $)",
+     "JBL short kapatıldı (1.229,36 $)",
+     "ALKS short kapatıldı (1.281,58 $)"
+    ]
    }
   ]
  },
@@ -36892,7 +36841,7 @@
    "date": "2026-12-16",
    "at": "2026-12-16T09:35:32-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −59,41 $ · 2/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -36902,7 +36851,8 @@
     "LONG HEI-A 1.182,22 $, hedef 260,99 $ (Açılış boşluk −%4,75, son 20 gün +%2,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT XENE 1.182,22 $, hedef 51,94 $ (Açılış boşluk +%26,21, son 20 gün +%7,9, 200 günlük ortalamanın altında; haber: FDA onayı / başarılı deneme).",
     "SHORT JBL 1.182,22 $, hedef 261,58 $ (Açılış boşluk +%20,57, son 20 gün −%3,6, 200 günlük ortalamanın altında; haber: Beklenti yükseltildi / güçlü bilanço).",
-    "SHORT ALKS 1.182,22 $, hedef 59,81 $ (Açılış boşluk +%14,25, son 20 gün +%14,7, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme)."
+    "SHORT ALKS 1.182,22 $, hedef 59,81 $ (Açılış boşluk +%14,25, son 20 gün +%14,7, 200 günlük ortalamanın üstünde; haber: FDA onayı / başarılı deneme).",
+    "Gün sonu: 6 pozisyon kapandı (2 tanesi kâr hedefinde, 4 tanesi kapanışta); günlük işlemlerin sonucu −59,41 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -37424,8 +37374,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 61.18,
-   "shortTermRealized": -490.09
+   "commissions": 62.66,
+   "shortTermRealized": -665.8
   }
  },
  "evalHistory": [
@@ -37693,17 +37643,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 40,
+   "closed": 42,
    "wins": 19,
-   "pl": -433.83,
+   "pl": -462.34,
    "best": 73.81,
    "worst": -135.92,
    "last": "2026-12-16"
   },
   "dayShort": {
-   "closed": 40,
+   "closed": 42,
    "wins": 22,
-   "pl": -56.26,
+   "pl": -203.46,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-16"
@@ -37713,7 +37663,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-16T15:45:40-05:00",
+  "asOf": "2026-12-16T15:55:45-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -37815,20 +37765,20 @@
   "daysElapsed": 14,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -23.18,
-  "spyReturnPct": -3.85,
-  "excessPct": -19.33,
+  "returnPct": -23.24,
+  "spyReturnPct": -3.74,
+  "excessPct": -19.5,
   "maxDrawdownPct": -27.43,
   "maxDrawdownAt": "2026-12-16T15:35:33-05:00",
-  "drawdownNowPct": -26.87,
+  "drawdownNowPct": -26.92,
   "trades": {
-   "closed": 80,
+   "closed": 84,
    "wins": 41,
-   "winRatePct": 51.2,
+   "winRatePct": 48.8,
    "avgWin": 36.46,
-   "avgLoss": -50.9,
-   "profitFactor": 0.75,
-   "realizedPL": -490.09
+   "avgLoss": -50.25,
+   "profitFactor": 0.69,
+   "realizedPL": -665.8
   },
   "monthly": [
    {
@@ -37839,9 +37789,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -23.26,
-    "spyPct": -4.78,
-    "excessPct": -18.48
+    "returnPct": -23.32,
+    "spyPct": -4.67,
+    "excessPct": -18.65
    }
   ],
   "uptime": {
@@ -37857,7 +37807,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -19.33,
+    "value": -19.5,
     "unit": "pct"
    },
    {
