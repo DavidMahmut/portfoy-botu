@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 2300.54,
+  "cash": 3508.51,
   "positions": [
    {
     "stopMode": "day",
@@ -151,16 +151,16 @@
     "shares": 33.4931,
     "avgCost": 34.3772,
     "costBasis": 1151.4,
-    "lastPrice": 34.54,
-    "lastPriceAt": "2026-12-17T13:45:00-05:00",
+    "lastPrice": 34.465,
+    "lastPriceAt": "2026-12-17T13:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:55 ET)",
      "url": "https://finance.yahoo.com/quote/CMG/"
     },
-    "marketValue": 1156.85,
-    "exposure": 1156.85,
-    "unrealized": 5.45,
-    "unrealizedPct": 0.47,
+    "marketValue": 1154.34,
+    "exposure": 1154.34,
+    "unrealized": 2.94,
+    "unrealizedPct": 0.26,
     "openedAt": "2026-12-17",
     "openedTs": "2026-12-17T09:35:00-05:00",
     "lastAddDate": "2026-12-17",
@@ -200,8 +200,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 57.84,
-    "lastBarTs": "2026-12-17T13:45:00-05:00"
+    "maintReq": 57.72,
+    "lastBarTs": "2026-12-17T13:55:00-05:00"
    },
    {
     "stopMode": "day",
@@ -213,16 +213,16 @@
     "shares": 7.1515,
     "avgCost": 161.0005,
     "costBasis": 1151.4,
-    "lastPrice": 166.32,
-    "lastPriceAt": "2026-12-17T13:45:00-05:00",
+    "lastPrice": 166.59,
+    "lastPriceAt": "2026-12-17T13:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:55 ET)",
      "url": "https://finance.yahoo.com/quote/SHOP/"
     },
-    "marketValue": 1189.44,
-    "exposure": 1189.44,
-    "unrealized": 38.04,
-    "unrealizedPct": 3.3,
+    "marketValue": 1191.37,
+    "exposure": 1191.37,
+    "unrealized": 39.97,
+    "unrealizedPct": 3.47,
     "openedAt": "2026-12-17",
     "openedTs": "2026-12-17T09:35:00-05:00",
     "lastAddDate": "2026-12-17",
@@ -262,65 +262,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 59.47,
-    "lastBarTs": "2026-12-17T13:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "NTSK",
-    "name": "Netskope, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 33.1362,
-    "avgCost": 34.7474,
-    "costBasis": 1151.4,
-    "lastPrice": 36.46,
-    "lastPriceAt": "2026-12-17T13:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:45 ET)",
-     "url": "https://finance.yahoo.com/quote/NTSK/"
-    },
-    "marketValue": 1208.15,
-    "exposure": 1208.15,
-    "unrealized": 56.75,
-    "unrealizedPct": 4.93,
-    "openedAt": "2026-12-17",
-    "openedTs": "2026-12-17T09:35:00-05:00",
-    "lastAddDate": "2026-12-17",
-    "stopPrice": null,
-    "extremeSinceEntry": 34.72999954223633,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): NTSK (Netskope, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,51, son 20 gün +%71,1, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.151,40 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 36.4848,
-    "exitDate": "2026-12-17",
-    "rank": 3,
-    "pick": {
-     "t": "NTSK",
-     "n": "Netskope, Inc.",
-     "ex": "Q",
-     "cap": 9.79,
-     "dv": 354.7,
-     "prevClose": 35.67,
-     "ref": 34.775,
-     "gap": -0.02509,
-     "mom": 0.71079,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02509,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,51, son 20 gün +%71,1, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.41,
-    "lastBarTs": "2026-12-17T13:45:00-05:00"
+    "maintReq": 59.57,
+    "lastBarTs": "2026-12-17T13:55:00-05:00"
    },
    {
     "stopMode": "day",
@@ -332,16 +275,16 @@
     "shares": 4.636,
     "avgCost": 248.3558,
     "costBasis": 1151.38,
-    "lastPrice": 262.0,
-    "lastPriceAt": "2026-12-17T13:45:00-05:00",
+    "lastPrice": 263.1,
+    "lastPriceAt": "2026-12-17T13:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:55 ET)",
      "url": "https://finance.yahoo.com/quote/MRNA/"
     },
-    "marketValue": -1214.63,
-    "exposure": 1214.63,
-    "unrealized": -63.25,
-    "unrealizedPct": -5.49,
+    "marketValue": -1219.73,
+    "exposure": 1219.73,
+    "unrealized": -68.35,
+    "unrealizedPct": -5.94,
     "openedAt": "2026-12-17",
     "openedTs": "2026-12-17T09:35:00-05:00",
     "lastAddDate": "2026-12-17",
@@ -376,8 +319,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 60.73,
-    "lastBarTs": "2026-12-17T13:45:00-05:00"
+    "maintReq": 60.99,
+    "lastBarTs": "2026-12-17T13:55:00-05:00"
    },
    {
     "stopMode": "day",
@@ -389,16 +332,16 @@
     "shares": 14.732,
     "avgCost": 78.1559,
     "costBasis": 1151.39,
-    "lastPrice": 76.22,
-    "lastPriceAt": "2026-12-17T13:45:00-05:00",
+    "lastPrice": 76.2,
+    "lastPriceAt": "2026-12-17T13:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:55 ET)",
      "url": "https://finance.yahoo.com/quote/SYY/"
     },
-    "marketValue": -1122.87,
-    "exposure": 1122.87,
-    "unrealized": 28.52,
-    "unrealizedPct": 2.48,
+    "marketValue": -1122.58,
+    "exposure": 1122.58,
+    "unrealized": 28.81,
+    "unrealizedPct": 2.5,
     "openedAt": "2026-12-17",
     "openedTs": "2026-12-17T09:35:00-05:00",
     "lastAddDate": "2026-12-17",
@@ -433,8 +376,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 56.14,
-    "lastBarTs": "2026-12-17T13:45:00-05:00"
+    "maintReq": 56.13,
+    "lastBarTs": "2026-12-17T13:55:00-05:00"
    },
    {
     "stopMode": "day",
@@ -446,16 +389,16 @@
     "shares": 84.8289,
     "avgCost": 13.5732,
     "costBasis": 1151.4,
-    "lastPrice": 13.445,
-    "lastPriceAt": "2026-12-17T13:45:00-05:00",
+    "lastPrice": 13.4357,
+    "lastPriceAt": "2026-12-17T13:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (13:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (13:55 ET)",
      "url": "https://finance.yahoo.com/quote/IREN/"
     },
-    "marketValue": -1140.52,
-    "exposure": 1140.52,
-    "unrealized": 10.88,
-    "unrealizedPct": 0.94,
+    "marketValue": -1139.74,
+    "exposure": 1139.74,
+    "unrealized": 11.66,
+    "unrealizedPct": 1.01,
     "openedAt": "2026-12-17",
     "openedTs": "2026-12-17T09:35:00-05:00",
     "lastAddDate": "2026-12-17",
@@ -495,45 +438,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 57.03,
-    "lastBarTs": "2026-12-17T13:45:00-05:00"
+    "maintReq": 56.99,
+    "lastBarTs": "2026-12-17T13:55:00-05:00"
    }
   ],
-  "realizedPL": -665.8,
+  "realizedPL": -609.22,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 116.0063,
-   "commission": 61.02,
-   "fees": 3.87,
+   "slippage": 116.6094,
+   "commission": 61.37,
+   "fees": 3.91,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3554.44,
-  "shortValue": 3478.03,
-  "positionsValue": 76.41,
-  "totalValue": 2376.95,
-  "grossExposure": 7032.46,
-  "netExposure": 76.41,
-  "leverage": 2.959,
-  "maintenanceReq": 351.62,
-  "marginBuffer": 2025.33,
-  "regTInitialReq": 703.25,
-  "regTExcess": 1673.7,
-  "buyingPower": 16737.04,
+  "longValue": 2345.71,
+  "shortValue": 3482.05,
+  "positionsValue": -1136.34,
+  "totalValue": 2372.17,
+  "grossExposure": 5827.75,
+  "netExposure": -1136.34,
+  "leverage": 2.457,
+  "maintenanceReq": 291.4,
+  "marginBuffer": 2080.77,
+  "regTInitialReq": 582.78,
+  "regTExcess": 1789.39,
+  "buyingPower": 17893.95,
   "marginEligible": true,
-  "closeoutMovePct": 28.8,
+  "closeoutMovePct": 35.7,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -623.05,
-  "totalPLPct": -20.77,
-  "twrPct": -20.77,
-  "asOf": "2026-12-17T13:48:50-05:00",
-  "benchmarkPrice": 716.86,
-  "benchmarkValue": 2966.52,
-  "benchmarkTwrPct": -1.12
+  "totalPL": -627.83,
+  "totalPLPct": -20.93,
+  "twrPct": -20.93,
+  "asOf": "2026-12-17T13:58:54-05:00",
+  "benchmarkPrice": 717.05,
+  "benchmarkValue": 2967.31,
+  "benchmarkTwrPct": -1.09
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -548,9 +491,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 665.11,
-   "at": "2026-12-17T13:45:00-05:00",
-   "ddPct": -12.45,
+   "price": 664.96,
+   "at": "2026-12-17T13:55:00-05:00",
+   "ddPct": -12.47,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -590,7 +533,7 @@
     "2026-12-17"
    ]
   },
-  "lastRunAt": "2026-12-17T13:48:50-05:00",
+  "lastRunAt": "2026-12-17T13:58:54-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-17",
@@ -8256,6 +8199,46 @@
    "runId": "2026-12-17",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261217-07",
+   "ts": "2026-12-17T13:58:54-05:00",
+   "date": "2026-12-17",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "NTSK",
+   "name": "NTSK",
+   "kind": "Hisse",
+   "shares": 33.1362,
+   "quotePrice": 36.4848,
+   "quoteAt": "2026-12-17T13:50:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 36.4666,
+   "value": 1208.36,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (13:50 ET)",
+    "url": "https://finance.yahoo.com/quote/NTSK/"
+   },
+   "reason": "Kâr hedefi: NTSK girişten %5 yükseldi (34,75 $ → 36,48 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NTSK",
+     "url": "https://finance.yahoo.com/quote/NTSK/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-17",
+   "by": "bot",
+   "realizedPL": 56.58,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
   }
  ],
  "snapshots": [
@@ -8471,58 +8454,51 @@
   },
   {
    "date": "2026-12-17",
-   "at": "2026-12-17T13:48:50-05:00",
-   "totalValue": 2376.95,
-   "cash": 2300.54,
-   "positionsValue": 76.41,
-   "plPct": -20.77,
-   "twrPct": -20.77,
+   "at": "2026-12-17T13:58:54-05:00",
+   "totalValue": 2372.17,
+   "cash": 3508.51,
+   "positionsValue": -1136.34,
+   "plPct": -20.93,
+   "twrPct": -20.93,
    "netDeposits": 3000.0,
-   "leverage": 2.959,
-   "benchmarkPrice": 716.86,
-   "benchmarkValue": 2966.52,
-   "qqqPrice": 665.1075,
+   "leverage": 2.457,
+   "benchmarkPrice": 717.05,
+   "benchmarkValue": 2967.31,
+   "qqqPrice": 664.96,
    "holdings": [
     {
      "ticker": "CMG",
      "side": "long",
-     "value": 1156.85,
-     "u": 5.45,
+     "value": 1154.34,
+     "u": 2.94,
      "play": "dayLong"
     },
     {
      "ticker": "SHOP",
      "side": "long",
-     "value": 1189.44,
-     "u": 38.04,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "NTSK",
-     "side": "long",
-     "value": 1208.15,
-     "u": 56.75,
+     "value": 1191.37,
+     "u": 39.97,
      "play": "dayLong"
     },
     {
      "ticker": "MRNA",
      "side": "short",
-     "value": -1214.63,
-     "u": -63.25,
+     "value": -1219.73,
+     "u": -68.35,
      "play": "dayShort"
     },
     {
      "ticker": "SYY",
      "side": "short",
-     "value": -1122.87,
-     "u": 28.52,
+     "value": -1122.58,
+     "u": 28.81,
      "play": "dayShort"
     },
     {
      "ticker": "IREN",
      "side": "short",
-     "value": -1140.52,
-     "u": 10.88,
+     "value": -1139.74,
+     "u": 11.66,
      "play": "dayShort"
     }
    ]
@@ -29574,6 +29550,127 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,96x, SPY +%2,97; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-17T13:53:53-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 716.96,
+    "spyChangePct": 2.99,
+    "qqqChangePct": 4.1,
+    "totalValue": 2375.47,
+    "benchmarkValue": 2966.94,
+    "leverage": 2.961,
+    "marginBuffer": 2023.76,
+    "positions": [
+     {
+      "ticker": "CMG",
+      "side": "long",
+      "price": 34.555,
+      "dayChangePct": -2.55,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SHOP",
+      "side": "long",
+      "price": 166.445,
+      "dayChangePct": -1.08,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NTSK",
+      "side": "long",
+      "price": 36.42,
+      "dayChangePct": 2.07,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MRNA",
+      "side": "short",
+      "price": 261.86,
+      "dayChangePct": 18.58,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SYY",
+      "side": "short",
+      "price": 76.2251,
+      "dayChangePct": 0.73,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "IREN",
+      "side": "short",
+      "price": 13.47,
+      "dayChangePct": 9.6,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,96x, SPY +%2,99; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-17T13:58:54-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 717.05,
+    "spyChangePct": 3.0,
+    "qqqChangePct": 4.07,
+    "totalValue": 2372.17,
+    "benchmarkValue": 2967.31,
+    "leverage": 2.457,
+    "marginBuffer": 2080.77,
+    "positions": [
+     {
+      "ticker": "CMG",
+      "side": "long",
+      "price": 34.465,
+      "dayChangePct": -2.81,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SHOP",
+      "side": "long",
+      "price": 166.59,
+      "dayChangePct": -0.99,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MRNA",
+      "side": "short",
+      "price": 263.1,
+      "dayChangePct": 19.14,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SYY",
+      "side": "short",
+      "price": 76.2,
+      "dayChangePct": 0.7,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "IREN",
+      "side": "short",
+      "price": 13.4357,
+      "dayChangePct": 9.32,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "NTSK long kapatıldı (1.208,36 $)"
+    ]
    }
   ]
  },
@@ -36972,8 +37069,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 64.89,
-   "shortTermRealized": -665.8
+   "commissions": 65.28,
+   "shortTermRealized": -609.22
   }
  },
  "evalHistory": [
@@ -37241,12 +37338,12 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 42,
-   "wins": 19,
-   "pl": -462.34,
+   "closed": 43,
+   "wins": 20,
+   "pl": -405.76,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-16"
+   "last": "2026-12-17"
   },
   "dayShort": {
    "closed": 42,
@@ -37261,7 +37358,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-17T13:48:50-05:00",
+  "asOf": "2026-12-17T13:58:54-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -37363,20 +37460,20 @@
   "daysElapsed": 15,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -20.77,
-  "spyReturnPct": -1.12,
-  "excessPct": -19.65,
+  "returnPct": -20.93,
+  "spyReturnPct": -1.09,
+  "excessPct": -19.84,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -24.57,
+  "drawdownNowPct": -24.72,
   "trades": {
-   "closed": 84,
-   "wins": 41,
-   "winRatePct": 48.8,
-   "avgWin": 36.46,
+   "closed": 85,
+   "wins": 42,
+   "winRatePct": 49.4,
+   "avgWin": 36.94,
    "avgLoss": -50.25,
-   "profitFactor": 0.69,
-   "realizedPL": -665.8
+   "profitFactor": 0.72,
+   "realizedPL": -609.22
   },
   "monthly": [
    {
@@ -37387,9 +37484,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -20.85,
-    "spyPct": -2.07,
-    "excessPct": -18.78
+    "returnPct": -21.01,
+    "spyPct": -2.05,
+    "excessPct": -18.96
    }
   ],
   "uptime": {
@@ -37405,7 +37502,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -19.65,
+    "value": -19.84,
     "unit": "pct"
    },
    {
