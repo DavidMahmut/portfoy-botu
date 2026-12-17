@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T17:11-05:00",
+ "asOf": "2026-12-17T17:42-05:00",
  "week": {
   "start": "2026-12-14",
   "end": "2026-12-18",
@@ -200,11 +200,11 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 106.078,
+   "price": 106.051,
    "prev": 106.62,
    "date": "2026-12-17",
-   "d1": -0.51,
-   "w1": 0.39,
+   "d1": -0.53,
+   "w1": 0.36,
    "chgUnit": "%",
    "spark": [
     104.01,
@@ -221,7 +221,7 @@
     105.92,
     105.72,
     106.62,
-    106.078
+    106.051
    ]
   },
   {
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 45754.1016,
+   "price": 45729.6719,
    "prev": 43988.5391,
    "date": "2026-12-17",
-   "d1": 4.01,
-   "w1": -3.88,
+   "d1": 3.96,
+   "w1": -3.93,
    "chgUnit": "%",
    "spark": [
     52760.8906,
@@ -407,7 +407,7 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    45754.1016
+    45729.6719
    ]
   },
   {
@@ -448,11 +448,11 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.3501,
+   "price": 51.3453,
    "prev": 51.2349,
    "date": "2026-12-17",
    "d1": 0.22,
-   "w1": 0.68,
+   "w1": 0.67,
    "chgUnit": "%",
    "spark": [
     50.7738,
@@ -469,11 +469,11 @@
     51.2009,
     51.1574,
     51.2349,
-    51.3501
+    51.3453
    ]
   }
  ],
- "marketsAt": "2026-12-17T17:11-05:00",
+ "marketsAt": "2026-12-17T17:42-05:00",
  "econ": [
   {
    "at": "2026-12-15T08:30-05:00",
@@ -726,22 +726,7 @@
    "last": 193.0,
    "unit": "",
    "why": "İş piyasasının en güncel göstergesi; her perşembe 08:30.",
-   "more": [
-    {
-     "name": "Cont Jobless Clm",
-     "actual": 1.68,
-     "expected": null,
-     "last": 1.66,
-     "unit": ""
-    },
-    {
-     "name": "Jobless Clm 4Wk Avg",
-     "actual": 187.0,
-     "expected": null,
-     "last": 191.75,
-     "unit": ""
-    }
-   ]
+   "more": []
   },
   {
    "at": "2026-12-17T08:30-05:00",
@@ -775,6 +760,28 @@
   {
    "at": "2026-12-17T08:30-05:00",
    "day": "2026-12-17",
+   "name": "Import Prices MM",
+   "tr": "İthalat / ihracat fiyatları",
+   "imp": 1,
+   "period": "Nov",
+   "actual": 0.8,
+   "expected": null,
+   "last": 1.1,
+   "unit": "%",
+   "why": null,
+   "more": [
+    {
+     "name": "Export Prices MM",
+     "actual": -0.7,
+     "expected": null,
+     "last": 1.1,
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-17T08:30-05:00",
+   "day": "2026-12-17",
    "name": "Philly Fed Business Indx",
    "tr": "Bölgesel Fed imalat endeksi",
    "imp": 1,
@@ -786,13 +793,54 @@
    "why": null,
    "more": [
     {
+     "name": "Philly Fed 6M Index",
+     "actual": 26.4,
+     "expected": null,
+     "last": 33.6,
+     "unit": ""
+    },
+    {
+     "name": "Philly Fed Capex Index",
+     "actual": 35.1,
+     "expected": null,
+     "last": 18.9,
+     "unit": ""
+    },
+    {
      "name": "Philly Fed Employment",
      "actual": 5.3,
      "expected": null,
      "last": 11.6,
      "unit": ""
+    },
+    {
+     "name": "Philly Fed New Orders",
+     "actual": 21.5,
+     "expected": null,
+     "last": -0.4,
+     "unit": ""
+    },
+    {
+     "name": "Philly Fed Prices Paid",
+     "actual": 51.3,
+     "expected": null,
+     "last": 58.2,
+     "unit": ""
     }
    ]
+  },
+  {
+   "at": "2026-12-17T08:30-05:00",
+   "day": "2026-12-17",
+   "name": "House Starts MM: Change",
+   "tr": null,
+   "imp": 0,
+   "period": "Nov",
+   "actual": -7.1,
+   "expected": null,
+   "last": 9.9,
+   "unit": "%",
+   "more": []
   },
   {
    "at": "2026-12-17T10:00-05:00",
@@ -969,7 +1017,7 @@
    "more": []
   }
  ],
- "econAt": "2026-12-17T17:11-05:00",
+ "econAt": "2026-12-17T17:42-05:00",
  "earnings": [
   {
    "t": "ORCL",
@@ -1031,11 +1079,11 @@
    "name": "Micron Technology, Inc.",
    "capB": 976.6,
    "day": "2026-12-17",
-   "when": "kapanıştan sonra",
-   "event": "Q1 2027 Earnings Announcement",
+   "when": null,
+   "event": NaN,
    "epsEst": 38.44,
-   "epsActual": null,
-   "surprisePct": null
+   "epsActual": 39.93,
+   "surprisePct": 3.87
   },
   {
    "t": "ACN",
@@ -1058,17 +1106,6 @@
    "epsEst": 1.36,
    "epsActual": 1.41,
    "surprisePct": 3.32
-  },
-  {
-   "t": "NKE",
-   "name": "NIKE, Inc.",
-   "capB": 50.6,
-   "day": "2026-12-17",
-   "when": "kapanıştan sonra",
-   "event": "Q2 2027 Earnings Announcement",
-   "epsEst": 0.37,
-   "epsActual": null,
-   "surprisePct": null
   },
   {
    "t": "GIS",
@@ -1104,7 +1141,7 @@
    "surprisePct": null
   }
  ],
- "earningsAt": "2026-12-17T17:11-05:00",
+ "earningsAt": "2026-12-17T17:42-05:00",
  "ipos": [
   {
    "t": "AASE",
@@ -1198,7 +1235,7 @@
    "sizeM": null
   }
  ],
- "iposAt": "2026-12-17T17:11-05:00",
+ "iposAt": "2026-12-17T17:42-05:00",
  "special": [
   {
    "day": "2026-12-18",
