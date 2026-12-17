@@ -139,344 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 3508.51,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "CMG",
-    "name": "Chipotle Mexican Grill, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 33.4931,
-    "avgCost": 34.3772,
-    "costBasis": 1151.4,
-    "lastPrice": 34.71,
-    "lastPriceAt": "2026-12-17T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CMG/"
-    },
-    "marketValue": 1162.55,
-    "exposure": 1162.55,
-    "unrealized": 11.15,
-    "unrealizedPct": 0.97,
-    "openedAt": "2026-12-17",
-    "openedTs": "2026-12-17T09:35:00-05:00",
-    "lastAddDate": "2026-12-17",
-    "stopPrice": null,
-    "extremeSinceEntry": 34.36000061035156,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): CMG (Chipotle Mexican Grill, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,19, son 20 gün −%1,1, 200 günlük ortalamanın üstünde; haber: Not düşürme. Büyüklük hesabın 0,50 katı (1.151,40 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 36.0961,
-    "exitDate": "2026-12-17",
-    "rank": 1,
-    "pick": {
-     "t": "CMG",
-     "n": "Chipotle Mexican Grill, Inc.",
-     "ex": "N",
-     "cap": 46.93,
-     "dv": 579.7,
-     "prevClose": 35.45,
-     "ref": 34.32,
-     "gap": -0.03188,
-     "mom": -0.01061,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03188,
-     "headline": {
-      "title": "Chipotle Just Dropped 13% in a Week on a Grill Backlash. Is It Time to Sell, or Load Up?",
-      "url": "https://www.tikr.com/blog/chipotle-just-dropped-13-in-a-week-on-a-grill-backlash-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261217-mx859qm5",
-      "publisher": "TIKR",
-      "at": "2026-12-17T12:08:12+00:00"
-     },
-     "cat": "Not düşürme",
-     "kind": "soft",
-     "why": "Açılış boşluk −%3,19, son 20 gün −%1,1, 200 günlük ortalamanın üstünde; haber: Not düşürme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.13,
-    "lastBarTs": "2026-12-17T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SHOP",
-    "name": "Shopify Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 7.1515,
-    "avgCost": 161.0005,
-    "costBasis": 1151.4,
-    "lastPrice": 166.44,
-    "lastPriceAt": "2026-12-17T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SHOP/"
-    },
-    "marketValue": 1190.3,
-    "exposure": 1190.3,
-    "unrealized": 38.9,
-    "unrealizedPct": 3.38,
-    "openedAt": "2026-12-17",
-    "openedTs": "2026-12-17T09:35:00-05:00",
-    "lastAddDate": "2026-12-17",
-    "stopPrice": null,
-    "extremeSinceEntry": 160.9199981689453,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): SHOP (Shopify Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,53, son 20 gün +%18,6, 200 günlük ortalamanın üstünde; haber: Not yükseltme. Büyüklük hesabın 0,50 katı (1.151,40 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 169.0505,
-    "exitDate": "2026-12-17",
-    "rank": 2,
-    "pick": {
-     "t": "SHOP",
-     "n": "Shopify Inc.",
-     "ex": "Q",
-     "cap": 203.65,
-     "dv": 1863.8,
-     "prevClose": 168.26,
-     "ref": 164.0,
-     "gap": -0.02532,
-     "mom": 0.18576,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02532,
-     "headline": {
-      "title": "“The First Black Friday in the Agentic Era”: Shopify Just Gained 14% in a Month. Take Profits, or Buy More?",
-      "url": "https://www.tikr.com/blog/the-first-black-friday-in-the-agentic-era-shopify-just-gained-14-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-2vxcf63r",
-      "publisher": "TIKR",
-      "at": "2026-12-17T11:19:51+00:00"
-     },
-     "cat": "Not yükseltme",
-     "kind": "soft",
-     "why": "Açılış boşluk −%2,53, son 20 gün +%18,6, 200 günlük ortalamanın üstünde; haber: Not yükseltme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.51,
-    "lastBarTs": "2026-12-17T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "MRNA",
-    "name": "Moderna, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 4.636,
-    "avgCost": 248.3558,
-    "costBasis": 1151.38,
-    "lastPrice": 247.7499,
-    "lastPriceAt": "2026-12-17T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MRNA/"
-    },
-    "marketValue": -1148.57,
-    "exposure": 1148.57,
-    "unrealized": 2.81,
-    "unrealizedPct": 0.24,
-    "openedAt": "2026-12-17",
-    "openedTs": "2026-12-17T09:35:00-05:00",
-    "lastAddDate": "2026-12-17",
-    "stopPrice": null,
-    "extremeSinceEntry": 248.47999572753906,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): MRNA (Moderna, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%18,67, son 20 gün +%6,8, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.151,40 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 235.938,
-    "exitDate": "2026-12-17",
-    "rank": 1,
-    "pick": {
-     "t": "MRNA",
-     "n": "Moderna, Inc.",
-     "ex": "Q",
-     "cap": 88.46,
-     "dv": 2040.0,
-     "prevClose": 220.76,
-     "ref": 261.975,
-     "gap": 0.1867,
-     "mom": 0.0675,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.1867,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%18,67, son 20 gün +%6,8, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 57.43,
-    "lastBarTs": "2026-12-17T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SYY",
-    "name": "Sysco Holdings Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 14.732,
-    "avgCost": 78.1559,
-    "costBasis": 1151.39,
-    "lastPrice": 75.895,
-    "lastPriceAt": "2026-12-17T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SYY/"
-    },
-    "marketValue": -1118.09,
-    "exposure": 1118.09,
-    "unrealized": 33.3,
-    "unrealizedPct": 2.89,
-    "openedAt": "2026-12-17",
-    "openedTs": "2026-12-17T09:35:00-05:00",
-    "lastAddDate": "2026-12-17",
-    "stopPrice": null,
-    "extremeSinceEntry": 78.19499969482422,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): SYY (Sysco Holdings Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%8,96, son 20 gün −%3,0, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.151,40 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 74.2481,
-    "exitDate": "2026-12-17",
-    "rank": 2,
-    "pick": {
-     "t": "SYY",
-     "n": "Sysco Holdings Corporation",
-     "ex": "N",
-     "cap": 37.58,
-     "dv": 276.6,
-     "prevClose": 75.645,
-     "ref": 82.42,
-     "gap": 0.08956,
-     "mom": -0.03007,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.08956,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%8,96, son 20 gün −%3,0, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 55.9,
-    "lastBarTs": "2026-12-17T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "IREN",
-    "name": "IREN Limited",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 84.8289,
-    "avgCost": 13.5732,
-    "costBasis": 1151.4,
-    "lastPrice": 13.2533,
-    "lastPriceAt": "2026-12-17T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/IREN/"
-    },
-    "marketValue": -1124.26,
-    "exposure": 1124.26,
-    "unrealized": 27.14,
-    "unrealizedPct": 2.36,
-    "openedAt": "2026-12-17",
-    "openedTs": "2026-12-17T09:35:00-05:00",
-    "lastAddDate": "2026-12-17",
-    "stopPrice": null,
-    "extremeSinceEntry": 13.579999923706055,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): IREN (IREN Limited). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%8,61, son 20 gün −%22,5, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık. Büyüklük hesabın 0,50 katı (1.151,40 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 12.8945,
-    "exitDate": "2026-12-17",
-    "rank": 3,
-    "pick": {
-     "t": "IREN",
-     "n": "IREN Limited",
-     "ex": "Q",
-     "cap": 5.02,
-     "dv": 1197.3,
-     "prevClose": 12.255,
-     "ref": 13.31,
-     "gap": 0.08609,
-     "mom": -0.22461,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.08609,
-     "headline": {
-      "title": "Nebius vs. IREN: A 65% AI-Cloud Wipeout Exposes Who Actually Survives the Compute Crunch",
-      "url": "https://247wallst.com/investing/2026/12/17/nebius-vs-iren-a-65-ai-cloud-wipeout-exposes-who-actually-survives-the-compute-crunch/",
-      "publisher": "24/7 Wall St.",
-      "at": "2026-12-17T13:57:37+00:00"
-     },
-     "cat": "Büyük sözleşme / ortaklık",
-     "kind": "hard",
-     "why": "Açılış boşluk +%8,61, son 20 gün −%22,5, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 56.21,
-    "lastBarTs": "2026-12-17T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -609.22,
+  "cash": 2501.16,
+  "positions": [],
+  "realizedPL": -465.21,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 116.6094,
-   "commission": 61.37,
-   "fees": 3.91,
+   "slippage": 119.4583,
+   "commission": 63.12,
+   "fees": 3.99,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 2352.84,
-  "shortValue": 3390.92,
-  "positionsValue": -1038.08,
-  "totalValue": 2470.43,
-  "grossExposure": 5743.76,
-  "netExposure": -1038.08,
-  "leverage": 2.325,
-  "maintenanceReq": 287.18,
-  "marginBuffer": 2183.25,
-  "regTInitialReq": 574.38,
-  "regTExcess": 1896.05,
-  "buyingPower": 18960.54,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2501.16,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2501.16,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2501.16,
+  "buyingPower": 25011.6,
   "marginEligible": true,
-  "closeoutMovePct": 38.01,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -529.57,
-  "totalPLPct": -17.65,
-  "twrPct": -17.65,
-  "asOf": "2026-12-17T15:45:59-05:00",
-  "benchmarkPrice": 717.19,
-  "benchmarkValue": 2967.89,
-  "benchmarkTwrPct": -1.07
+  "totalPL": -498.84,
+  "totalPLPct": -16.63,
+  "twrPct": -16.63,
+  "asOf": "2026-12-17T15:56:03-05:00",
+  "benchmarkPrice": 718.08,
+  "benchmarkValue": 2971.57,
+  "benchmarkTwrPct": -0.95
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -491,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 665.18,
-   "at": "2026-12-17T15:45:00-05:00",
-   "ddPct": -12.44,
+   "price": 666.54,
+   "at": "2026-12-17T15:55:00-05:00",
+   "ddPct": -12.26,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -533,7 +232,7 @@
     "2026-12-17"
    ]
   },
-  "lastRunAt": "2026-12-17T15:45:59-05:00",
+  "lastRunAt": "2026-12-17T15:56:03-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-17",
@@ -8239,6 +7938,206 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayLong"
+  },
+  {
+   "id": "t-20261217-08",
+   "ts": "2026-12-17T15:56:03-05:00",
+   "date": "2026-12-17",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "CMG",
+   "name": "CMG",
+   "kind": "Hisse",
+   "shares": 33.4931,
+   "quotePrice": 34.591,
+   "quoteAt": "2026-12-17T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 34.5737,
+   "value": 1157.98,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CMG/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CMG",
+     "url": "https://finance.yahoo.com/quote/CMG/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-17",
+   "by": "bot",
+   "realizedPL": 6.19,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261217-09",
+   "ts": "2026-12-17T15:56:03-05:00",
+   "date": "2026-12-17",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "kind": "Hisse",
+   "shares": 7.1515,
+   "quotePrice": 166.48,
+   "quoteAt": "2026-12-17T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 166.3968,
+   "value": 1189.99,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SHOP/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SHOP",
+     "url": "https://finance.yahoo.com/quote/SHOP/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-17",
+   "by": "bot",
+   "realizedPL": 38.2,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261217-10",
+   "ts": "2026-12-17T15:56:03-05:00",
+   "date": "2026-12-17",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "MRNA",
+   "name": "MRNA",
+   "kind": "Hisse",
+   "shares": 4.636,
+   "quotePrice": 240.01,
+   "quoteAt": "2026-12-17T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 240.13,
+   "value": 1113.24,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MRNA/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MRNA",
+     "url": "https://finance.yahoo.com/quote/MRNA/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-17",
+   "by": "bot",
+   "realizedPL": 37.78,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261217-11",
+   "ts": "2026-12-17T15:56:03-05:00",
+   "date": "2026-12-17",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "SYY",
+   "name": "SYY",
+   "kind": "Hisse",
+   "shares": 14.732,
+   "quotePrice": 75.84,
+   "quoteAt": "2026-12-17T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 75.8779,
+   "value": 1117.83,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SYY/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SYY",
+     "url": "https://finance.yahoo.com/quote/SYY/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-17",
+   "by": "bot",
+   "realizedPL": 33.21,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261217-12",
+   "ts": "2026-12-17T15:56:03-05:00",
+   "date": "2026-12-17",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "IREN",
+   "name": "IREN",
+   "kind": "Hisse",
+   "shares": 84.8289,
+   "quotePrice": 13.225,
+   "quoteAt": "2026-12-17T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 13.2316,
+   "value": 1122.42,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/IREN/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: IREN",
+     "url": "https://finance.yahoo.com/quote/IREN/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-17",
+   "by": "bot",
+   "realizedPL": 28.63,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -8454,54 +8353,18 @@
   },
   {
    "date": "2026-12-17",
-   "at": "2026-12-17T15:45:59-05:00",
-   "totalValue": 2470.43,
-   "cash": 3508.51,
-   "positionsValue": -1038.08,
-   "plPct": -17.65,
-   "twrPct": -17.65,
+   "at": "2026-12-17T15:56:03-05:00",
+   "totalValue": 2501.16,
+   "cash": 2501.16,
+   "positionsValue": 0.0,
+   "plPct": -16.63,
+   "twrPct": -16.63,
    "netDeposits": 3000.0,
-   "leverage": 2.325,
-   "benchmarkPrice": 717.19,
-   "benchmarkValue": 2967.89,
-   "qqqPrice": 665.185,
-   "holdings": [
-    {
-     "ticker": "CMG",
-     "side": "long",
-     "value": 1162.55,
-     "u": 11.15,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SHOP",
-     "side": "long",
-     "value": 1190.3,
-     "u": 38.9,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "MRNA",
-     "side": "short",
-     "value": -1148.57,
-     "u": 2.81,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "SYY",
-     "side": "short",
-     "value": -1118.09,
-     "u": 33.3,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "IREN",
-     "side": "short",
-     "value": -1124.26,
-     "u": 27.14,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 718.08,
+   "benchmarkValue": 2971.57,
+   "qqqPrice": 666.54,
+   "holdings": []
   }
  ],
  "checks": {
@@ -30791,6 +30654,82 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,33x, SPY +%3,02; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-17T15:51:02-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 716.74,
+    "spyChangePct": 2.96,
+    "qqqChangePct": 3.98,
+    "totalValue": 2498.83,
+    "benchmarkValue": 2966.02,
+    "leverage": 2.289,
+    "marginBuffer": 2212.9,
+    "positions": [
+     {
+      "ticker": "CMG",
+      "side": "long",
+      "price": 34.725,
+      "dayChangePct": -2.07,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SHOP",
+      "side": "long",
+      "price": 166.6,
+      "dayChangePct": -0.99,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MRNA",
+      "side": "short",
+      "price": 244.2,
+      "dayChangePct": 10.58,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SYY",
+      "side": "short",
+      "price": 75.82,
+      "dayChangePct": 0.2,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "IREN",
+      "side": "short",
+      "price": 13.145,
+      "dayChangePct": 6.96,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,29x, SPY +%2,96; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-17T15:56:03-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 718.08,
+    "spyChangePct": 3.15,
+    "qqqChangePct": 4.32,
+    "totalValue": 2501.16,
+    "benchmarkValue": 2971.57,
+    "leverage": 0.0,
+    "marginBuffer": 2501.16,
+    "positions": [],
+    "actions": [
+     "CMG long kapatıldı (1.157,98 $)",
+     "SHOP long kapatıldı (1.189,99 $)",
+     "MRNA short kapatıldı (1.113,24 $)",
+     "SYY short kapatıldı (1.117,83 $)",
+     "IREN short kapatıldı (1.122,42 $)"
+    ]
    }
   ]
  },
@@ -37697,7 +37636,7 @@
    "date": "2026-12-17",
    "at": "2026-12-17T09:35:47-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 200,59 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -37707,7 +37646,8 @@
     "LONG NTSK 1.151,40 $, hedef 36,48 $ (Açılış boşluk −%2,51, son 20 gün +%71,1, 200 günlük ortalamanın üstünde).",
     "SHORT MRNA 1.151,40 $, hedef 235,94 $ (Açılış boşluk +%18,67, son 20 gün +%6,8, 200 günlük ortalamanın üstünde).",
     "SHORT SYY 1.151,40 $, hedef 74,25 $ (Açılış boşluk +%8,96, son 20 gün −%3,0, 200 günlük ortalamanın altında).",
-    "SHORT IREN 1.151,40 $, hedef 12,89 $ (Açılış boşluk +%8,61, son 20 gün −%22,5, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık)."
+    "SHORT IREN 1.151,40 $, hedef 12,89 $ (Açılış boşluk +%8,61, son 20 gün −%22,5, 200 günlük ortalamanın altında; haber: Büyük sözleşme / ortaklık).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu 200,59 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -38189,8 +38129,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 65.28,
-   "shortTermRealized": -609.22
+   "commissions": 67.11,
+   "shortTermRealized": -465.21
   }
  },
  "evalHistory": [
@@ -38458,27 +38398,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 43,
-   "wins": 20,
-   "pl": -405.76,
+   "closed": 45,
+   "wins": 22,
+   "pl": -361.37,
    "best": 73.81,
    "worst": -135.92,
    "last": "2026-12-17"
   },
   "dayShort": {
-   "closed": 42,
-   "wins": 22,
-   "pl": -203.46,
+   "closed": 45,
+   "wins": 25,
+   "pl": -103.84,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-16"
+   "last": "2026-12-17"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-17T15:45:59-05:00",
+  "asOf": "2026-12-17T15:56:03-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -38580,20 +38520,20 @@
   "daysElapsed": 15,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -17.65,
-  "spyReturnPct": -1.07,
-  "excessPct": -16.58,
+  "returnPct": -16.63,
+  "spyReturnPct": -0.95,
+  "excessPct": -15.68,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -21.6,
+  "drawdownNowPct": -20.63,
   "trades": {
-   "closed": 85,
-   "wins": 42,
-   "winRatePct": 49.4,
-   "avgWin": 36.94,
+   "closed": 90,
+   "wins": 47,
+   "winRatePct": 52.2,
+   "avgWin": 36.08,
    "avgLoss": -50.25,
-   "profitFactor": 0.72,
-   "realizedPL": -609.22
+   "profitFactor": 0.78,
+   "realizedPL": -465.21
   },
   "monthly": [
    {
@@ -38604,9 +38544,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -17.73,
-    "spyPct": -2.03,
-    "excessPct": -15.7
+    "returnPct": -16.71,
+    "spyPct": -1.91,
+    "excessPct": -14.8
    }
   ],
   "uptime": {
@@ -38622,7 +38562,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -16.58,
+    "value": -15.68,
     "unit": "pct"
    },
    {
