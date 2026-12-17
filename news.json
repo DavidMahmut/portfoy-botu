@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-17T13:08:54-05:00",
+ "asOf": "2026-12-17T13:39:05-05:00",
  "sections": [
   {
    "ticker": "CMG",
    "name": "Chipotle Mexican Grill, Inc.",
    "role": "long",
-   "dayChangePct": -2.5,
-   "unrealizedPct": 0.57,
+   "dayChangePct": -2.66,
+   "unrealizedPct": 0.4,
    "items": [
     {
      "title": "Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask",
@@ -52,8 +52,8 @@
    "ticker": "SHOP",
    "name": "Shopify Inc.",
    "role": "long",
-   "dayChangePct": -1.78,
-   "unrealizedPct": 2.65,
+   "dayChangePct": -1.44,
+   "unrealizedPct": 3.0,
    "items": [
     {
      "title": "5 Charts That Defined Global Markets in 2026",
@@ -100,8 +100,8 @@
    "ticker": "NTSK",
    "name": "Netskope, Inc.",
    "role": "long",
-   "dayChangePct": 1.46,
-   "unrealizedPct": 4.18,
+   "dayChangePct": 1.75,
+   "unrealizedPct": 4.48,
    "items": [
     {
      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
@@ -120,8 +120,8 @@
    "ticker": "MRNA",
    "name": "Moderna, Inc.",
    "role": "short",
-   "dayChangePct": 21.59,
-   "unrealizedPct": -8.11,
+   "dayChangePct": 19.22,
+   "unrealizedPct": -6.0,
    "items": [
     {
      "title": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
@@ -130,6 +130,17 @@
      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
      "at": "2026-12-17T12:42-05:00",
      "tags": [
+      "AI & chips"
+     ]
+    },
+    {
+     "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+     "summary": "Nvidia rises following testimony from Commerce Secretary Howard Lutnick before the Senate, while Moderna is the best stock in the S&P 500 for the trading session after its cancer vaccine shows promise in a mid-stage trial.",
+     "publisher": "Barrons.com",
+     "url": "https://www.barrons.com/articles/stock-movers-e5e589f8?siteid=yhoof2&yptr=yahoo",
+     "at": "2026-12-17T12:29-05:00",
+     "tags": [
+      "Policy & politics",
       "AI & chips"
      ]
     },
@@ -148,16 +159,6 @@
      "url": "https://www.ibtimes.com/moderna-merck-personalized-bladder-cancer-vaccine-results-3811011",
      "at": "2026-12-17T11:57-05:00",
      "tags": []
-    },
-    {
-     "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus",
-     "summary": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 17 (Reuters) - The S&P 500 and the Nasdaq climbed 2% on Thursday, as semiconductor stocks extended their rebound to a second session after a recent",
-     "publisher": "Reuters",
-     "url": "https://finance.yahoo.com/news/wall-st-set-rise-open-135625127.html",
-     "at": "2026-12-17T11:37-05:00",
-     "tags": [
-      "AI & chips"
-     ]
     }
    ]
   },
@@ -165,16 +166,16 @@
    "ticker": "SYY",
    "name": "Sysco Holdings Corporation",
    "role": "short",
-   "dayChangePct": 0.85,
-   "unrealizedPct": 2.36,
+   "dayChangePct": 0.7,
+   "unrealizedPct": 2.5,
    "items": []
   },
   {
    "ticker": "IREN",
    "name": "IREN Limited",
    "role": "short",
-   "dayChangePct": 9.44,
-   "unrealizedPct": 0.91,
+   "dayChangePct": 9.24,
+   "unrealizedPct": 1.09,
    "items": [
     {
      "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
@@ -423,6 +424,47 @@
  ],
  "market": [
   {
+   "title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns",
+   "summary": "By Georgina McCartney HOUSTON, Dec 17 (Reuters) - Oil prices rose over $3 on Thursday, extending the previous day's gains, as attacks on tankers in the Middle East revived concerns about disruptions",
+   "publisher": "Reuters",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
+   "at": "2026-12-17T13:29-05:00",
+   "tags": [
+    "Energy"
+   ]
+  },
+  {
+   "title": "Peru Secures $2 Billion Lifeline for Its Struggling State Oil Giant",
+   "summary": "Peru has secured a $2 billion financing package to stabilize Petroperu as the struggling state oil giant seeks private investment and restructures its operations.",
+   "publisher": "Oilprice.com",
+   "url": "https://finance.yahoo.com/energy/articles/peru-secures-2-billion-lifeline-181536643.html",
+   "at": "2026-12-17T13:15-05:00",
+   "tags": [
+    "Energy"
+   ]
+  },
+  {
+   "title": "3 Canadian Oil And Gas Stocks If Export Growth Reshapes The Market",
+   "summary": "Canada is quietly running a high stakes thought experiment. If oil exports doubled by 2030 and income taxes fell 10%, the result could be a 7.3% lift to real GDP and hundreds of thousands of new jobs, with energy producers and pipeline operators squarely in th…",
+   "publisher": "Simply Wall St.",
+   "url": "https://finance.yahoo.com/energy/articles/3-canadian-oil-gas-stocks-180954993.html",
+   "at": "2026-12-17T13:09-05:00",
+   "tags": [
+    "Energy"
+   ]
+  },
+  {
+   "title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
+   "summary": "The Dow Jones index gains Thursday as Howard Lutnick testifies in front of Congress. Micron earnings are due late.",
+   "publisher": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+   "at": "2026-12-17T13:08-05:00",
+   "tags": [
+    "Policy & politics",
+    "Earnings"
+   ]
+  },
+  {
    "title": "Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices",
    "summary": "Strikes on tankers from the northern Gulf to the Gulf of Aden push Brent toward $88, reviving supply worries.",
    "publisher": "GuruFocus.com",
@@ -465,63 +507,6 @@
    ]
   },
   {
-   "title": "Why Advanced Micro Devices Just Jumped Again",
-   "summary": "AMD stock is jumping again on hopes that more U.S. chips can be sold to China.",
-   "publisher": "Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/17/why-advanced-micro-devices-just-jumped-again/",
-   "at": "2026-12-17T12:19-05:00",
-   "tags": [
-    "Policy & politics",
-    "AI & chips"
-   ]
-  },
-  {
-   "title": "Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
-   "summary": "Exxon just extended a 44-year dividend streak while crude slid and the stock sank. Its CEO swears the payout is untouchable, but one other cash commitment may be the first to give if a bad quarter hits.",
-   "publisher": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/",
-   "at": "2026-12-17T12:17-05:00",
-   "tags": [
-    "Earnings",
-    "Energy",
-    "Corporate"
-   ]
-  },
-  {
-   "title": "Tech rally lifts stock markets after AI turbulence",
-   "summary": "Tech stocks rallied on Thursday as industry giants unveiled a series of moves to boost investments in the sector despite long-running worries about profitability and rising interest rates.\"Oversold tech stocks have gone bananas this afternoon, rallying hard as…",
-   "publisher": "AFP",
-   "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-resume-gains-fresh-024656545.html",
-   "at": "2026-12-17T11:56-05:00",
-   "tags": [
-    "Fed & rates",
-    "Earnings",
-    "AI & chips"
-   ]
-  },
-  {
-   "title": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns",
-   "summary": "By Georgina McCartney HOUSTON, Dec 17 (Reuters) - Oil prices rose over 3% on Thursday, extending the previous day's gains, as attacks on tankers in the Middle East revived concerns about disruptions",
-   "publisher": "Reuters",
-   "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
-   "at": "2026-12-17T11:33-05:00",
-   "tags": [
-    "Energy"
-   ]
-  },
-  {
-   "title": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage)",
-   "summary": "The Dow Jones index gains Thursday as Howard Lutnick testifies in front of Congress. Micron earnings are due late.",
-   "publisher": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-   "at": "2026-12-17T11:20-05:00",
-   "tags": [
-    "Policy & politics",
-    "Earnings",
-    "AI & chips"
-   ]
-  },
-  {
    "title": "Jim Cramer Says There’s One Type of Stock He Won’t Recommend While the Fed Is Raising Rates",
    "summary": "A Lightning Round caller made a polished bullish pitch, and Cramer shut it down on principle. His reasoning exposes a weak spot in many portfolios, plus a four-point checklist to test whether your holdings share it.",
    "publisher": "24/7 Wall St.",
@@ -551,19 +536,164 @@
    "tags": [
     "Fed & rates"
    ]
+  },
+  {
+   "title": "3 U.S. Financial Stocks Built for Higher Short Term Yields",
+   "summary": "When US 10 year Treasury yields flirt with 4.90% and cash suddenly looks more rewarding, short term fixed income moves from boring background detail to the main plot. Higher for longer talk from the Fed and a stubbornly narrow yield curve turn front end rates …",
+   "publisher": "Simply Wall St.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-u-financial-stocks-built-151149189.html",
+   "at": "2026-12-15T10:11-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-17T13:08:54-05:00",
+  "asOf": "2026-12-17T13:39:05-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
   "errors": [],
   "feedCounts": {
    "Piyasa haberleri": 7,
-   "Tüm yazılar": 25
+   "Tüm yazılar": 24
   },
   "market": [
+   {
+    "title": "ClearBridge Emerging Markets Fund Q3 2026 Commentary",
+    "url": "https://seekingalpha.com/article/4978738-clearbridge-emerging-markets-fund-q3-2026-commentary",
+    "at": "2026-12-17T13:37-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "MACEX",
+     "MCECX",
+     "MCEIX",
+     "MCEMX",
+     "MEFIX"
+    ],
+    "author": null
+   },
+   {
+    "title": "Deckers Outdoor: Attractively Priced For Upside, Shares A 'Buy'",
+    "url": "https://seekingalpha.com/article/4978737-deckers-outdoor-attractively-priced-for-upside-shares-a-buy",
+    "at": "2026-12-17T13:36-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "DECK"
+    ],
+    "author": null
+   },
+   {
+    "title": "Anthropic releases hundreds of AI-driven biological ideas for further research",
+    "url": "https://seekingalpha.com/news/4684019-anthropic-posts-a-trove-ai-driven-biology-ideas",
+    "at": "2026-12-17T13:35-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Loaded for 2027: Academy Sports' guns and ammo, blue-collar appeal earns an upgrade",
+    "url": "https://seekingalpha.com/news/4683987-loaded-for-2027-academy-sports-guns-and-ammo-blue-collar-appeal-earns-an-upgrade",
+    "at": "2026-12-17T13:33-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Carnival Q4 Earnings Preview: FY27 outlook, booking momentum in focus",
+    "url": "https://seekingalpha.com/news/4683890-carnival-q4-earnings-preview-fy27-outlook-booking-momentum-in-focus",
+    "at": "2026-12-17T13:32-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Methode Electronics, Inc. (MEI) Analyst/Investor Day - Slideshow",
+    "url": "https://seekingalpha.com/article/4978749-methode-electronics-inc-mei-analyst-investor-day-slideshow",
+    "at": "2026-12-17T13:32-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "MEI"
+    ],
+    "author": null
+   },
+   {
+    "title": "Ecopetrol shifts focus back to oil and gas in 2027-30 investment plan",
+    "url": "https://seekingalpha.com/news/4684017-ecopetrol-shifts-focus-back-to-oil-and-gas-in-2027-30-investment-plan",
+    "at": "2026-12-17T13:28-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "TROOPS advances 20% extending gains to fourth session",
+    "url": "https://seekingalpha.com/news/4684012-troops-advances-20-extending-gains-to-fourth-session",
+    "at": "2026-12-17T13:27-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "The Revenge Of Dividend Growth Investing: My Portfolio Gained 5% While The S&P 500 Fell",
+    "url": "https://seekingalpha.com/article/4978733-revenge-dividend-growth-investing-portfolio-gained-5-percent-while-sp500-fell",
+    "at": "2026-12-17T13:24-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "VFV:CA",
+     "XIU:CA",
+     "STN",
+     "STN:CA",
+     "FNV",
+     "FNV:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "3 Worrying Signs For Stock Market Bulls",
+    "url": "https://seekingalpha.com/article/4978732-3-worrying-signs-for-stock-market-bulls",
+    "at": "2026-12-17T13:23-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "NVDA",
+     "KBWB",
+     "JPM",
+     "BAC",
+     "WFC",
+     "KRE"
+    ],
+    "author": null
+   },
+   {
+    "title": "Lowe's plans to act as a venture capitalist for start-ups in its industry",
+    "url": "https://seekingalpha.com/news/4683329-lowes-plans-to-act-as-a-venture-capitalist-for-start-ups-in-its-industry",
+    "at": "2026-12-17T13:20-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Veraxa Biotech AG gains 14% amid first-half earnings report",
+    "url": "https://seekingalpha.com/news/4684013-veraxa-biotech-ag-gains-14-amid-first-half-earnings-report",
+    "at": "2026-12-17T13:14-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "TG Therapeutics: Briumvi's Growth Story Is Getting Stronger",
+    "url": "https://seekingalpha.com/article/4978730-tg-therapeutics-briumvis-growth-story-is-getting-stronger",
+    "at": "2026-12-17T13:14-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SPY",
+     "RHHBY",
+     "NVS",
+     "NVS:CA",
+     "NVSEF",
+     "RHHBF"
+    ],
+    "author": null
+   },
    {
     "title": "GATX Corporation: The Leases Are Strong, The Gains Are Cyclical",
     "url": "https://seekingalpha.com/article/4978729-gatx-the-leases-are-strong-the-gains-are-cyclical",
@@ -572,22 +702,6 @@
     "symbols": [
      "GATX"
     ],
-    "author": null
-   },
-   {
-    "title": "Coinbase Global climbs 7% as broader market rally lifts shares after recent losses",
-    "url": "https://seekingalpha.com/news/4684011-coinbase-global-climbs-7-percent-as-broader-market-rally-lifts-shares-after-recent-losses",
-    "at": "2026-12-17T13:04-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "State Department takes some systems offline after potential security incident: report",
-    "url": "https://seekingalpha.com/news/4684010-state-department-takes-some-systems-offline-after-potential-security-incident-report",
-    "at": "2026-12-17T13:00-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -603,14 +717,6 @@
     "author": null
    },
    {
-    "title": "Corning climbs 6% amid broad market rally",
-    "url": "https://seekingalpha.com/news/4684006-corning-climbs-6-percent-amid-broad-market-rally",
-    "at": "2026-12-17T12:56-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "Black Rock Coffee Bar: Limited Runway As Margins Shrink (Rating Downgrade)",
     "url": "https://seekingalpha.com/article/4978725-black-rock-coffee-bar-limited-runway-as-margins-shrink-downgrade",
     "at": "2026-12-17T12:56-05:00",
@@ -618,38 +724,6 @@
     "symbols": [
      "BRCB"
     ],
-    "author": null
-   },
-   {
-    "title": "Microsoft Copilot growth slowed sharply in September quarter: report",
-    "url": "https://seekingalpha.com/news/4684007-microsoft-copilot-growth-slowed-sharply-in-september-quarter-report",
-    "at": "2026-12-17T12:54-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "NXP Semiconductors climbs 6%; Roth Capital Partners started coverage with Buy",
-    "url": "https://seekingalpha.com/news/4684005-nxp-semiconductors-climbs-6-roth-capital-partners-started-coverage-with-buy",
-    "at": "2026-12-17T12:53-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Akamai downgraded to Sector Weight over uncertainty in cloud infrastructure business: KeyBanc",
-    "url": "https://seekingalpha.com/news/4684002-akamai-downgraded-to-sector-weight-over-uncertainty-in-cloud-infrastructure-business-keybanc",
-    "at": "2026-12-17T12:53-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "NANO Nuclear reports $563M cash position, eyes 2027 NRC construction approval",
-    "url": "https://seekingalpha.com/news/4684001-nano-nuclear-reports-563m-cash-position-eyes-2027-nrc-construction-approval",
-    "at": "2026-12-17T12:52-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -686,70 +760,6 @@
      "CHMI",
      "CHMI.PR.A",
      "CHMI.PR.B"
-    ],
-    "author": null
-   },
-   {
-    "title": "Veradigm Inc. (MDRX) Discusses Audited Financials, SEC Filing Plans and Strategic Reset Transcript",
-    "url": "https://seekingalpha.com/article/4978675-veradigm-inc-mdrx-discusses-audited-financials-sec-filing-plans-and-strategic-reset",
-    "at": "2026-12-17T12:19-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "MDRX"
-    ],
-    "author": null
-   },
-   {
-    "title": "A2Z Cust2Mate Solutions Finally Gives A Sensical Release",
-    "url": "https://seekingalpha.com/article/4978715-a2z-cust2mate-solutions-finally-gives-a-sensical-release",
-    "at": "2026-12-17T12:16-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "AZ"
-    ],
-    "author": null
-   },
-   {
-    "title": "XXV: High 25% Target Yield, Differentiated Approach, But Higher Risk",
-    "url": "https://seekingalpha.com/article/4978714-xxv-high-25-percent-target-yield-differentiated-approach-but-higher-risk",
-    "at": "2026-12-17T12:12-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "XXV"
-    ],
-    "author": null
-   },
-   {
-    "title": "Cintas: Still A Quality Name",
-    "url": "https://seekingalpha.com/article/4978713-cintas-still-a-quality-name",
-    "at": "2026-12-17T12:09-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "CTAS"
-    ],
-    "author": null
-   },
-   {
-    "title": "Enlight Renewable Energy Ltd (ENLT) EEF Erneuerbare Energien Fabrik GmbH, - M&A Call - Slideshow",
-    "url": "https://seekingalpha.com/article/4978728-enlight-renewable-energy-ltd-enlt-eef-erneuerbare-energien-fabrik-gmbh-m-and-a-call-slideshow",
-    "at": "2026-12-17T12:00-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "ENLT"
-    ],
-    "author": null
-   },
-   {
-    "title": "Tesla: This Could Get Ugly",
-    "url": "https://seekingalpha.com/article/4978617-tesla-this-could-get-ugly",
-    "at": "2026-12-17T12:00-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SPCX",
-     "SPCX:CA",
-     "TSLA",
-     "TSLA:CA",
-     "ZTSL:CA"
     ],
     "author": null
    }
@@ -908,92 +918,91 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-17T13:08:54-05:00"
+  "lastGood": "2026-12-17T13:39:05-05:00"
  },
  "digest": {
   "date": "2026-12-17",
   "title": "Daily brief — Thursday, December 17, 2026",
-  "generatedAt": "2026-12-17T13:08-05:00",
+  "generatedAt": "2026-12-17T13:39-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 +3.02%, Nasdaq 100 +4.03%, Dow +2.08%, Russell 2000 +2.29%. VIX 20.6; 10-yr yield 4.98% (+8 bp); WTI $80.76 (+3.09%); gold $3,727 (+2.43%). Tech led the market. Volatility is elevated (VIX above 20). Bond yields jumped, which usually weighs on growth stocks."
+    "text": "S&P 500 +3.01%, Nasdaq 100 +4.08%, Dow +2.04%, Russell 2000 +2.30%. VIX 20.5; 10-yr yield 4.98% (+8 bp); WTI $80.64 (+2.94%); gold $3,736 (+2.66%). Tech led the market. Volatility is elevated (VIX above 20). Bond yields jumped, which usually weighs on growth stocks."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $717.18) is 2.5% below its 200-day average ($735.48). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $717.10) is 2.5% below its 200-day average ($735.48). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,330.11 (+1.19% vs the previous close); cash $2,300.54; 6 positions, leverage 3.02x. Best holding today: MRNA +21.59%; weakest: CMG -2.50%."
+    "text": "Net value $2,363.60 (+2.64% vs the previous close); cash $2,300.54; 6 positions, leverage 2.97x. Best holding today: MRNA +19.22%; weakest: CMG -2.66%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "AI & chips (12), Earnings (8), Policy & politics (5), Energy (5)."
+    "text": "AI & chips (9), Earnings (6), Energy (6), Policy & politics (5)."
    }
   ],
   "headlines": [
    {
-    "title": "Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-stocks-rise-2-06-175611430.html",
-    "publisher": "GuruFocus.com",
-    "at": "2026-12-17T12:56-05:00",
-    "summary": "Strikes on tankers from the northern Gulf to the Gulf of Aden push Brent toward $88, reviving supply worries.",
+    "title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
+    "publisher": "Reuters",
+    "at": "2026-12-17T13:29-05:00",
+    "summary": "By Georgina McCartney HOUSTON, Dec 17 (Reuters) - Oil prices rose over $3 on Thursday, extending the previous day's gains, as attacks on tankers in the Middle East revived concerns about disruptions",
     "tags": [
      "Energy"
     ]
    },
    {
-    "title": "ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval",
-    "url": "https://finance.yahoo.com/energy/articles/exxonmobil-stocks-rise-1-9-175606217.html",
-    "publisher": "GuruFocus.com",
-    "at": "2026-12-17T12:56-05:00",
-    "summary": "Exxon and its partners sanction the long-delayed Papua New Guinea gas export project, targeting first LNG in 2031.",
+    "title": "Peru Secures $2 Billion Lifeline for Its Struggling State Oil Giant",
+    "url": "https://finance.yahoo.com/energy/articles/peru-secures-2-billion-lifeline-181536643.html",
+    "publisher": "Oilprice.com",
+    "at": "2026-12-17T13:15-05:00",
+    "summary": "Peru has secured a $2 billion financing package to stabilize Petroperu as the struggling state oil giant seeks private investment and restructures its operations.",
     "tags": [
-     "Policy & politics"
-    ]
-   },
-   {
-    "title": "EnWave expands BranchOut cheese snack agreement and secures REV trial with global snack giant",
-    "url": "https://finance.yahoo.com/video/enwave-expands-branchout-cheese-snack-175023007.html",
-    "publisher": "Proactive",
-    "at": "2026-12-17T12:50-05:00",
-    "summary": "EnWave Corporation CEO Brent Charleton joined Steve Darling from Proactive to announce two commercial developments for the company’s patented Radiant Energy Vacuum (REV™) dehydration technology, inclu…",
-    "tags": [
-     "Energy",
-     "Corporate"
-    ]
-   },
-   {
-    "title": "Tom Lee Calls Fed Hawkishness 'Needless,' Points To Fading Inflation Shocks And Cooling Oil",
-    "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-calls-fed-hawkishness-needless-points-to-fading-inflation-shocks-and-cooling-oil/cNdcnsbRa2p",
-    "publisher": "Stocktwits",
-    "at": "2026-12-17T12:40-05:00",
-    "summary": "The Fundstrat chief investment officer sees oil to be negative year-on-year beginning March next year if prices stay at current levels.",
-    "tags": [
-     "Fed & rates",
      "Energy"
+    ]
+   },
+   {
+    "title": "3 Canadian Oil And Gas Stocks If Export Growth Reshapes The Market",
+    "url": "https://finance.yahoo.com/energy/articles/3-canadian-oil-gas-stocks-180954993.html",
+    "publisher": "Simply Wall St.",
+    "at": "2026-12-17T13:09-05:00",
+    "summary": "Canada is quietly running a high stakes thought experiment.",
+    "tags": [
+     "Energy"
+    ]
+   },
+   {
+    "title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
+    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+    "publisher": "Investor's Business Daily",
+    "at": "2026-12-17T13:08-05:00",
+    "summary": "The Dow Jones index gains Thursday as Howard Lutnick testifies in front of Congress.",
+    "tags": [
+     "Policy & politics",
+     "Earnings"
     ]
    }
   ],
   "movers": [
    {
     "ticker": "MRNA",
-    "changePct": 21.59,
+    "changePct": 19.22,
     "title": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
     "publisher": "Motley Fool"
    },
    {
     "ticker": "IREN",
-    "changePct": 9.44,
+    "changePct": 9.24,
     "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
     "url": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf",
     "publisher": "TIKR"
    },
    {
     "ticker": "CMG",
-    "changePct": -2.5,
+    "changePct": -2.66,
     "title": "Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask",
     "url": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
     "publisher": "Marketing Dive"
