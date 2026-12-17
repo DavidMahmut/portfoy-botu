@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-17T15:26:03-05:00",
+ "asOf": "2026-12-17T15:41:14-05:00",
  "sections": [
   {
    "ticker": "CMG",
    "name": "Chipotle Mexican Grill, Inc.",
    "role": "long",
-   "dayChangePct": -2.86,
-   "unrealizedPct": 0.2,
+   "dayChangePct": -2.24,
+   "unrealizedPct": 0.84,
    "items": [
     {
      "title": "Starbucks Is Still Up 19.8% in 2026 After a 10% Slide: Take Profits, or Buy More?",
@@ -55,8 +55,8 @@
    "ticker": "SHOP",
    "name": "Shopify Inc.",
    "role": "long",
-   "dayChangePct": -0.81,
-   "unrealizedPct": 3.66,
+   "dayChangePct": -0.92,
+   "unrealizedPct": 3.55,
    "items": [
     {
      "title": "Shopify is Overvalued at 11.37X P/S: Buy, Sell or Hold the Stock?",
@@ -102,9 +102,17 @@
    "ticker": "MRNA",
    "name": "Moderna, Inc.",
    "role": "short",
-   "dayChangePct": 12.48,
-   "unrealizedPct": -0.01,
+   "dayChangePct": 11.27,
+   "unrealizedPct": 1.06,
    "items": [
+    {
+     "title": "Citi Sees ‘Limited Reason’ For More Optimism On Moderna-Merck Cancer Vaccine; RBC Calls Companies’ Latest Update ‘Clearly Exciting’",
+     "summary": "“While the trial met a prespecified threshold supporting program expansion, no data were disclosed, no formal statistical testing was performed, and the threshold remains unknown,” Citi wrote.",
+     "publisher": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/citi-sees-limited-reason-for-more-optimism-on-moderna-merck-cancer-vaccine-rbc-calls-companies-latest-update-clearly-exciting/cNdcrf5Ra2w",
+     "at": "2026-12-17T15:30-05:00",
+     "tags": []
+    },
     {
      "title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
      "summary": "The Dow Jones index gains Thursday as Howard Lutnick testifies in front of Congress. Micron earnings are due late.",
@@ -133,14 +141,6 @@
      "tags": [
       "Earnings"
      ]
-    },
-    {
-     "title": "Merck Stocks Rise 2.05% as Cancer Vaccine Clears Early Bladder Cancer Hurdle",
-     "summary": "The Moderna-partnered therapy with Keytruda met an interim disease-free survival bar, though no formal statistics were run.",
-     "publisher": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/merck-stocks-rise-2-05-185856026.html",
-     "at": "2026-12-17T13:58-05:00",
-     "tags": []
     }
    ]
   },
@@ -148,17 +148,27 @@
    "ticker": "SYY",
    "name": "Sysco Holdings Corporation",
    "role": "short",
-   "dayChangePct": 0.98,
-   "unrealizedPct": 2.23,
+   "dayChangePct": 0.4,
+   "unrealizedPct": 2.8,
    "items": []
   },
   {
    "ticker": "IREN",
    "name": "IREN Limited",
    "role": "short",
-   "dayChangePct": null,
-   "unrealizedPct": 0.72,
+   "dayChangePct": 8.54,
+   "unrealizedPct": 1.72,
    "items": [
+    {
+     "title": "IREN (IREN) Put Its First Managed AI Capacity Into Service",
+     "summary": "IREN (NasdaqGS:IREN) activated its first managed services AI capacity using NVIDIA GPUs at the Mackenzie data center. The rollout uses Mirantis' Kubernetes platform to orchestrate GPU resources for IREN's AI Cloud customers. This marks IREN's initial operation…",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/iren-iren-put-first-managed-201016183.html",
+     "at": "2026-12-17T15:10-05:00",
+     "tags": [
+      "AI & chips"
+     ]
+    },
     {
      "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
      "summary": "Key TakeawaysOn its Dec. 14 earnings call, Oracle said Microsoft didn’t renew a GPU cluster, and Oracle resold it at a 12% premium.",
@@ -187,14 +197,6 @@
      "tags": [
       "AI & chips"
      ]
-    },
-    {
-     "title": "IREN Soars 10% as Neoclouds Rally and First Managed Cluster Goes Live: “A Substantial Proof Point”",
-     "summary": "Key TakeawaysIREN shares rose 10% this morning. Neoclouds including CoreWeave extended Wednesday’s rally, and IREN handed its first managed cluster to a customer.",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/iren-soars-10-as-neoclouds-rally-and-first-managed-cluster-goes-live-a-substantial-proof-point?ref=yahoofinance&tlnk=yf-261217-wf76mm8p",
-     "at": "2026-12-17T10:25-05:00",
-     "tags": []
     }
    ]
   },
@@ -409,6 +411,17 @@
  ],
  "market": [
   {
+   "title": "Canadian yields surge as traders dump bonds and flock to stocks",
+   "summary": "Investing.com -- Canadian yields surged on Thursday as traders dumped bonds and flocked to equities, mirroring U.S. moves. Canada’s benchmark stock index was on track for its best day in over two weeks, buoyed by a resurgence in the artificial intelligence tra…",
+   "publisher": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-surge-traders-dump-203331172.html",
+   "at": "2026-12-17T15:33-05:00",
+   "tags": [
+    "Fed & rates",
+    "AI & chips"
+   ]
+  },
+  {
    "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
    "summary": "By Georgina McCartney HOUSTON, Dec 17 (Reuters) - Oil prices settled up by 4% on Thursday, extending the previous day's gains, as attacks on tankers in the Middle East revived concerns about",
    "publisher": "Reuters",
@@ -512,35 +525,92 @@
    ]
   },
   {
-   "title": "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?",
-   "summary": "Rigetti is rallying with its quantum rivals, yet one deadline in India could decide whether the company hits its revenue target or deepens the bears' case. What would a $14 stock need to survive before 2027 closes?",
-   "publisher": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/17/rigetti-computing-is-still-down-50-this-year-despite-a-6-gain-today-alongside-ionq-can-rgti-stock-hit-14-by-the-end-of-2027/",
-   "at": "2026-12-17T14:51-05:00",
+   "title": "Opinion: There’s No “Mega Bear Case for 27 Semi Earnings,” per Warren Pies. Micron Has to Prove It Today",
+   "summary": "Key TakeawaysCharles Schwab’s Liz Ann Sonders says Nvidia and Micron drive about 60% of tech’s expected 2027 earnings growth, and Warren Pies doesn’t see a deep cut coming to 2027 chip earnings. Analysts still expect Micron’s normalized EPS to more than double…",
+   "publisher": "TIKR",
+   "url": "https://www.tikr.com/blog/opinion-theres-no-mega-bear-case-for-27-semi-earnings-per-warren-pies-micron-has-to-prove-it-today?ref=yahoofinance&tlnk=yf-261217-w7qchw88",
+   "at": "2026-12-17T15:19-05:00",
    "tags": [
-    "Earnings"
+    "Earnings",
+    "Analysts",
+    "AI & chips"
    ]
-  },
-  {
-   "title": "The S&P 500 Could Do Something in December It Hasn't Done in 85 Years. Here’s What That Means for Investors",
-   "summary": "This is a difficult stretch for investors, but there is a way to navigate it.",
-   "publisher": "Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/17/the-s-and-p-500-could-do-something-in-december-it-hasn-t-done-in-85-years-here-s-what-that-means-for-investors/",
-   "at": "2026-12-17T14:39-05:00",
-   "tags": []
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-17T15:26:03-05:00",
+  "asOf": "2026-12-17T15:41:14-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
   "errors": [],
   "feedCounts": {
    "Piyasa haberleri": 7,
-   "Tüm yazılar": 19
+   "Tüm yazılar": 20
   },
   "market": [
+   {
+    "title": "DraftKings ranks lowest in worst Momentum Grade stocks in mid-cap consumer discretionary sector",
+    "url": "https://seekingalpha.com/news/4683988-draftkings-ranks-lowest-in-worst-momentum-grade-stocks-in-mid-cap-consumer-discretionary",
+    "at": "2026-12-17T15:40-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Pluxee N.V. (PLXNF) Shareholder/Analyst Call - Slideshow",
+    "url": "https://seekingalpha.com/article/4978779-pluxee-n-v-plxnf-shareholder-analyst-call-slideshow",
+    "at": "2026-12-17T15:33-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "PLXNF"
+    ],
+    "author": null
+   },
+   {
+    "title": "Thomasville Bancshares acquires Cypress Capital, terms undisclosed",
+    "url": "https://seekingalpha.com/news/4684075-thomasville-bancshares-acquires-cypress-capital-terms-undisclosed",
+    "at": "2026-12-17T15:32-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Onto Innovation Inc. (ONTO) Analyst/Investor Day - Slideshow",
+    "url": "https://seekingalpha.com/article/4978778-onto-innovation-inc-onto-analyst-investor-day-slideshow",
+    "at": "2026-12-17T15:32-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ONTO"
+    ],
+    "author": null
+   },
+   {
+    "title": "Auto parts supplier QuantumScape has worst Momentum Grade among small-cap consumer discretionary stocks",
+    "url": "https://seekingalpha.com/news/4683871-auto-parts-supplier-quantumscape-has-worst-momentum-grade-among-small-cap-consumer-discretionary-stocks",
+    "at": "2026-12-17T15:30-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Rocket Lab: Dragged Lower By Iridium",
+    "url": "https://seekingalpha.com/article/4978764-rocket-lab-dragged-lower-by-iridium",
+    "at": "2026-12-17T15:27-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "IRDM",
+     "RKLB"
+    ],
+    "author": null
+   },
+   {
+    "title": "AAII Sentiment Survey: Pessimism Bounces Back",
+    "url": "https://seekingalpha.com/article/4978763-aaii-sentiment-survey-pessimism-bounces-back",
+    "at": "2026-12-17T15:24-05:00",
+    "kind": "analysis",
+    "symbols": [],
+    "author": null
+   },
    {
     "title": "Donegal Group declares $0.175 dividend",
     "url": "https://seekingalpha.com/news/4684079-donegal-group-declares-0_175-dividend",
@@ -589,14 +659,6 @@
     "author": null
    },
    {
-    "title": "Meta's 2027 strategy includes push into enterprise AI services",
-    "url": "https://seekingalpha.com/news/4684066-metas-2027-strategy-includes-push-into-enterprise-ai-services",
-    "at": "2026-12-17T15:14-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "Procter & Gamble: The Safe-Haven Trade Has Run Ahead Of Earnings",
     "url": "https://seekingalpha.com/article/4978760-procter-and-gamble-the-safe-haven-trade-has-run-ahead-of-earnings",
     "at": "2026-12-17T15:14-05:00",
@@ -604,22 +666,6 @@
     "symbols": [
      "PG"
     ],
-    "author": null
-   },
-   {
-    "title": "New York Times declares $0.23 dividend",
-    "url": "https://seekingalpha.com/news/4684073-new-york-times-declares-0_23-dividend",
-    "at": "2026-12-17T15:12-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Senate overrides Trump’s veto of Epstein files making it law",
-    "url": "https://seekingalpha.com/news/4684071-senate-overrides-trumps-veto-of-epstein-files-making-it-law",
-    "at": "2026-12-17T15:10-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -681,52 +727,6 @@
      "SSNLF",
      "KRW:USD",
      "SKHY"
-    ],
-    "author": null
-   },
-   {
-    "title": "YIT Oyj (YITYY) Discusses Data Center Construction Growth and Residential CEE Performance Transcript",
-    "url": "https://seekingalpha.com/article/4978765-yit-oyj-yityy-discusses-data-center-construction-growth-and-residential-cee-performance",
-    "at": "2026-12-17T14:30-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "YITYY"
-    ],
-    "author": null
-   },
-   {
-    "title": "Brixmor Property: Stock Up On Income While Tech Stocks Wobble",
-    "url": "https://seekingalpha.com/article/4978701-brixmor-property-stock-up-on-income-while-tech-stocks-wobble",
-    "at": "2026-12-17T14:25-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "BRX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Tesla And Uber Are A Match Made In Heaven (Rating Upgrade)",
-    "url": "https://seekingalpha.com/article/4978747-tesla-and-uber-are-a-match-made-in-heaven-rating-upgrade",
-    "at": "2026-12-17T14:20-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "UBER",
-     "UBER:CA",
-     "ZUBE:CA",
-     "PONY",
-     "LYFT",
-     "TSLA"
-    ],
-    "author": null
-   },
-   {
-    "title": "Ascentage Pharma Group International (AAPG) ASH Highlights: APG-5918 Phase I Data and Hematologic Malignancy Pipeline Transcript",
-    "url": "https://seekingalpha.com/article/4978762-ascentage-pharma-group-international-aapg-ash-highlights-apgminus-5918-phase-i-data-and",
-    "at": "2026-12-17T14:20-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "AAPG",
-     "ASPHF"
     ],
     "author": null
    }
@@ -891,31 +891,42 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-17T15:26:03-05:00"
+  "lastGood": "2026-12-17T15:41:14-05:00"
  },
  "digest": {
   "date": "2026-12-17",
   "title": "Daily brief — Thursday, December 17, 2026",
-  "generatedAt": "2026-12-17T15:26-05:00",
+  "generatedAt": "2026-12-17T15:41-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 +3.16%, Nasdaq 100 +4.25%, Dow +2.14%, Russell 2000 +2.37%. VIX 20.1; 10-yr yield 4.97% (+8 bp); WTI $80.66 (+2.96%); gold $3,728 (+2.44%). Tech led the market. Volatility is elevated (VIX above 20)."
+    "text": "S&P 500 +3.08%, Nasdaq 100 +4.14%, Dow +2.10%, Russell 2000 +2.29%. VIX 20.2; 10-yr yield 4.97% (+8 bp); WTI $80.65 (+2.95%); gold $3,729 (+2.48%). Tech led the market. Volatility is elevated (VIX above 20)."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $718.13) is 2.4% below its 200-day average ($735.48). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $717.60) is 2.4% below its 200-day average ($735.48). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,435.42 (+5.76% vs the previous close); cash $3,508.51; 5 positions, leverage 2.37x. Best holding today: MRNA +12.48%; weakest: CMG -2.86%."
+    "text": "Net value $2,471.83 (+7.34% vs the previous close); cash $3,508.51; 5 positions, leverage 2.32x. Best holding today: MRNA +11.27%; weakest: CMG -2.24%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Earnings (11), AI & chips (11), Energy (6), Policy & politics (3)."
+    "text": "AI & chips (14), Earnings (11), Energy (6), Analysts (3)."
    }
   ],
   "headlines": [
+   {
+    "title": "Canadian yields surge as traders dump bonds and flock to stocks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-surge-traders-dump-203331172.html",
+    "publisher": "Investing.com",
+    "at": "2026-12-17T15:33-05:00",
+    "summary": "Investing.com -- Canadian yields surged on Thursday as traders dumped bonds and flocked to equities, mirroring U.S.",
+    "tags": [
+     "Fed & rates",
+     "AI & chips"
+    ]
+   },
    {
     "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
     "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html",
@@ -945,41 +956,29 @@
     "tags": [
      "Energy"
     ]
-   },
-   {
-    "title": "U.S. Global Investors’ Frank Holmes sees travel industry opportunities in 2027 as oil prices ease",
-    "url": "https://finance.yahoo.com/video/2026-12-17-us-global-183546369.html",
-    "publisher": "Proactive",
-    "at": "2026-12-17T13:55-05:00",
-    "summary": "U.S.",
-    "tags": [
-     "Earnings",
-     "Energy",
-     "Corporate"
-    ]
    }
   ],
   "movers": [
    {
     "ticker": "MRNA",
-    "changePct": 12.48,
-    "title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
-    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-    "publisher": "Investor's Business Daily"
+    "changePct": 11.27,
+    "title": "Citi Sees ‘Limited Reason’ For More Optimism On Moderna-Merck Cancer Vaccine; RBC Calls Companies’ Latest Update ‘Clearly Exciting’",
+    "url": "https://stocktwits.com/news-articles/markets/equity/citi-sees-limited-reason-for-more-optimism-on-moderna-merck-cancer-vaccine-rbc-calls-companies-latest-update-clearly-exciting/cNdcrf5Ra2w",
+    "publisher": "Stocktwits"
+   },
+   {
+    "ticker": "IREN",
+    "changePct": 8.54,
+    "title": "IREN (IREN) Put Its First Managed AI Capacity Into Service",
+    "url": "https://finance.yahoo.com/technology/ai/articles/iren-iren-put-first-managed-201016183.html",
+    "publisher": "Simply Wall St."
    },
    {
     "ticker": "CMG",
-    "changePct": -2.86,
+    "changePct": -2.24,
     "title": "Starbucks Is Still Up 19.8% in 2026 After a 10% Slide: Take Profits, or Buy More?",
     "url": "https://www.tikr.com/blog/starbucks-is-still-up-19-8-in-2026-after-a-10-slide-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-vc9vcmcx",
     "publisher": "TIKR"
-   },
-   {
-    "ticker": "SYY",
-    "changePct": 0.98,
-    "title": null,
-    "url": null,
-    "publisher": null
    }
   ],
   "note": "Generated automatically from market data, the bot's ledger and the headline feeds (rule-based, no AI). Not investment advice."
