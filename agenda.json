@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18T18:12-05:00",
+ "asOf": "2026-12-18T18:42-05:00",
  "week": {
   "start": "2026-12-14",
   "end": "2026-12-18",
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 45683.7109,
+   "price": 45807.3398,
    "prev": 44772.5352,
    "date": "2026-12-18",
-   "d1": 2.04,
-   "w1": -4.0,
+   "d1": 2.31,
+   "w1": -3.74,
    "chgUnit": "%",
    "spark": [
     45358.2891,
@@ -407,7 +407,7 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    45683.7109
+    45807.3398
    ]
   },
   {
@@ -473,7 +473,7 @@
    ]
   }
  ],
- "marketsAt": "2026-12-18T18:12-05:00",
+ "marketsAt": "2026-12-18T18:42-05:00",
  "econ": [
   {
    "at": "2026-12-15T08:30-05:00",
@@ -717,16 +717,23 @@
   {
    "at": "2026-12-17T08:30-05:00",
    "day": "2026-12-17",
-   "name": "Building Permits: Number",
+   "name": "Housing Starts Number",
    "tr": "Konut başlangıçları / inşaat izinleri",
    "imp": 1,
    "period": "Nov",
    "actual": 1.19,
    "expected": null,
-   "last": 1.3,
+   "last": 1.31,
    "unit": "",
    "why": null,
    "more": [
+    {
+     "name": "Building Permits: Number",
+     "actual": 1.19,
+     "expected": null,
+     "last": 1.3,
+     "unit": ""
+    },
     {
      "name": "Build Permits: Change MM",
      "actual": -8.2,
@@ -983,7 +990,7 @@
    "more": []
   }
  ],
- "econAt": "2026-12-18T18:12-05:00",
+ "econAt": "2026-12-18T18:42-05:00",
  "earnings": [
   {
    "t": "ORCL",
@@ -1043,7 +1050,7 @@
   {
    "t": "MU",
    "name": "Micron Technology, Inc.",
-   "capB": 915.7,
+   "capB": 914.6,
    "day": "2026-12-17",
    "when": null,
    "event": null,
@@ -1118,7 +1125,7 @@
    "surprisePct": -1.97
   }
  ],
- "earningsAt": "2026-12-18T18:12-05:00",
+ "earningsAt": "2026-12-18T18:42-05:00",
  "ipos": [
   {
    "t": "AASE",
@@ -1212,7 +1219,7 @@
    "sizeM": null
   }
  ],
- "iposAt": "2026-12-18T18:12-05:00",
+ "iposAt": "2026-12-18T18:42-05:00",
  "special": [
   {
    "day": "2026-12-18",
