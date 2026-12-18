@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T19:12-05:00",
+ "asOf": "2026-12-17T19:42-05:00",
  "week": {
   "start": "2026-12-14",
   "end": "2026-12-18",
@@ -231,11 +231,11 @@
    "unit": "$",
    "dec": 2,
    "why": "ABD ham petrolü: enflasyonu, enerji ve havayolu hisselerini etkiler.",
-   "price": 80.48,
+   "price": 80.53,
    "prev": 78.34,
    "date": "2026-12-17",
-   "d1": 2.73,
-   "w1": -1.75,
+   "d1": 2.8,
+   "w1": -1.68,
    "chgUnit": "%",
    "spark": [
     83.08,
@@ -252,7 +252,7 @@
     77.52,
     76.08,
     78.34,
-    80.48
+    80.53
    ]
   },
   {
@@ -262,11 +262,11 @@
    "unit": "$",
    "dec": 2,
    "why": "Dünya petrol fiyatının ölçüsü.",
-   "price": 87.19,
+   "price": 87.3,
    "prev": 86.18,
    "date": "2026-12-17",
-   "d1": 1.17,
-   "w1": -3.32,
+   "d1": 1.3,
+   "w1": -3.19,
    "chgUnit": "%",
    "spark": [
     95.44,
@@ -283,7 +283,7 @@
     84.78,
     83.17,
     86.18,
-    87.19
+    87.3
    ]
   },
   {
@@ -293,11 +293,11 @@
    "unit": "$",
    "dec": 3,
    "why": "Enerji maliyeti; kış aylarında sert oynar.",
-   "price": 3.624,
+   "price": 3.633,
    "prev": 3.897,
    "date": "2026-12-17",
-   "d1": -7.01,
-   "w1": -8.81,
+   "d1": -6.77,
+   "w1": -8.58,
    "chgUnit": "%",
    "spark": [
     3.491,
@@ -314,7 +314,7 @@
     3.939,
     3.852,
     3.897,
-    3.624
+    3.633
    ]
   },
   {
@@ -324,11 +324,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Güvenli liman: korku ve faiz indirimi beklentisiyle yükselir.",
-   "price": 3709.6001,
+   "price": 3708.0,
    "prev": 3638.8,
    "date": "2026-12-17",
-   "d1": 1.95,
-   "w1": -0.97,
+   "d1": 1.9,
+   "w1": -1.01,
    "chgUnit": "%",
    "spark": [
     3639.6001,
@@ -345,7 +345,7 @@
     3689.6001,
     3738.1001,
     3638.8,
-    3709.6001
+    3708.0
    ]
   },
   {
@@ -355,11 +355,11 @@
    "unit": "$",
    "dec": 3,
    "why": "Sanayi talebinin göstergesi: yükselmesi büyüme beklentisine işaret eder.",
-   "price": 5.4775,
+   "price": 5.4765,
    "prev": 5.2225,
    "date": "2026-12-17",
-   "d1": 4.88,
-   "w1": 0.05,
+   "d1": 4.86,
+   "w1": 0.03,
    "chgUnit": "%",
    "spark": [
     5.517,
@@ -376,7 +376,7 @@
     5.235,
     5.2435,
     5.2225,
-    5.4775
+    5.4765
    ]
   },
   {
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 45218.25,
+   "price": 45173.0,
    "prev": 43988.5391,
    "date": "2026-12-18",
-   "d1": 2.8,
-   "w1": -5.01,
+   "d1": 2.69,
+   "w1": -5.1,
    "chgUnit": "%",
    "spark": [
     52760.8906,
@@ -407,7 +407,7 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    45218.25
+    45173.0
    ]
   },
   {
@@ -448,11 +448,11 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.3881,
+   "price": 51.4079,
    "prev": 51.256,
    "date": "2026-12-18",
-   "d1": 0.26,
-   "w1": 0.4,
+   "d1": 0.3,
+   "w1": 0.44,
    "chgUnit": "%",
    "spark": [
     50.7932,
@@ -469,11 +469,11 @@
     51.1574,
     51.2349,
     51.256,
-    51.3881
+    51.4079
    ]
   }
  ],
- "marketsAt": "2026-12-17T19:12-05:00",
+ "marketsAt": "2026-12-17T19:42-05:00",
  "econ": [
   {
    "at": "2026-12-15T08:30-05:00",
@@ -726,7 +726,22 @@
    "last": 193.0,
    "unit": "",
    "why": "İş piyasasının en güncel göstergesi; her perşembe 08:30.",
-   "more": []
+   "more": [
+    {
+     "name": "Cont Jobless Clm",
+     "actual": 1.68,
+     "expected": null,
+     "last": 1.66,
+     "unit": ""
+    },
+    {
+     "name": "Jobless Clm 4Wk Avg",
+     "actual": 187.0,
+     "expected": null,
+     "last": 191.75,
+     "unit": ""
+    }
+   ]
   },
   {
    "at": "2026-12-17T08:30-05:00",
@@ -769,15 +784,7 @@
    "last": 1.1,
    "unit": "%",
    "why": null,
-   "more": [
-    {
-     "name": "Export Prices MM",
-     "actual": -0.7,
-     "expected": null,
-     "last": 1.1,
-     "unit": "%"
-    }
-   ]
+   "more": []
   },
   {
    "at": "2026-12-17T08:30-05:00",
@@ -814,13 +821,6 @@
      "unit": ""
     },
     {
-     "name": "Philly Fed New Orders",
-     "actual": 21.5,
-     "expected": null,
-     "last": -0.4,
-     "unit": ""
-    },
-    {
      "name": "Philly Fed Prices Paid",
      "actual": 51.3,
      "expected": null,
@@ -828,19 +828,6 @@
      "unit": ""
     }
    ]
-  },
-  {
-   "at": "2026-12-17T08:30-05:00",
-   "day": "2026-12-17",
-   "name": "House Starts MM: Change",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": -7.1,
-   "expected": null,
-   "last": 9.9,
-   "unit": "%",
-   "more": []
   },
   {
    "at": "2026-12-17T10:00-05:00",
@@ -1017,7 +1004,7 @@
    "more": []
   }
  ],
- "econAt": "2026-12-17T19:12-05:00",
+ "econAt": "2026-12-17T19:42-05:00",
  "earnings": [
   {
    "t": "ORCL",
@@ -1141,7 +1128,7 @@
    "surprisePct": null
   }
  ],
- "earningsAt": "2026-12-17T19:12-05:00",
+ "earningsAt": "2026-12-17T19:42-05:00",
  "ipos": [
   {
    "t": "AASE",
@@ -1235,7 +1222,7 @@
    "sizeM": null
   }
  ],
- "iposAt": "2026-12-17T19:12-05:00",
+ "iposAt": "2026-12-17T19:42-05:00",
  "special": [
   {
    "day": "2026-12-18",
