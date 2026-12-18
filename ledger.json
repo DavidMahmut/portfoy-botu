@@ -139,402 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2498.9,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "MU",
-    "name": "Micron Technology, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 1.5816,
-    "avgCost": 790.6752,
-    "costBasis": 1250.53,
-    "lastPrice": 802.8,
-    "lastPriceAt": "2026-12-18T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MU/"
-    },
-    "marketValue": 1269.71,
-    "exposure": 1269.71,
-    "unrealized": 19.18,
-    "unrealizedPct": 1.53,
-    "openedAt": "2026-12-18",
-    "openedTs": "2026-12-18T09:35:00-05:00",
-    "lastAddDate": "2026-12-18",
-    "stopPrice": null,
-    "extremeSinceEntry": 790.280029296875,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): MU (Micron Technology, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%7,50, son 20 gün +%22,3, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.250,58 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 830.209,
-    "exitDate": "2026-12-18",
-    "rank": 1,
-    "pick": {
-     "t": "MU",
-     "n": "Micron Technology, Inc.",
-     "ex": "Q",
-     "cap": 909.98,
-     "dv": 27442.8,
-     "prevClose": 862.475,
-     "ref": 797.82,
-     "gap": -0.07496,
-     "mom": 0.2229,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.07496,
-     "headline": {
-      "title": "Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq",
-      "url": "https://investorshub.advfn.com/market-news/article/42200/wall-street-futures-point-lower-as-micron-revenue-guidance-weighs-on-semiconductor-shares-dow-jones-sp-nasdaq",
-      "publisher": "InvestorsHub",
-      "at": "2026-12-18T14:20:55+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%7,50, son 20 gün +%22,3, 200 günlük ortalamanın üstünde; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.49,
-    "lastBarTs": "2026-12-18T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SLS",
-    "name": "SELLAS Life Sciences Group, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 113.272,
-    "avgCost": 11.0405,
-    "costBasis": 1250.58,
-    "lastPrice": 10.995,
-    "lastPriceAt": "2026-12-18T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SLS/"
-    },
-    "marketValue": 1245.43,
-    "exposure": 1245.43,
-    "unrealized": -5.15,
-    "unrealizedPct": -0.41,
-    "openedAt": "2026-12-18",
-    "openedTs": "2026-12-18T09:35:00-05:00",
-    "lastAddDate": "2026-12-18",
-    "stopPrice": null,
-    "extremeSinceEntry": 11.03499984741211,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): SLS (SELLAS Life Sciences Group, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%4,19, son 20 gün −%36,2, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.250,58 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "taxBasisAdj": 69.84,
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 11.5925,
-    "exitDate": "2026-12-18",
-    "rank": 2,
-    "pick": {
-     "t": "SLS",
-     "n": "SELLAS Life Sciences Group, Inc.",
-     "ex": "Q",
-     "cap": 2.33,
-     "dv": 312.0,
-     "prevClose": 11.46,
-     "ref": 10.98,
-     "gap": -0.04188,
-     "mom": -0.36156,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.04188,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%4,19, son 20 gün −%36,2, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.27,
-    "lastBarTs": "2026-12-18T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "WPM",
-    "name": "Wheaton Precious Metals Corp",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 9.4797,
-    "avgCost": 131.9209,
-    "costBasis": 1250.57,
-    "lastPrice": 134.155,
-    "lastPriceAt": "2026-12-18T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/WPM/"
-    },
-    "marketValue": 1271.75,
-    "exposure": 1271.75,
-    "unrealized": 21.18,
-    "unrealizedPct": 1.69,
-    "openedAt": "2026-12-18",
-    "openedTs": "2026-12-18T09:35:00-05:00",
-    "lastAddDate": "2026-12-18",
-    "stopPrice": null,
-    "extremeSinceEntry": 131.85499572753906,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): WPM (Wheaton Precious Metals Corp). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,81, son 20 gün +%11,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.250,58 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 138.5169,
-    "exitDate": "2026-12-18",
-    "rank": 3,
-    "pick": {
-     "t": "WPM",
-     "n": "Wheaton Precious Metals Corp",
-     "ex": "N",
-     "cap": 59.98,
-     "dv": 236.3,
-     "prevClose": 134.625,
-     "ref": 130.845,
-     "gap": -0.02808,
-     "mom": 0.11936,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02808,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,81, son 20 gün +%11,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.59,
-    "lastBarTs": "2026-12-18T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "DRI",
-    "name": "Darden Restaurants, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 5.1009,
-    "avgCost": 245.1649,
-    "costBasis": 1250.56,
-    "lastPrice": 247.9,
-    "lastPriceAt": "2026-12-18T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/DRI/"
-    },
-    "marketValue": -1264.51,
-    "exposure": 1264.51,
-    "unrealized": -13.95,
-    "unrealizedPct": -1.12,
-    "openedAt": "2026-12-18",
-    "openedTs": "2026-12-18T09:35:00-05:00",
-    "lastAddDate": "2026-12-18",
-    "stopPrice": null,
-    "extremeSinceEntry": 245.28750610351562,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): DRI (Darden Restaurants, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%6,37, son 20 gün −%3,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.250,58 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 232.9067,
-    "exitDate": "2026-12-18",
-    "rank": 1,
-    "pick": {
-     "t": "DRI",
-     "n": "Darden Restaurants, Inc.",
-     "ex": "N",
-     "cap": 25.81,
-     "dv": 246.1,
-     "prevClose": 232.02,
-     "ref": 246.8,
-     "gap": 0.0637,
-     "mom": -0.0301,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.0637,
-     "headline": {
-      "title": "Darden Restaurants Shares Rise More Than 2% as FY2027 Sales Forecast Exceeds Wall Street Estimates",
-      "url": "https://investorshub.advfn.com/market-news/article/42173/darden-restaurants-shares-rise-more-than-2-as-fy2027-sales-forecast-exceeds-wall-street-estimates",
-      "publisher": "InvestorsHub",
-      "at": "2026-12-18T12:56:57+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%6,37, son 20 gün −%3,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.23,
-    "lastBarTs": "2026-12-18T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "KMX",
-    "name": "CarMax Inc",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 21.1173,
-    "avgCost": 59.2204,
-    "costBasis": 1250.57,
-    "lastPrice": 60.8,
-    "lastPriceAt": "2026-12-18T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/KMX/"
-    },
-    "marketValue": -1283.93,
-    "exposure": 1283.93,
-    "unrealized": -33.36,
-    "unrealizedPct": -2.67,
-    "openedAt": "2026-12-18",
-    "openedTs": "2026-12-18T09:35:00-05:00",
-    "lastAddDate": "2026-12-18",
-    "stopPrice": null,
-    "extremeSinceEntry": 59.25,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): KMX (CarMax Inc). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,90, son 20 gün +%10,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.250,58 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 56.2594,
-    "exitDate": "2026-12-18",
-    "rank": 2,
-    "pick": {
-     "t": "KMX",
-     "n": "CarMax Inc",
-     "ex": "N",
-     "cap": 7.01,
-     "dv": 108.6,
-     "prevClose": 56.22,
-     "ref": 58.41,
-     "gap": 0.03895,
-     "mom": 0.10235,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03895,
-     "headline": {
-      "title": "CarMax Stock Post Q3 Analysis: Is the Stock a Buy, Hold or Sell?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/carmax-stock-post-q3-analysis-114600481.html",
-      "publisher": "Zacks",
-      "at": "2026-12-18T11:46:00+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%3,90, son 20 gün +%10,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 64.2,
-    "lastBarTs": "2026-12-18T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ZS",
-    "name": "Zscaler, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 4.3731,
-    "avgCost": 285.9669,
-    "costBasis": 1250.56,
-    "lastPrice": 285.62,
-    "lastPriceAt": "2026-12-18T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ZS/"
-    },
-    "marketValue": -1249.04,
-    "exposure": 1249.04,
-    "unrealized": 1.52,
-    "unrealizedPct": 0.12,
-    "openedAt": "2026-12-18",
-    "openedTs": "2026-12-18T09:35:00-05:00",
-    "lastAddDate": "2026-12-18",
-    "stopPrice": null,
-    "extremeSinceEntry": 286.1099853515625,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): ZS (Zscaler, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,86, son 20 gün +%35,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.250,58 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 271.6686,
-    "exitDate": "2026-12-18",
-    "rank": 3,
-    "pick": {
-     "t": "ZS",
-     "n": "Zscaler, Inc.",
-     "ex": "Q",
-     "cap": 43.03,
-     "dv": 990.1,
-     "prevClose": 268.88,
-     "ref": 279.25,
-     "gap": 0.03857,
-     "mom": 0.35915,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03857,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%3,86, son 20 gün +%35,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.45,
-    "lastBarTs": "2026-12-18T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -465.21,
+  "cash": 2494.83,
+  "positions": [],
+  "realizedPL": -469.26,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 123.2073,
-   "commission": 65.27,
-   "fees": 4.11,
+   "slippage": 126.9774,
+   "commission": 67.42,
+   "fees": 4.25,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3786.88,
-  "shortValue": 3797.49,
-  "positionsValue": -10.61,
-  "totalValue": 2488.29,
-  "grossExposure": 7584.37,
-  "netExposure": -10.61,
-  "leverage": 3.048,
-  "maintenanceReq": 379.23,
-  "marginBuffer": 2109.06,
-  "regTInitialReq": 758.44,
-  "regTExcess": 1729.85,
-  "buyingPower": 17298.53,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2494.83,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2494.83,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2494.83,
+  "buyingPower": 24948.3,
   "marginEligible": true,
-  "closeoutMovePct": 27.81,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -511.71,
-  "totalPLPct": -17.06,
-  "twrPct": -17.06,
-  "asOf": "2026-12-18T15:46:37-05:00",
-  "benchmarkPrice": 726.98,
-  "benchmarkValue": 3008.42,
-  "benchmarkTwrPct": 0.28
+  "totalPL": -505.17,
+  "totalPLPct": -16.84,
+  "twrPct": -16.84,
+  "asOf": "2026-12-18T15:56:43-05:00",
+  "benchmarkPrice": 726.71,
+  "benchmarkValue": 3007.28,
+  "benchmarkTwrPct": 0.24
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -549,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 676.57,
-   "at": "2026-12-18T15:45:00-05:00",
-   "ddPct": -10.94,
+   "price": 677.13,
+   "at": "2026-12-18T15:55:00-05:00",
+   "ddPct": -10.86,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -592,7 +233,7 @@
     "2026-12-18"
    ]
   },
-  "lastRunAt": "2026-12-18T15:46:37-05:00",
+  "lastRunAt": "2026-12-18T15:56:43-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-18",
@@ -8739,6 +8380,246 @@
    "runId": "2026-12-18",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261218-07",
+   "ts": "2026-12-18T15:56:43-05:00",
+   "date": "2026-12-18",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "kind": "Hisse",
+   "shares": 1.5816,
+   "quotePrice": 808.525,
+   "quoteAt": "2026-12-18T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 808.1208,
+   "value": 1278.12,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MU/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MU",
+     "url": "https://finance.yahoo.com/quote/MU/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-18",
+   "by": "bot",
+   "realizedPL": 27.2,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261218-08",
+   "ts": "2026-12-18T15:56:43-05:00",
+   "date": "2026-12-18",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SLS",
+   "name": "SLS",
+   "kind": "Hisse",
+   "shares": 113.272,
+   "quotePrice": 10.83,
+   "quoteAt": "2026-12-18T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 10.8246,
+   "value": 1226.12,
+   "commission": 0.4,
+   "fees": 0.06,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SLS/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SLS",
+     "url": "https://finance.yahoo.com/quote/SLS/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-18",
+   "by": "bot",
+   "realizedPL": -24.92,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261218-09",
+   "ts": "2026-12-18T15:56:43-05:00",
+   "date": "2026-12-18",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "WPM",
+   "name": "WPM",
+   "kind": "Hisse",
+   "shares": 9.4797,
+   "quotePrice": 133.65,
+   "quoteAt": "2026-12-18T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 133.5832,
+   "value": 1266.33,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/WPM/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: WPM",
+     "url": "https://finance.yahoo.com/quote/WPM/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-18",
+   "by": "bot",
+   "realizedPL": 15.37,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261218-10",
+   "ts": "2026-12-18T15:56:43-05:00",
+   "date": "2026-12-18",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "DRI",
+   "name": "DRI",
+   "kind": "Hisse",
+   "shares": 5.1009,
+   "quotePrice": 245.23,
+   "quoteAt": "2026-12-18T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 245.3526,
+   "value": 1251.52,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/DRI/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: DRI",
+     "url": "https://finance.yahoo.com/quote/DRI/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-18",
+   "by": "bot",
+   "realizedPL": -1.31,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261218-11",
+   "ts": "2026-12-18T15:56:43-05:00",
+   "date": "2026-12-18",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "KMX",
+   "name": "KMX",
+   "kind": "Hisse",
+   "shares": 21.1173,
+   "quotePrice": 60.34,
+   "quoteAt": "2026-12-18T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 60.3702,
+   "value": 1274.86,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/KMX/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: KMX",
+     "url": "https://finance.yahoo.com/quote/KMX/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-18",
+   "by": "bot",
+   "realizedPL": -24.63,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261218-12",
+   "ts": "2026-12-18T15:56:43-05:00",
+   "date": "2026-12-18",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "ZS",
+   "name": "ZS",
+   "kind": "Hisse",
+   "shares": 4.3731,
+   "quotePrice": 284.775,
+   "quoteAt": "2026-12-18T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 284.9174,
+   "value": 1245.97,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ZS/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ZS",
+     "url": "https://finance.yahoo.com/quote/ZS/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-18",
+   "by": "bot",
+   "realizedPL": 4.24,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -8969,61 +8850,18 @@
   },
   {
    "date": "2026-12-18",
-   "at": "2026-12-18T15:46:37-05:00",
-   "totalValue": 2488.29,
-   "cash": 2498.9,
-   "positionsValue": -10.61,
-   "plPct": -17.06,
-   "twrPct": -17.06,
+   "at": "2026-12-18T15:56:43-05:00",
+   "totalValue": 2494.83,
+   "cash": 2494.83,
+   "positionsValue": 0.0,
+   "plPct": -16.84,
+   "twrPct": -16.84,
    "netDeposits": 3000.0,
-   "leverage": 3.048,
-   "benchmarkPrice": 726.98,
-   "benchmarkValue": 3008.42,
-   "qqqPrice": 676.565,
-   "holdings": [
-    {
-     "ticker": "MU",
-     "side": "long",
-     "value": 1269.71,
-     "u": 19.18,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SLS",
-     "side": "long",
-     "value": 1245.43,
-     "u": -5.15,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "WPM",
-     "side": "long",
-     "value": 1271.75,
-     "u": 21.18,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "DRI",
-     "side": "short",
-     "value": -1264.51,
-     "u": -13.95,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "KMX",
-     "side": "short",
-     "value": -1283.93,
-     "u": -33.36,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "ZS",
-     "side": "short",
-     "value": -1249.04,
-     "u": 1.52,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 726.71,
+   "benchmarkValue": 3007.28,
+   "qqqPrice": 677.13,
+   "holdings": []
   }
  ],
  "checks": {
@@ -31240,6 +31078,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,05x, SPY +%1,09; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-18T15:51:41-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 726.61,
+    "spyChangePct": 1.04,
+    "qqqChangePct": 1.37,
+    "totalValue": 2479.42,
+    "benchmarkValue": 3006.87,
+    "leverage": 3.044,
+    "marginBuffer": 2102.03,
+    "positions": [
+     {
+      "ticker": "MU",
+      "side": "long",
+      "price": 804.68,
+      "dayChangePct": -6.41,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SLS",
+      "side": "long",
+      "price": 10.815,
+      "dayChangePct": -5.63,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "WPM",
+      "side": "long",
+      "price": 133.6,
+      "dayChangePct": -0.77,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DRI",
+      "side": "short",
+      "price": 245.755,
+      "dayChangePct": 6.15,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "KMX",
+      "side": "short",
+      "price": 60.915,
+      "dayChangePct": 8.22,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ZS",
+      "side": "short",
+      "price": 284.41,
+      "dayChangePct": 5.76,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,04x, SPY +%1,04; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-18T15:56:43-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 726.71,
+    "spyChangePct": 1.05,
+    "qqqChangePct": 1.46,
+    "totalValue": 2494.83,
+    "benchmarkValue": 3007.28,
+    "leverage": 0.0,
+    "marginBuffer": 2494.83,
+    "positions": [],
+    "actions": [
+     "MU long kapatıldı (1.278,12 $)",
+     "SLS long kapatıldı (1.226,12 $)",
+     "WPM long kapatıldı (1.266,33 $)",
+     "DRI short kapatıldı (1.251,52 $)",
+     "KMX short kapatıldı (1.274,86 $)",
+     "ZS short kapatıldı (1.245,97 $)"
+    ]
    }
   ]
  },
@@ -38630,7 +38553,7 @@
    "date": "2026-12-18",
    "at": "2026-12-18T09:35:36-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −4,05 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -38640,7 +38563,8 @@
     "LONG WPM 1.250,58 $, hedef 138,52 $ (Açılış boşluk −%2,81, son 20 gün +%11,9, 200 günlük ortalamanın üstünde).",
     "SHORT DRI 1.250,58 $, hedef 232,91 $ (Açılış boşluk +%6,37, son 20 gün −%3,0, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT KMX 1.250,58 $, hedef 56,26 $ (Açılış boşluk +%3,90, son 20 gün +%10,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
-    "SHORT ZS 1.250,58 $, hedef 271,67 $ (Açılış boşluk +%3,86, son 20 gün +%35,9, 200 günlük ortalamanın üstünde)."
+    "SHORT ZS 1.250,58 $, hedef 271,67 $ (Açılış boşluk +%3,86, son 20 gün +%35,9, 200 günlük ortalamanın üstünde).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −4,05 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -39138,8 +39062,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 69.38,
-   "shortTermRealized": -465.21,
+   "commissions": 71.67,
+   "shortTermRealized": -469.26,
    "washDisallowed": 69.84
   }
  },
@@ -39408,27 +39332,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 45,
-   "wins": 22,
-   "pl": -361.37,
+   "closed": 48,
+   "wins": 24,
+   "pl": -343.72,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "dayShort": {
-   "closed": 45,
-   "wins": 25,
-   "pl": -103.84,
+   "closed": 48,
+   "wins": 26,
+   "pl": -125.54,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-18T15:46:37-05:00",
+  "asOf": "2026-12-18T15:56:43-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -39530,20 +39454,20 @@
   "daysElapsed": 16,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -17.06,
-  "spyReturnPct": 0.28,
-  "excessPct": -17.34,
+  "returnPct": -16.84,
+  "spyReturnPct": 0.24,
+  "excessPct": -17.08,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -21.04,
+  "drawdownNowPct": -20.83,
   "trades": {
-   "closed": 90,
-   "wins": 47,
-   "winRatePct": 52.2,
-   "avgWin": 36.08,
-   "avgLoss": -50.25,
-   "profitFactor": 0.78,
-   "realizedPL": -465.21
+   "closed": 96,
+   "wins": 50,
+   "winRatePct": 52.1,
+   "avgWin": 34.85,
+   "avgLoss": -48.08,
+   "profitFactor": 0.79,
+   "realizedPL": -469.26
   },
   "monthly": [
    {
@@ -39554,9 +39478,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -17.14,
-    "spyPct": -0.69,
-    "excessPct": -16.45
+    "returnPct": -16.92,
+    "spyPct": -0.73,
+    "excessPct": -16.19
    }
   ],
   "uptime": {
@@ -39574,7 +39498,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -17.34,
+    "value": -17.08,
     "unit": "pct"
    },
    {
