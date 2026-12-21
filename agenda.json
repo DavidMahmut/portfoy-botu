@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-18T19:43-05:00",
+ "asOf": "2026-12-20T20:31-05:00",
  "week": {
-  "start": "2026-12-14",
-  "end": "2026-12-18",
-  "label": "14 Aralık – 18 Aralık 2026"
+  "start": "2026-12-21",
+  "end": "2026-12-25",
+  "label": "21 Aralık – 25 Aralık 2026"
  },
- "today": "2026-12-18",
+ "today": "2026-12-20",
  "markets": [
   {
    "t": "^GSPC",
@@ -45,7 +45,7 @@
    "unit": "",
    "dec": 0,
    "why": "Teknoloji ağırlıklı 100 büyük şirket; botun endeks kolu bunu izler (QQQ).",
-   "price": 27826.7617,
+   "price": 27826.7598,
    "prev": 27406.2891,
    "date": "2026-12-18",
    "d1": 1.53,
@@ -66,7 +66,7 @@
     25728.4805,
     26252.6797,
     27406.2891,
-    27826.7617
+    27826.7598
    ]
   },
   {
@@ -107,7 +107,7 @@
    "unit": "",
    "dec": 0,
    "why": "Küçük şirketler; faiz ve ekonomi beklentisine en duyarlı grup.",
-   "price": 2687.1677,
+   "price": 2687.1699,
    "prev": 2667.8601,
    "date": "2026-12-18",
    "d1": 0.72,
@@ -128,7 +128,7 @@
     2585.55,
     2606.77,
     2667.8601,
-    2687.1677
+    2687.1699
    ]
   },
   {
@@ -200,14 +200,13 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 106.441,
-   "prev": 106.05,
-   "date": "2026-12-18",
-   "d1": 0.37,
-   "w1": 0.88,
+   "price": 106.262,
+   "prev": 106.29,
+   "date": "2026-12-20",
+   "d1": -0.03,
+   "w1": 0.32,
    "chgUnit": "%",
    "spark": [
-    104.39,
     104.72,
     104.84,
     105.04,
@@ -221,7 +220,8 @@
     105.72,
     106.62,
     106.05,
-    106.441
+    106.29,
+    106.262
    ]
   },
   {
@@ -231,14 +231,13 @@
    "unit": "$",
    "dec": 2,
    "why": "ABD ham petrolü: enflasyonu, enerji ve havayolu hisselerini etkiler.",
-   "price": 81.05,
-   "prev": 81.51,
-   "date": "2026-12-18",
-   "d1": -0.56,
-   "w1": 4.99,
+   "price": 81.07,
+   "prev": 81.25,
+   "date": "2026-12-20",
+   "d1": -0.22,
+   "w1": 4.58,
    "chgUnit": "%",
    "spark": [
-    82.4,
     86.41,
     86.99,
     84.36,
@@ -252,7 +251,8 @@
     76.08,
     78.34,
     81.51,
-    81.05
+    81.25,
+    81.07
    ]
   },
   {
@@ -262,14 +262,13 @@
    "unit": "$",
    "dec": 2,
    "why": "Dünya petrol fiyatının ölçüsü.",
-   "price": 88.23,
-   "prev": 89.66,
-   "date": "2026-12-18",
-   "d1": -1.59,
-   "w1": 4.08,
+   "price": 88.09,
+   "prev": 90.02,
+   "date": "2026-12-20",
+   "d1": -2.14,
+   "w1": 3.9,
    "chgUnit": "%",
    "spark": [
-    95.66,
     94.79,
     95.33,
     92.94,
@@ -283,7 +282,8 @@
     83.17,
     86.18,
     89.66,
-    88.23
+    90.02,
+    88.09
    ]
   },
   {
@@ -293,14 +293,13 @@
    "unit": "$",
    "dec": 3,
    "why": "Enerji maliyeti; kış aylarında sert oynar.",
-   "price": 3.571,
-   "prev": 3.607,
-   "date": "2026-12-18",
-   "d1": -1.0,
-   "w1": -10.07,
+   "price": 3.517,
+   "prev": 3.571,
+   "date": "2026-12-20",
+   "d1": -1.51,
+   "w1": -10.71,
    "chgUnit": "%",
    "spark": [
-    3.383,
     3.485,
     3.552,
     3.659,
@@ -314,7 +313,8 @@
     3.852,
     3.897,
     3.607,
-    3.571
+    3.571,
+    3.517
    ]
   },
   {
@@ -324,14 +324,13 @@
    "unit": "$",
    "dec": 0,
    "why": "Güvenli liman: korku ve faiz indirimi beklentisiyle yükselir.",
-   "price": 3675.1001,
-   "prev": 3734.6001,
-   "date": "2026-12-18",
-   "d1": -1.59,
-   "w1": -1.83,
+   "price": 3689.3,
+   "prev": 3677.8999,
+   "date": "2026-12-20",
+   "d1": 0.31,
+   "w1": -0.01,
    "chgUnit": "%",
    "spark": [
-    3665.8,
     3627.7,
     3679.5,
     3770.8999,
@@ -345,7 +344,8 @@
     3738.1001,
     3638.8,
     3734.6001,
-    3675.1001
+    3677.8999,
+    3689.3
    ]
   },
   {
@@ -355,14 +355,13 @@
    "unit": "$",
    "dec": 3,
    "why": "Sanayi talebinin göstergesi: yükselmesi büyüme beklentisine işaret eder.",
-   "price": 5.4665,
-   "prev": 5.4115,
-   "date": "2026-12-18",
-   "d1": 1.02,
-   "w1": 1.44,
+   "price": 5.5115,
+   "prev": 5.383,
+   "date": "2026-12-20",
+   "d1": 2.39,
+   "w1": 5.28,
    "chgUnit": "%",
    "spark": [
-    5.462,
     5.504,
     5.589,
     5.618,
@@ -376,7 +375,8 @@
     5.2435,
     5.2225,
     5.4115,
-    5.4665
+    5.383,
+    5.5115
    ]
   },
   {
@@ -386,15 +386,13 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 46186.9414,
-   "prev": 44772.5352,
-   "date": "2026-12-19",
-   "d1": 3.16,
-   "w1": -2.94,
+   "price": 45892.3594,
+   "prev": 47046.8398,
+   "date": "2026-12-21",
+   "d1": -2.45,
+   "w1": 3.75,
    "chgUnit": "%",
    "spark": [
-    45358.2891,
-    43018.3359,
     46408.9492,
     47403.4336,
     47297.5195,
@@ -407,7 +405,9 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    46186.9414
+    45702.8281,
+    47046.8398,
+    45892.3594
    ]
   },
   {
@@ -417,14 +417,13 @@
    "unit": "",
    "dec": 4,
    "why": "Doların avroya karşı değeri.",
-   "price": 1.0731,
-   "prev": 1.0672,
-   "date": "2026-12-18",
-   "d1": 0.55,
-   "w1": -0.29,
+   "price": 1.0692,
+   "prev": 1.0731,
+   "date": "2026-12-21",
+   "d1": -0.36,
+   "w1": -0.86,
    "chgUnit": "%",
    "spark": [
-    1.0933,
     1.0883,
     1.0858,
     1.0844,
@@ -438,7 +437,8 @@
     1.0743,
     1.076,
     1.0672,
-    1.0731
+    1.0731,
+    1.0692
    ]
   },
   {
@@ -448,11 +448,11 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.365,
+   "price": 51.4256,
    "prev": 51.4065,
-   "date": "2026-12-19",
-   "d1": -0.08,
-   "w1": 0.32,
+   "date": "2026-12-21",
+   "d1": 0.04,
+   "w1": 0.44,
    "chgUnit": "%",
    "spark": [
     50.8289,
@@ -469,762 +469,623 @@
     51.2349,
     51.256,
     51.4065,
-    51.365
+    51.4256
    ]
   }
  ],
- "marketsAt": "2026-12-18T19:43-05:00",
+ "marketsAt": "2026-12-20T20:31-05:00",
  "econ": [
   {
-   "at": "2026-12-15T08:30-05:00",
-   "day": "2026-12-15",
-   "name": "PPI Final Demand YY",
-   "tr": "Üretici fiyatları (ÜFE)",
-   "imp": 2,
+   "at": "2026-12-21T08:30-05:00",
+   "day": "2026-12-21",
+   "name": "National Activity Index",
+   "tr": null,
+   "imp": 0,
    "period": "Nov",
-   "actual": 5.7,
+   "actual": null,
    "expected": null,
-   "last": 6.5,
-   "unit": "%",
-   "why": "Şirketlerin maliyet enflasyonu; TÜFE'nin öncü göstergesi sayılır.",
-   "more": [
-    {
-     "name": "PPI ex Food/Energy/Tr YY",
-     "actual": 4.9,
-     "expected": null,
-     "last": 4.9,
-     "unit": "%"
-    },
-    {
-     "name": "PPI exFood/Energy YY",
-     "actual": 4.9,
-     "expected": null,
-     "last": 5.0,
-     "unit": "%"
-    },
-    {
-     "name": "PPI Final Demand MM",
-     "actual": -0.1,
-     "expected": null,
-     "last": 0.3,
-     "unit": "%"
-    },
-    {
-     "name": "PPI ex Food/Energy/Tr MM",
-     "actual": 0.4,
-     "expected": null,
-     "last": 0.5,
-     "unit": "%"
-    },
-    {
-     "name": "PPI exFood/Energy MM",
-     "actual": 0.4,
-     "expected": null,
-     "last": 0.3,
-     "unit": "%"
-    }
-   ]
+   "last": -0.06,
+   "unit": "",
+   "more": []
   },
   {
-   "at": "2026-12-15T08:30-05:00",
-   "day": "2026-12-15",
-   "name": "NY Fed Manufacturing",
-   "tr": "Bölgesel Fed imalat endeksi",
-   "imp": 1,
-   "period": "Dec",
-   "actual": 15.9,
+   "at": "2026-12-22T08:55-05:00",
+   "day": "2026-12-22",
+   "name": "Redbook YY",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
    "expected": null,
-   "last": 7.8,
+   "last": 9.8,
+   "unit": "%",
+   "more": []
+  },
+  {
+   "at": "2026-12-22T10:00-05:00",
+   "day": "2026-12-22",
+   "name": "Consumer Confidence",
+   "tr": "Tüketici güveni",
+   "imp": 2,
+   "period": "Dec",
+   "actual": null,
+   "expected": null,
+   "last": 103.3,
    "unit": "",
    "why": null,
    "more": []
   },
   {
-   "at": "2026-12-15T12:00-05:00",
-   "day": "2026-12-15",
-   "name": "NOPA-Soy Crush",
+   "at": "2026-12-22T10:00-05:00",
+   "day": "2026-12-22",
+   "name": "Rich Fed Comp. Index",
    "tr": null,
    "imp": 0,
+   "period": "Dec",
+   "actual": null,
+   "expected": null,
+   "last": 3.0,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-22T10:00-05:00",
+   "day": "2026-12-22",
+   "name": "Rich Fed Mfg Shipments",
+   "tr": null,
+   "imp": 0,
+   "period": "Dec",
+   "actual": null,
+   "expected": null,
+   "last": 2.0,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-22T10:00-05:00",
+   "day": "2026-12-22",
+   "name": "Rich Fed, Services Index",
+   "tr": null,
+   "imp": 0,
+   "period": "Dec",
+   "actual": null,
+   "expected": null,
+   "last": -7.0,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T07:00-05:00",
+   "day": "2026-12-23",
+   "name": "MBA 30-Yr Mortgage Rate",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": 7.32,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T07:00-05:00",
+   "day": "2026-12-23",
+   "name": "MBA Purchase Index",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": 148.7,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T07:00-05:00",
+   "day": "2026-12-23",
+   "name": "Mortgage Market Index",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": 200.9,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T07:00-05:00",
+   "day": "2026-12-23",
+   "name": "Mortgage Refinance Index",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": 502.7,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T08:00-05:00",
+   "day": "2026-12-23",
+   "name": "Build Permits R Chg MM",
+   "tr": "Konut başlangıçları / inşaat izinleri",
+   "imp": 1,
    "period": "Nov",
-   "actual": 226.33,
+   "actual": null,
    "expected": null,
-   "last": 234.19,
-   "unit": "",
-   "more": []
+   "last": -8.2,
+   "unit": "%",
+   "why": null,
+   "more": [
+    {
+     "name": "Build Permits R Numb",
+     "actual": null,
+     "expected": null,
+     "last": 1.19,
+     "unit": ""
+    }
+   ]
   },
   {
-   "at": "2026-12-15T16:00-05:00",
-   "day": "2026-12-15",
-   "name": "Foreign Buying, T-Bonds",
-   "tr": null,
-   "imp": 0,
-   "period": "Oct",
-   "actual": -22.8,
-   "expected": null,
-   "last": 80.8,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-15T16:00-05:00",
-   "day": "2026-12-15",
-   "name": "Net L-T Flows,Exswaps",
-   "tr": null,
-   "imp": 0,
-   "period": "Oct",
-   "actual": -13.7,
-   "expected": null,
-   "last": 155.3,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-15T16:00-05:00",
-   "day": "2026-12-15",
-   "name": "Net L-T Flows,Incl.Swaps",
-   "tr": null,
-   "imp": 0,
-   "period": "Oct",
-   "actual": -13.7,
-   "expected": null,
-   "last": 155.3,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-15T16:00-05:00",
-   "day": "2026-12-15",
-   "name": "Overall Net Capital Flows",
-   "tr": null,
-   "imp": 0,
-   "period": "Oct",
-   "actual": 19.1,
-   "expected": null,
-   "last": 261.0,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-16T08:30-05:00",
-   "day": "2026-12-16",
-   "name": "Retail Sales MM",
-   "tr": "Perakende satışlar",
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Core PCE Price Index YY",
+   "tr": "Çekirdek PCE enflasyonu (Fed'in izlediği ölçü)",
    "imp": 3,
    "period": "Nov",
    "actual": null,
    "expected": null,
-   "last": 0.2,
+   "last": 3.3,
    "unit": "%",
-   "why": "Tüketici harcamasının gücü; ABD ekonomisinin üçte ikisi tüketimdir.",
+   "why": "Fed'in %2 hedefini ölçtüğü gösterge.",
    "more": [
     {
-     "name": "Retail Sales Ex-Autos MM",
+     "name": "Core PCE Price Index MM",
      "actual": null,
      "expected": null,
-     "last": 0.6,
+     "last": 0.3,
      "unit": "%"
-    }
-   ]
-  },
-  {
-   "at": "2026-12-16T08:30-05:00",
-   "day": "2026-12-16",
-   "name": "Retail Control",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": 0.7,
-   "expected": null,
-   "last": 0.6,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-16T08:30-05:00",
-   "day": "2026-12-16",
-   "name": "Retail Ex Gas/Autos",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": 0.7,
-   "expected": null,
-   "last": 0.5,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-16T09:15-05:00",
-   "day": "2026-12-16",
-   "name": "Industrial Production MM",
-   "tr": "Sanayi üretimi",
-   "imp": 1,
-   "period": "Nov",
-   "actual": -0.1,
-   "expected": null,
-   "last": -0.4,
-   "unit": "%",
-   "why": null,
-   "more": [
+    },
     {
-     "name": "Capacity Utilization SA",
-     "actual": 76.7,
+     "name": "Core PCE Prices Fnal",
+     "actual": null,
      "expected": null,
-     "last": 76.4,
+     "last": 2.5,
      "unit": ""
     }
    ]
   },
   {
-   "at": "2026-12-16T09:15-05:00",
-   "day": "2026-12-16",
-   "name": "Manuf Output MM",
-   "tr": null,
-   "imp": 0,
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "GDP Cons Spending Final",
+   "tr": "Büyüme (GSYH)",
+   "imp": 3,
+   "period": "Q3",
+   "actual": null,
+   "expected": null,
+   "last": 4.2,
+   "unit": "",
+   "why": "Ekonominin çeyreklik büyüme hızı.",
+   "more": [
+    {
+     "name": "GDP Deflator Final",
+     "actual": null,
+     "expected": null,
+     "last": 1.8,
+     "unit": ""
+    },
+    {
+     "name": "GDP Final",
+     "actual": null,
+     "expected": null,
+     "last": 4.3,
+     "unit": ""
+    },
+    {
+     "name": "GDP Sales Final",
+     "actual": null,
+     "expected": null,
+     "last": 2.6,
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "PCE Price Index YY",
+   "tr": "PCE enflasyonu",
+   "imp": 3,
    "period": "Nov",
-   "actual": -0.2,
+   "actual": null,
+   "expected": null,
+   "last": 3.8,
+   "unit": "%",
+   "why": null,
+   "more": [
+    {
+     "name": "PCE Price Index MM",
+     "actual": null,
+     "expected": null,
+     "last": 0.3,
+     "unit": "%"
+    },
+    {
+     "name": "PCE Prices Final",
+     "actual": null,
+     "expected": null,
+     "last": 2.1,
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Consumption, Adjusted MM",
+   "tr": "Kişisel gelir ve harcama",
+   "imp": 2,
+   "period": "Nov",
+   "actual": null,
    "expected": null,
    "last": 0.3,
    "unit": "%",
-   "more": []
-  },
-  {
-   "at": "2026-12-16T10:00-05:00",
-   "day": "2026-12-16",
-   "name": "Business Inventories MM",
-   "tr": "Stoklar",
-   "imp": 1,
-   "period": "Oct",
-   "actual": 0.7,
-   "expected": null,
-   "last": 0.5,
-   "unit": "%",
-   "why": null,
-   "more": []
-  },
-  {
-   "at": "2026-12-16T10:00-05:00",
-   "day": "2026-12-16",
-   "name": "NAHB Housing Market Indx",
-   "tr": null,
-   "imp": 0,
-   "period": "Dec",
-   "actual": 24.0,
-   "expected": null,
-   "last": 25.0,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-17T08:30-05:00",
-   "day": "2026-12-17",
-   "name": "Housing Starts Number",
-   "tr": "Konut başlangıçları / inşaat izinleri",
-   "imp": 1,
-   "period": "Nov",
-   "actual": 1.19,
-   "expected": null,
-   "last": 1.31,
-   "unit": "",
    "why": null,
    "more": [
     {
-     "name": "Building Permits: Number",
-     "actual": 1.19,
+     "name": "Personal Consump Real MM",
+     "actual": null,
      "expected": null,
-     "last": 1.3,
-     "unit": ""
+     "last": null,
+     "unit": "%"
     },
     {
-     "name": "Build Permits: Change MM",
-     "actual": -8.2,
+     "name": "Personal Income MM",
+     "actual": null,
      "expected": null,
-     "last": -7.2,
+     "last": 0.7,
      "unit": "%"
     }
    ]
   },
   {
-   "at": "2026-12-17T08:30-05:00",
-   "day": "2026-12-17",
-   "name": "Import Prices MM",
-   "tr": "İthalat / ihracat fiyatları",
-   "imp": 1,
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Durable Goods",
+   "tr": "Dayanıklı mal siparişleri",
+   "imp": 2,
    "period": "Nov",
-   "actual": 0.8,
+   "actual": null,
    "expected": null,
-   "last": 1.1,
-   "unit": "%",
+   "last": 0.2,
+   "unit": "",
    "why": null,
    "more": [
     {
-     "name": "Export Prices MM",
-     "actual": -0.7,
+     "name": "Durables Ex-Defense MM",
+     "actual": null,
      "expected": null,
-     "last": 1.1,
+     "last": 0.4,
      "unit": "%"
+    },
+    {
+     "name": "Durables Ex-Transport",
+     "actual": null,
+     "expected": null,
+     "last": 0.5,
+     "unit": ""
     }
    ]
   },
   {
-   "at": "2026-12-17T08:30-05:00",
-   "day": "2026-12-17",
-   "name": "Philly Fed Business Indx",
-   "tr": "Bölgesel Fed imalat endeksi",
-   "imp": 1,
-   "period": "Dec",
-   "actual": 2.3,
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Initial Jobless Clm",
+   "tr": "Haftalık işsizlik başvuruları",
+   "imp": 2,
+   "period": null,
+   "actual": null,
    "expected": null,
-   "last": 6.3,
+   "last": 181.0,
    "unit": "",
-   "why": null,
+   "why": "İş piyasasının en güncel göstergesi; her perşembe 08:30.",
    "more": [
     {
-     "name": "Philly Fed 6M Index",
-     "actual": 26.4,
+     "name": "Cont Jobless Clm",
+     "actual": null,
      "expected": null,
-     "last": 33.6,
+     "last": 1.68,
      "unit": ""
     },
     {
-     "name": "Philly Fed Capex Index",
-     "actual": 35.1,
+     "name": "Jobless Clm 4Wk Avg",
+     "actual": null,
      "expected": null,
-     "last": 18.9,
-     "unit": ""
-    },
-    {
-     "name": "Philly Fed Employment",
-     "actual": 5.3,
-     "expected": null,
-     "last": 11.6,
-     "unit": ""
-    },
-    {
-     "name": "Philly Fed New Orders",
-     "actual": 21.5,
-     "expected": null,
-     "last": -0.4,
-     "unit": ""
-    },
-    {
-     "name": "Philly Fed Prices Paid",
-     "actual": 51.3,
-     "expected": null,
-     "last": 58.2,
+     "last": 187.0,
      "unit": ""
     }
    ]
   },
   {
-   "at": "2026-12-17T08:30-05:00",
-   "day": "2026-12-17",
-   "name": "House Starts MM: Change",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": -7.1,
-   "expected": null,
-   "last": 9.9,
-   "unit": "%",
-   "more": []
-  },
-  {
-   "at": "2026-12-17T10:00-05:00",
-   "day": "2026-12-17",
-   "name": "Pending Homes Index",
-   "tr": "Konut satışları",
-   "imp": 1,
-   "period": "Nov",
-   "actual": 62.7,
-   "expected": null,
-   "last": 63.0,
-   "unit": "",
-   "why": null,
-   "more": []
-  },
-  {
-   "at": "2026-12-17T10:00-05:00",
-   "day": "2026-12-17",
-   "name": "Pending Sales Change MM",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": -0.6,
-   "expected": null,
-   "last": -4.7,
-   "unit": "%",
-   "more": []
-  },
-  {
-   "at": "2026-12-17T11:00-05:00",
-   "day": "2026-12-17",
-   "name": "KC Fed Composite Index",
-   "tr": null,
-   "imp": 0,
-   "period": "Dec",
-   "actual": 14.0,
-   "expected": null,
-   "last": 18.0,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-17T11:00-05:00",
-   "day": "2026-12-17",
-   "name": "KC Fed Manufacturing",
-   "tr": null,
-   "imp": 0,
-   "period": "Dec",
-   "actual": 20.0,
-   "expected": null,
-   "last": 23.0,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-18T08:30-05:00",
-   "day": "2026-12-18",
-   "name": "Current Account",
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Corporate Profits Revised",
    "tr": null,
    "imp": 0,
    "period": "Q3",
-   "actual": -361.4,
+   "actual": null,
    "expected": null,
-   "last": -246.0,
+   "last": 3.8,
    "unit": "",
    "more": []
   },
   {
-   "at": "2026-12-18T10:00-05:00",
-   "day": "2026-12-18",
-   "name": "U Mich Sentiment Final",
-   "tr": "Tüketici güveni",
-   "imp": 2,
-   "period": "Dec",
-   "actual": 56.4,
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Nondefe Cap Ex-Air",
+   "tr": null,
+   "imp": 0,
+   "period": "Nov",
+   "actual": null,
    "expected": null,
-   "last": 55.7,
+   "last": 1.2,
    "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T10:00-05:00",
+   "day": "2026-12-23",
+   "name": "Dallas Fed PCE",
+   "tr": "PCE enflasyonu",
+   "imp": 3,
+   "period": "Nov",
+   "actual": null,
+   "expected": null,
+   "last": 2.8,
+   "unit": "",
+   "why": null,
+   "more": []
+  },
+  {
+   "at": "2026-12-23T10:00-05:00",
+   "day": "2026-12-23",
+   "name": "New Home Sales Chg MM",
+   "tr": "Konut satışları",
+   "imp": 1,
+   "period": "Nov",
+   "actual": null,
+   "expected": null,
+   "last": 14.2,
+   "unit": "%",
    "why": null,
    "more": [
     {
-     "name": "U Mich 1Yr Inf Final",
-     "actual": 3.5,
+     "name": "New Home Sales-Units",
+     "actual": null,
      "expected": null,
-     "last": 3.5,
-     "unit": ""
-    },
-    {
-     "name": "U Mich 5-Yr Inf Final",
-     "actual": 3.2,
-     "expected": null,
-     "last": 3.2,
-     "unit": ""
-    },
-    {
-     "name": "U Mich Conditions Final",
-     "actual": 52.9,
-     "expected": null,
-     "last": 50.8,
-     "unit": ""
-    },
-    {
-     "name": "U Mich Expectations Final",
-     "actual": 58.7,
-     "expected": null,
-     "last": 58.8,
+     "last": 0.7,
      "unit": ""
     }
    ]
   },
   {
-   "at": "2026-12-18T10:00-05:00",
-   "day": "2026-12-18",
-   "name": "Leading Index Chg MM",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": -0.5,
+   "at": "2026-12-23T10:30-05:00",
+   "day": "2026-12-23",
+   "name": "EIA Wkly Crude Stk",
+   "tr": "Ham petrol stokları",
+   "imp": 1,
+   "period": null,
+   "actual": null,
    "expected": null,
-   "last": -0.3,
-   "unit": "%",
-   "more": []
+   "last": -2.07,
+   "unit": "",
+   "why": null,
+   "more": [
+    {
+     "name": "EIA Weekly Crude Imports",
+     "actual": null,
+     "expected": null,
+     "last": -1.69,
+     "unit": ""
+    },
+    {
+     "name": "EIA Weekly Crude Runs",
+     "actual": null,
+     "expected": null,
+     "last": -0.27,
+     "unit": ""
+    },
+    {
+     "name": "EIA Wkly Crude Cushing",
+     "actual": null,
+     "expected": null,
+     "last": -0.26,
+     "unit": ""
+    },
+    {
+     "name": "EIA Wkly Dist. Stk",
+     "actual": null,
+     "expected": null,
+     "last": 0.64,
+     "unit": ""
+    },
+    {
+     "name": "EIA Wkly Gsln Stk",
+     "actual": null,
+     "expected": null,
+     "last": 3.11,
+     "unit": ""
+    },
+    {
+     "name": "EIA Wkly Refn Util",
+     "actual": null,
+     "expected": null,
+     "last": -0.8,
+     "unit": ""
+    }
+   ]
   },
   {
-   "at": "2026-12-18T15:00-05:00",
-   "day": "2026-12-18",
-   "name": "USDA-Cattle Marketed",
+   "at": "2026-12-23T10:30-05:00",
+   "day": "2026-12-23",
+   "name": "EIA Weekly Dist Output",
    "tr": null,
    "imp": 0,
-   "period": "Nov",
-   "actual": 99.0,
+   "period": null,
+   "actual": null,
    "expected": null,
-   "last": 95.0,
+   "last": 0.02,
    "unit": "",
    "more": []
   },
   {
-   "at": "2026-12-18T15:00-05:00",
-   "day": "2026-12-18",
-   "name": "USDA-Cattle On Feed",
+   "at": "2026-12-23T10:30-05:00",
+   "day": "2026-12-23",
+   "name": "EIA Weekly Gasoline O/P",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": -0.02,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T10:30-05:00",
+   "day": "2026-12-23",
+   "name": "EIA Weekly Heatoil Stock",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": 0.16,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T10:30-05:00",
+   "day": "2026-12-23",
+   "name": "EIA Weekly Prods Imports",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": -0.19,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T10:30-05:00",
+   "day": "2026-12-23",
+   "name": "EIA Weekly Rfg Stocks",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": null,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T12:00-05:00",
+   "day": "2026-12-23",
+   "name": "EIA-Nat Gas Chg Bcf",
+   "tr": null,
+   "imp": 0,
+   "period": null,
+   "actual": null,
+   "expected": null,
+   "last": -55.0,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T15:00-05:00",
+   "day": "2026-12-23",
+   "name": "Cold Pork Belly Stocks",
+   "tr": null,
+   "imp": 0,
+   "period": "Nov",
+   "actual": null,
+   "expected": null,
+   "last": 20.94,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T15:00-05:00",
+   "day": "2026-12-23",
+   "name": "Cold Storage- FCOJ Stock",
+   "tr": null,
+   "imp": 0,
+   "period": "Nov",
+   "actual": null,
+   "expected": null,
+   "last": 0.48,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T15:00-05:00",
+   "day": "2026-12-23",
+   "name": "Cold Storage-Beef Stocks",
+   "tr": null,
+   "imp": 0,
+   "period": "Nov",
+   "actual": null,
+   "expected": null,
+   "last": 420.85,
+   "unit": "",
+   "more": []
+  },
+  {
+   "at": "2026-12-23T15:00-05:00",
+   "day": "2026-12-23",
+   "name": "Quarterly Hog Inventory",
    "tr": null,
    "imp": 0,
    "period": "Dec",
-   "actual": 98.0,
+   "actual": null,
    "expected": null,
-   "last": 99.0,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-18T15:00-05:00",
-   "day": "2026-12-18",
-   "name": "USDA-Cattle Placed On Fd",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": 95.0,
-   "expected": null,
-   "last": 93.0,
+   "last": 98.0,
    "unit": "",
    "more": []
   }
  ],
- "econAt": "2026-12-18T19:43-05:00",
+ "econAt": "2026-12-20T20:31-05:00",
  "earnings": [
   {
-   "t": "ORCL",
-   "name": "Oracle Corporation",
-   "capB": 378.2,
-   "day": "2026-12-14",
-   "when": null,
-   "event": null,
-   "epsEst": 1.89,
-   "epsActual": 2.04,
-   "surprisePct": 7.96
-  },
-  {
-   "t": "HEI",
-   "name": "HEICO Corporation",
-   "capB": 48.7,
-   "day": "2026-12-15",
-   "when": null,
-   "event": null,
-   "epsEst": 1.64,
-   "epsActual": 1.77,
-   "surprisePct": 7.61
-  },
-  {
-   "t": "NDSN",
-   "name": "Nordson Corporation",
-   "capB": 18.0,
-   "day": "2026-12-15",
-   "when": null,
-   "event": null,
-   "epsEst": 3.46,
-   "epsActual": 3.52,
-   "surprisePct": 1.78
-  },
-  {
-   "t": "JBL",
-   "name": "Jabil Inc.",
-   "capB": 32.1,
-   "day": "2026-12-16",
-   "when": null,
-   "event": null,
-   "epsEst": 4.05,
-   "epsActual": 4.96,
-   "surprisePct": 22.35
-  },
-  {
-   "t": "LEN",
-   "name": "Lennar Corporation",
-   "capB": 15.2,
-   "day": "2026-12-16",
-   "when": null,
-   "event": null,
-   "epsEst": 1.43,
-   "epsActual": 0.79,
-   "surprisePct": -44.9
-  },
-  {
-   "t": "MU",
-   "name": "Micron Technology, Inc.",
-   "capB": 914.6,
-   "day": "2026-12-17",
-   "when": null,
-   "event": null,
-   "epsEst": 38.44,
-   "epsActual": 39.93,
-   "surprisePct": 3.87
-  },
-  {
-   "t": "ACN",
-   "name": "Accenture plc",
-   "capB": 131.0,
-   "day": "2026-12-17",
-   "when": null,
-   "event": null,
-   "epsEst": 3.93,
-   "epsActual": 4.06,
-   "surprisePct": 3.24
-  },
-  {
-   "t": "CTAS",
-   "name": "Cintas Corporation",
-   "capB": 89.2,
-   "day": "2026-12-17",
-   "when": null,
-   "event": null,
-   "epsEst": 1.36,
-   "epsActual": 1.41,
-   "surprisePct": 3.32
-  },
-  {
-   "t": "NKE",
-   "name": "NIKE, Inc.",
-   "capB": 47.2,
-   "day": "2026-12-17",
-   "when": null,
-   "event": null,
-   "epsEst": 0.37,
-   "epsActual": 0.37,
-   "surprisePct": -0.85
-  },
-  {
-   "t": "GIS",
-   "name": "General Mills, Inc.",
-   "capB": 16.0,
-   "day": "2026-12-17",
-   "when": null,
-   "event": null,
-   "epsEst": 0.94,
-   "epsActual": 1.06,
-   "surprisePct": 13.35
-  },
-  {
-   "t": "CCL",
-   "name": "Carnival Corporation Ltd.",
-   "capB": 42.0,
-   "day": "2026-12-18",
-   "when": null,
-   "event": null,
-   "epsEst": 0.22,
-   "epsActual": 0.24,
-   "surprisePct": 8.03
-  },
-  {
-   "t": "DRI",
-   "name": "Darden Restaurants, Inc.",
-   "capB": 27.8,
-   "day": "2026-12-18",
-   "when": null,
-   "event": null,
-   "epsEst": 2.25,
-   "epsActual": 2.21,
-   "surprisePct": -1.97
+   "t": "PAYX",
+   "name": "Paychex, Inc.",
+   "capB": 39.1,
+   "day": "2026-12-22",
+   "when": "açılıştan önce",
+   "event": "Q2 2027 Earnings Announcement",
+   "epsEst": 1.28,
+   "epsActual": null,
+   "surprisePct": null
   }
  ],
- "earningsAt": "2026-12-18T19:43-05:00",
- "ipos": [
-  {
-   "t": "AASE",
-   "name": "Agassi Sports Entertainment Corp.",
-   "ex": "Nasdaq",
-   "day": "2026-12-14",
-   "status": "bekleniyor",
-   "spac": false,
-   "priceFrom": null,
-   "priceTo": null,
-   "price": null,
-   "shares": null,
-   "sizeM": null
-  },
-  {
-   "t": "FBLL",
-   "name": "Football Manager SPAC Inc. Class A ordinary shares",
-   "ex": "Nasdaq",
-   "day": "2026-12-14",
-   "status": "bekleniyor",
-   "spac": false,
-   "priceFrom": null,
-   "priceTo": null,
-   "price": null,
-   "shares": null,
-   "sizeM": null
-  },
-  {
-   "t": "LIS",
-   "name": "LIS Technologies Inc.",
-   "ex": "Nasdaq",
-   "day": "2026-12-16",
-   "status": "bekleniyor",
-   "spac": false,
-   "priceFrom": null,
-   "priceTo": null,
-   "price": null,
-   "shares": null,
-   "sizeM": null
-  },
-  {
-   "t": "CNTM",
-   "name": "ConnectM Technology Solutions, Inc.",
-   "ex": "NYSE American",
-   "day": "2026-12-17",
-   "status": "bekleniyor",
-   "spac": false,
-   "priceFrom": null,
-   "priceTo": null,
-   "price": null,
-   "shares": null,
-   "sizeM": null
-  },
-  {
-   "t": "KATX",
-   "name": "KAT Construction Services, Inc.",
-   "ex": "NYSE American",
-   "day": "2026-12-17",
-   "status": "bekleniyor",
-   "spac": false,
-   "priceFrom": null,
-   "priceTo": null,
-   "price": null,
-   "shares": null,
-   "sizeM": null
-  },
-  {
-   "t": "FFM",
-   "name": "Fairmount Biotech Opportunities Corp.",
-   "ex": "Nasdaq",
-   "day": "2026-12-18",
-   "status": "bekleniyor",
-   "spac": false,
-   "priceFrom": null,
-   "priceTo": null,
-   "price": null,
-   "shares": null,
-   "sizeM": null
-  },
-  {
-   "t": "TRMD",
-   "name": "TORM plc",
-   "ex": "NASDAQ",
-   "day": "2026-12-18",
-   "status": "bekleniyor",
-   "spac": false,
-   "priceFrom": null,
-   "priceTo": null,
-   "price": null,
-   "shares": null,
-   "sizeM": null
-  }
- ],
- "iposAt": "2026-12-18T19:43-05:00",
+ "earningsAt": "2026-12-20T20:31-05:00",
+ "ipos": [],
+ "iposAt": "2026-12-20T20:31-05:00",
  "special": [
   {
-   "day": "2026-12-18",
-   "kind": "opex",
-   "text": "Üçlü vade günü: endeks vadeli işlemleri ve opsiyonların vadesi birlikte dolar; kapanışa doğru hacim ve oynaklık artar"
+   "day": "2026-12-24",
+   "kind": "early",
+   "text": "Noel arifesi: borsa 13:00'te kapanır"
+  },
+  {
+   "day": "2026-12-25",
+   "kind": "holiday",
+   "text": "Borsa kapalı: Noel"
   }
  ],
  "errors": [],
