@@ -139,329 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 1306.63,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "VKTX",
-    "name": "Viking Therapeutics, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 40.8716,
-    "avgCost": 30.5203,
-    "costBasis": 1247.41,
-    "lastPrice": 28.085,
-    "lastPriceAt": "2026-12-21T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/VKTX/"
-    },
-    "marketValue": 1147.88,
-    "exposure": 1147.88,
-    "unrealized": -99.53,
-    "unrealizedPct": -7.98,
-    "openedAt": "2026-12-21",
-    "openedTs": "2026-12-21T09:35:00-05:00",
-    "lastAddDate": "2026-12-21",
-    "stopPrice": null,
-    "extremeSinceEntry": 30.5049991607666,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): VKTX (Viking Therapeutics, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%16,17, son 20 gün +%50,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.247,41 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 32.0463,
-    "exitDate": "2026-12-21",
-    "rank": 1,
-    "pick": {
-     "t": "VKTX",
-     "n": "Viking Therapeutics, Inc.",
-     "ex": "Q",
-     "cap": 4.95,
-     "dv": 176.7,
-     "prevClose": 38.77,
-     "ref": 32.5,
-     "gap": -0.16172,
-     "mom": 0.50039,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.16172,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%16,17, son 20 gün +%50,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 57.39,
-    "lastBarTs": "2026-12-21T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "FRHC",
-    "name": "Freedom Holding Corp.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 6.6336,
-    "avgCost": 188.044,
-    "costBasis": 1247.41,
-    "lastPrice": 192.68,
-    "lastPriceAt": "2026-12-21T15:40:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:40 ET)",
-     "url": "https://finance.yahoo.com/quote/FRHC/"
-    },
-    "marketValue": 1278.16,
-    "exposure": 1278.16,
-    "unrealized": 30.75,
-    "unrealizedPct": 2.47,
-    "openedAt": "2026-12-21",
-    "openedTs": "2026-12-21T09:35:00-05:00",
-    "lastAddDate": "2026-12-21",
-    "stopPrice": null,
-    "extremeSinceEntry": 187.9499969482422,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): FRHC (Freedom Holding Corp.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,82, son 20 gün +%27,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.247,41 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 197.4462,
-    "exitDate": "2026-12-21",
-    "rank": 2,
-    "pick": {
-     "t": "FRHC",
-     "n": "Freedom Holding Corp.",
-     "ex": "Q",
-     "cap": 12.55,
-     "dv": 51.5,
-     "prevClose": 196.77,
-     "ref": 189.26,
-     "gap": -0.03817,
-     "mom": 0.27508,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03817,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,82, son 20 gün +%27,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.91,
-    "lastBarTs": "2026-12-21T15:40:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "COCO",
-    "name": "The Vita Coco Company, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 21.2527,
-    "avgCost": 58.6943,
-    "costBasis": 1247.41,
-    "lastPrice": 55.19,
-    "lastPriceAt": "2026-12-21T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/COCO/"
-    },
-    "marketValue": 1172.94,
-    "exposure": 1172.94,
-    "unrealized": -74.47,
-    "unrealizedPct": -5.97,
-    "openedAt": "2026-12-21",
-    "openedTs": "2026-12-21T09:35:00-05:00",
-    "lastAddDate": "2026-12-21",
-    "stopPrice": null,
-    "extremeSinceEntry": 58.665000915527344,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): COCO (The Vita Coco Company, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,29, son 20 gün −%3,3, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.247,41 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 61.629,
-    "exitDate": "2026-12-21",
-    "rank": 3,
-    "pick": {
-     "t": "COCO",
-     "n": "The Vita Coco Company, Inc.",
-     "ex": "Q",
-     "cap": 3.59,
-     "dv": 75.1,
-     "prevClose": 63.02,
-     "ref": 60.945,
-     "gap": -0.03293,
-     "mom": -0.03314,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03293,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,29, son 20 gün −%3,3, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.65,
-    "lastBarTs": "2026-12-21T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "KRMN",
-    "name": "Karman Holdings Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 29.7222,
-    "avgCost": 41.969,
-    "costBasis": 1247.41,
-    "lastPrice": 41.72,
-    "lastPriceAt": "2026-12-21T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/KRMN/"
-    },
-    "marketValue": -1240.01,
-    "exposure": 1240.01,
-    "unrealized": 7.4,
-    "unrealizedPct": 0.59,
-    "openedAt": "2026-12-21",
-    "openedTs": "2026-12-21T09:35:00-05:00",
-    "lastAddDate": "2026-12-21",
-    "stopPrice": null,
-    "extremeSinceEntry": 41.9900016784668,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): KRMN (Karman Holdings Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%7,34, son 20 gün +%16,5, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.247,41 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 39.8706,
-    "exitDate": "2026-12-21",
-    "rank": 2,
-    "pick": {
-     "t": "KRMN",
-     "n": "Karman Holdings Inc.",
-     "ex": "N",
-     "cap": 5.09,
-     "dv": 96.7,
-     "prevClose": 38.43,
-     "ref": 41.25,
-     "gap": 0.07338,
-     "mom": 0.1649,
-     "a200": false,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.07338,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%7,34, son 20 gün +%16,5, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.0,
-    "lastBarTs": "2026-12-21T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "TWST",
-    "name": "Twist Bioscience Corporation",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 9.0039,
-    "avgCost": 138.5407,
-    "costBasis": 1247.41,
-    "lastPrice": 139.085,
-    "lastPriceAt": "2026-12-21T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/TWST/"
-    },
-    "marketValue": -1252.31,
-    "exposure": 1252.31,
-    "unrealized": -4.9,
-    "unrealizedPct": -0.39,
-    "openedAt": "2026-12-21",
-    "openedTs": "2026-12-21T09:35:00-05:00",
-    "lastAddDate": "2026-12-21",
-    "stopPrice": null,
-    "extremeSinceEntry": 138.61000061035156,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): TWST (Twist Bioscience Corporation). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%6,66, son 20 gün +%16,8, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.247,41 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 131.6137,
-    "exitDate": "2026-12-21",
-    "rank": 3,
-    "pick": {
-     "t": "TWST",
-     "n": "Twist Bioscience Corporation",
-     "ex": "Q",
-     "cap": 8.89,
-     "dv": 239.4,
-     "prevClose": 130.37,
-     "ref": 139.05,
-     "gap": 0.06658,
-     "mom": 0.16798,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06658,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%6,66, son 20 gün +%16,8, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 62.62,
-    "lastBarTs": "2026-12-21T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -407.83,
+  "cash": 2425.94,
+  "positions": [],
+  "realizedPL": -535.94,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 131.3136,
-   "commission": 69.87,
-   "fees": 4.37,
+   "slippage": 134.3675,
+   "commission": 71.62,
+   "fees": 4.49,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3598.98,
-  "shortValue": 2492.32,
-  "positionsValue": 1106.66,
-  "totalValue": 2413.29,
-  "grossExposure": 6091.3,
-  "netExposure": 1106.66,
-  "leverage": 2.524,
-  "maintenanceReq": 304.57,
-  "marginBuffer": 2108.72,
-  "regTInitialReq": 609.13,
-  "regTExcess": 1804.16,
-  "buyingPower": 18041.6,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2425.94,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2425.94,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2425.94,
+  "buyingPower": 24259.4,
   "marginEligible": true,
-  "closeoutMovePct": 34.62,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -586.71,
-  "totalPLPct": -19.56,
-  "twrPct": -19.56,
-  "asOf": "2026-12-21T15:45:48-05:00",
-  "benchmarkPrice": 731.12,
-  "benchmarkValue": 3025.53,
-  "benchmarkTwrPct": 0.85
+  "totalPL": -574.06,
+  "totalPLPct": -19.14,
+  "twrPct": -19.14,
+  "asOf": "2026-12-21T15:55:52-05:00",
+  "benchmarkPrice": 731.7,
+  "benchmarkValue": 3027.93,
+  "benchmarkTwrPct": 0.93
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -476,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 676.22,
-   "at": "2026-12-21T15:45:00-05:00",
-   "ddPct": -10.98,
+   "price": 677.03,
+   "at": "2026-12-21T15:55:00-05:00",
+   "ddPct": -10.88,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -520,7 +234,7 @@
     "2026-12-21"
    ]
   },
-  "lastRunAt": "2026-12-21T15:45:48-05:00",
+  "lastRunAt": "2026-12-21T15:55:52-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-21",
@@ -9151,6 +8865,206 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261221-08",
+   "ts": "2026-12-21T15:55:52-05:00",
+   "date": "2026-12-21",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "VKTX",
+   "name": "VKTX",
+   "kind": "Hisse",
+   "shares": 40.8716,
+   "quotePrice": 28.105,
+   "quoteAt": "2026-12-21T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 28.0909,
+   "value": 1148.12,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/VKTX/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: VKTX",
+     "url": "https://finance.yahoo.com/quote/VKTX/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-21",
+   "by": "bot",
+   "realizedPL": -99.68,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261221-09",
+   "ts": "2026-12-21T15:55:52-05:00",
+   "date": "2026-12-21",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "FRHC",
+   "name": "FRHC",
+   "kind": "Hisse",
+   "shares": 6.6336,
+   "quotePrice": 193.755,
+   "quoteAt": "2026-12-21T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 193.6581,
+   "value": 1284.65,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/FRHC/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: FRHC",
+     "url": "https://finance.yahoo.com/quote/FRHC/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-21",
+   "by": "bot",
+   "realizedPL": 36.85,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261221-10",
+   "ts": "2026-12-21T15:55:52-05:00",
+   "date": "2026-12-21",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "COCO",
+   "name": "COCO",
+   "kind": "Hisse",
+   "shares": 21.2527,
+   "quotePrice": 55.558,
+   "quoteAt": "2026-12-21T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 55.5302,
+   "value": 1180.17,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/COCO/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: COCO",
+     "url": "https://finance.yahoo.com/quote/COCO/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-21",
+   "by": "bot",
+   "realizedPL": -67.64,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261221-11",
+   "ts": "2026-12-21T15:55:52-05:00",
+   "date": "2026-12-21",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "KRMN",
+   "name": "KRMN",
+   "kind": "Hisse",
+   "shares": 29.7222,
+   "quotePrice": 41.67,
+   "quoteAt": "2026-12-21T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 41.6908,
+   "value": 1239.14,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/KRMN/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: KRMN",
+     "url": "https://finance.yahoo.com/quote/KRMN/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-21",
+   "by": "bot",
+   "realizedPL": 7.92,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261221-12",
+   "ts": "2026-12-21T15:55:52-05:00",
+   "date": "2026-12-21",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "TWST",
+   "name": "TWST",
+   "kind": "Hisse",
+   "shares": 9.0039,
+   "quotePrice": 139.05,
+   "quoteAt": "2026-12-21T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 139.1195,
+   "value": 1252.62,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/TWST/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: TWST",
+     "url": "https://finance.yahoo.com/quote/TWST/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-21",
+   "by": "bot",
+   "realizedPL": -5.56,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -9396,54 +9310,18 @@
   },
   {
    "date": "2026-12-21",
-   "at": "2026-12-21T15:45:48-05:00",
-   "totalValue": 2413.29,
-   "cash": 1306.63,
-   "positionsValue": 1106.66,
-   "plPct": -19.56,
-   "twrPct": -19.56,
+   "at": "2026-12-21T15:55:52-05:00",
+   "totalValue": 2425.94,
+   "cash": 2425.94,
+   "positionsValue": 0.0,
+   "plPct": -19.14,
+   "twrPct": -19.14,
    "netDeposits": 3000.0,
-   "leverage": 2.524,
-   "benchmarkPrice": 731.12,
-   "benchmarkValue": 3025.53,
-   "qqqPrice": 676.22,
-   "holdings": [
-    {
-     "ticker": "VKTX",
-     "side": "long",
-     "value": 1147.88,
-     "u": -99.53,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "FRHC",
-     "side": "long",
-     "value": 1278.16,
-     "u": 30.75,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "COCO",
-     "side": "long",
-     "value": 1172.94,
-     "u": -74.47,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "KRMN",
-     "side": "short",
-     "value": -1240.01,
-     "u": 7.4,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "TWST",
-     "side": "short",
-     "value": -1252.31,
-     "u": -4.9,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 731.7,
+   "benchmarkValue": 3027.93,
+   "qqqPrice": 677.025,
+   "holdings": []
   }
  ],
  "checks": {
@@ -31837,6 +31715,82 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,52x, SPY +%0,51; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-21T15:50:51-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 731.06,
+    "spyChangePct": 0.5,
+    "qqqChangePct": -0.31,
+    "totalValue": 2411.61,
+    "benchmarkValue": 3025.28,
+    "leverage": 2.522,
+    "marginBuffer": 2107.49,
+    "positions": [
+     {
+      "ticker": "VKTX",
+      "side": "long",
+      "price": 27.9119,
+      "dayChangePct": -28.03,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "FRHC",
+      "side": "long",
+      "price": 193.325,
+      "dayChangePct": -1.7,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "COCO",
+      "side": "long",
+      "price": 55.075,
+      "dayChangePct": -12.55,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "KRMN",
+      "side": "short",
+      "price": 41.735,
+      "dayChangePct": 8.57,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "TWST",
+      "side": "short",
+      "price": 138.64,
+      "dayChangePct": 6.34,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,52x, SPY +%0,50; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-21T15:55:52-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 731.7,
+    "spyChangePct": 0.59,
+    "qqqChangePct": -0.13,
+    "totalValue": 2425.94,
+    "benchmarkValue": 3027.93,
+    "leverage": 0.0,
+    "marginBuffer": 2425.94,
+    "positions": [],
+    "actions": [
+     "VKTX long kapatıldı (1.148,12 $)",
+     "FRHC long kapatıldı (1.284,65 $)",
+     "COCO long kapatıldı (1.180,17 $)",
+     "KRMN short kapatıldı (1.239,14 $)",
+     "TWST short kapatıldı (1.252,62 $)"
+    ]
    }
   ]
  },
@@ -39716,7 +39670,7 @@
    "date": "2026-12-21",
    "at": "2026-12-21T09:35:37-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −66,68 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -39726,7 +39680,8 @@
     "LONG COCO 1.247,41 $, hedef 61,63 $ (Açılış boşluk −%3,29, son 20 gün −%3,3, 200 günlük ortalamanın üstünde).",
     "SHORT ASTS 1.247,41 $, hedef 33,32 $ (Açılış boşluk +%15,48, son 20 gün +%10,1, 200 günlük ortalamanın altında).",
     "SHORT KRMN 1.247,41 $, hedef 39,87 $ (Açılış boşluk +%7,34, son 20 gün +%16,5, 200 günlük ortalamanın altında).",
-    "SHORT TWST 1.247,41 $, hedef 131,61 $ (Açılış boşluk +%6,66, son 20 gün +%16,8, 200 günlük ortalamanın üstünde)."
+    "SHORT TWST 1.247,41 $, hedef 131,61 $ (Açılış boşluk +%6,66, son 20 gün +%16,8, 200 günlük ortalamanın üstünde).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu −66,68 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -40209,8 +40164,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 74.24,
-   "shortTermRealized": -407.83,
+   "commissions": 76.11,
+   "shortTermRealized": -535.94,
    "washDisallowed": 69.84
   }
  },
@@ -40479,17 +40434,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 48,
-   "wins": 24,
-   "pl": -343.72,
+   "closed": 51,
+   "wins": 25,
+   "pl": -474.19,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-18"
+   "last": "2026-12-21"
   },
   "dayShort": {
-   "closed": 49,
-   "wins": 27,
-   "pl": -64.11,
+   "closed": 51,
+   "wins": 28,
+   "pl": -61.75,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-21"
@@ -40499,7 +40454,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-21T15:45:48-05:00",
+  "asOf": "2026-12-21T15:55:52-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -40601,20 +40556,20 @@
   "daysElapsed": 17,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -19.56,
-  "spyReturnPct": 0.85,
-  "excessPct": -20.41,
+  "returnPct": -19.14,
+  "spyReturnPct": 0.93,
+  "excessPct": -20.07,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -23.42,
+  "drawdownNowPct": -23.01,
   "trades": {
-   "closed": 97,
-   "wins": 51,
-   "winRatePct": 52.6,
-   "avgWin": 35.37,
-   "avgLoss": -48.08,
-   "profitFactor": 0.82,
-   "realizedPL": -407.83
+   "closed": 102,
+   "wins": 53,
+   "winRatePct": 52.0,
+   "avgWin": 34.88,
+   "avgLoss": -48.67,
+   "profitFactor": 0.78,
+   "realizedPL": -535.94
   },
   "monthly": [
    {
@@ -40625,9 +40580,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -19.64,
-    "spyPct": -0.13,
-    "excessPct": -19.51
+    "returnPct": -19.22,
+    "spyPct": -0.05,
+    "excessPct": -19.17
    }
   ],
   "uptime": {
@@ -40645,7 +40600,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -20.41,
+    "value": -20.07,
     "unit": "pct"
    },
    {
