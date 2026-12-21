@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 2492.61,
+  "cash": 1306.63,
   "positions": [
    {
     "stopMode": "day",
@@ -152,9 +152,9 @@
     "avgCost": 30.5203,
     "costBasis": 1247.41,
     "lastPrice": 29.03,
-    "lastPriceAt": "2026-12-21T11:25:00-05:00",
+    "lastPriceAt": "2026-12-21T11:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (11:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (11:30 ET)",
      "url": "https://finance.yahoo.com/quote/VKTX/"
     },
     "marketValue": 1186.5,
@@ -196,7 +196,7 @@
     },
     "borrowRate": 0.0,
     "maintReq": 59.33,
-    "lastBarTs": "2026-12-21T11:25:00-05:00"
+    "lastBarTs": "2026-12-21T11:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -208,16 +208,16 @@
     "shares": 6.6336,
     "avgCost": 188.044,
     "costBasis": 1247.41,
-    "lastPrice": 190.7,
+    "lastPrice": 190.2743,
     "lastPriceAt": "2026-12-21T11:25:00-05:00",
     "priceSource": {
      "title": "Yahoo Finance 5 dk mum (11:25 ET)",
      "url": "https://finance.yahoo.com/quote/FRHC/"
     },
-    "marketValue": 1265.03,
-    "exposure": 1265.03,
-    "unrealized": 17.62,
-    "unrealizedPct": 1.41,
+    "marketValue": 1262.2,
+    "exposure": 1262.2,
+    "unrealized": 14.79,
+    "unrealizedPct": 1.19,
     "openedAt": "2026-12-21",
     "openedTs": "2026-12-21T09:35:00-05:00",
     "lastAddDate": "2026-12-21",
@@ -252,7 +252,7 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 63.25,
+    "maintReq": 63.11,
     "lastBarTs": "2026-12-21T11:25:00-05:00"
    },
    {
@@ -265,16 +265,16 @@
     "shares": 21.2527,
     "avgCost": 58.6943,
     "costBasis": 1247.41,
-    "lastPrice": 55.53,
-    "lastPriceAt": "2026-12-21T11:25:00-05:00",
+    "lastPrice": 55.6,
+    "lastPriceAt": "2026-12-21T11:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (11:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (11:30 ET)",
      "url": "https://finance.yahoo.com/quote/COCO/"
     },
-    "marketValue": 1180.16,
-    "exposure": 1180.16,
-    "unrealized": -67.25,
-    "unrealizedPct": -5.39,
+    "marketValue": 1181.65,
+    "exposure": 1181.65,
+    "unrealized": -65.76,
+    "unrealizedPct": -5.27,
     "openedAt": "2026-12-21",
     "openedTs": "2026-12-21T09:35:00-05:00",
     "lastAddDate": "2026-12-21",
@@ -309,65 +309,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 59.01,
-    "lastBarTs": "2026-12-21T11:25:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ASTS",
-    "name": "AST SpaceMobile, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 35.5616,
-    "avgCost": 35.0775,
-    "costBasis": 1247.41,
-    "lastPrice": 33.8305,
-    "lastPriceAt": "2026-12-21T11:25:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (11:25 ET)",
-     "url": "https://finance.yahoo.com/quote/ASTS/"
-    },
-    "marketValue": -1203.07,
-    "exposure": 1203.07,
-    "unrealized": 44.34,
-    "unrealizedPct": 3.55,
-    "openedAt": "2026-12-21",
-    "openedTs": "2026-12-21T09:35:00-05:00",
-    "lastAddDate": "2026-12-21",
-    "stopPrice": null,
-    "extremeSinceEntry": 35.095001220703125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): ASTS (AST SpaceMobile, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%15,48, son 20 gün +%10,1, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.247,41 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 33.3236,
-    "exitDate": "2026-12-21",
-    "rank": 1,
-    "pick": {
-     "t": "ASTS",
-     "n": "AST SpaceMobile, Inc.",
-     "ex": "Q",
-     "cap": 8.76,
-     "dv": 410.5,
-     "prevClose": 28.13,
-     "ref": 32.485,
-     "gap": 0.15482,
-     "mom": 0.10098,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.15482,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%15,48, son 20 gün +%10,1, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.15,
-    "lastBarTs": "2026-12-21T11:25:00-05:00"
+    "maintReq": 59.08,
+    "lastBarTs": "2026-12-21T11:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -379,16 +322,16 @@
     "shares": 29.7222,
     "avgCost": 41.969,
     "costBasis": 1247.41,
-    "lastPrice": 41.02,
-    "lastPriceAt": "2026-12-21T11:25:00-05:00",
+    "lastPrice": 40.75,
+    "lastPriceAt": "2026-12-21T11:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (11:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (11:30 ET)",
      "url": "https://finance.yahoo.com/quote/KRMN/"
     },
-    "marketValue": -1219.2,
-    "exposure": 1219.2,
-    "unrealized": 28.21,
-    "unrealizedPct": 2.26,
+    "marketValue": -1211.18,
+    "exposure": 1211.18,
+    "unrealized": 36.23,
+    "unrealizedPct": 2.9,
     "openedAt": "2026-12-21",
     "openedTs": "2026-12-21T09:35:00-05:00",
     "lastAddDate": "2026-12-21",
@@ -423,8 +366,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 60.96,
-    "lastBarTs": "2026-12-21T11:25:00-05:00"
+    "maintReq": 60.56,
+    "lastBarTs": "2026-12-21T11:30:00-05:00"
    },
    {
     "stopMode": "day",
@@ -436,16 +379,16 @@
     "shares": 9.0039,
     "avgCost": 138.5407,
     "costBasis": 1247.41,
-    "lastPrice": 137.67,
-    "lastPriceAt": "2026-12-21T11:25:00-05:00",
+    "lastPrice": 138.31,
+    "lastPriceAt": "2026-12-21T11:30:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (11:25 ET)",
+     "title": "Yahoo Finance 5 dk mum (11:30 ET)",
      "url": "https://finance.yahoo.com/quote/TWST/"
     },
-    "marketValue": -1239.57,
-    "exposure": 1239.57,
-    "unrealized": 7.84,
-    "unrealizedPct": 0.63,
+    "marketValue": -1245.33,
+    "exposure": 1245.33,
+    "unrealized": 2.08,
+    "unrealizedPct": 0.17,
     "openedAt": "2026-12-21",
     "openedTs": "2026-12-21T09:35:00-05:00",
     "lastAddDate": "2026-12-21",
@@ -480,45 +423,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 61.98,
-    "lastBarTs": "2026-12-21T11:25:00-05:00"
+    "maintReq": 62.27,
+    "lastBarTs": "2026-12-21T11:30:00-05:00"
    }
   ],
-  "realizedPL": -469.26,
+  "realizedPL": -407.83,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 130.7197,
-   "commission": 69.52,
+   "slippage": 131.3136,
+   "commission": 69.87,
    "fees": 4.37,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3631.69,
-  "shortValue": 3661.84,
-  "positionsValue": -30.15,
-  "totalValue": 2462.46,
-  "grossExposure": 7293.53,
-  "netExposure": -30.15,
-  "leverage": 2.962,
-  "maintenanceReq": 364.68,
-  "marginBuffer": 2097.78,
-  "regTInitialReq": 729.35,
-  "regTExcess": 1733.11,
-  "buyingPower": 17331.07,
+  "longValue": 3630.36,
+  "shortValue": 2456.51,
+  "positionsValue": 1173.85,
+  "totalValue": 2480.48,
+  "grossExposure": 6086.87,
+  "netExposure": 1173.85,
+  "leverage": 2.454,
+  "maintenanceReq": 304.35,
+  "marginBuffer": 2176.13,
+  "regTInitialReq": 608.69,
+  "regTExcess": 1871.79,
+  "buyingPower": 18717.93,
   "marginEligible": true,
-  "closeoutMovePct": 28.76,
+  "closeoutMovePct": 35.75,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -537.54,
-  "totalPLPct": -17.92,
-  "twrPct": -17.92,
-  "asOf": "2026-12-21T11:28:19-05:00",
-  "benchmarkPrice": 730.74,
-  "benchmarkValue": 3023.96,
-  "benchmarkTwrPct": 0.8
+  "totalPL": -519.52,
+  "totalPLPct": -17.32,
+  "twrPct": -17.32,
+  "asOf": "2026-12-21T11:33:22-05:00",
+  "benchmarkPrice": 730.34,
+  "benchmarkValue": 3022.3,
+  "benchmarkTwrPct": 0.74
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -533,9 +476,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 674.62,
-   "at": "2026-12-21T11:25:00-05:00",
-   "ddPct": -11.19,
+   "price": 674.41,
+   "at": "2026-12-21T11:30:00-05:00",
+   "ddPct": -11.22,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -577,7 +520,7 @@
     "2026-12-21"
    ]
   },
-  "lastRunAt": "2026-12-21T11:28:19-05:00",
+  "lastRunAt": "2026-12-21T11:33:22-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-21",
@@ -9168,6 +9111,46 @@
    "runId": "2026-12-21",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261221-07",
+   "ts": "2026-12-21T11:33:22-05:00",
+   "date": "2026-12-21",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "ASTS",
+   "name": "ASTS",
+   "kind": "Hisse",
+   "shares": 35.5616,
+   "quotePrice": 33.3236,
+   "quoteAt": "2026-12-21T11:30:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 33.3403,
+   "value": 1185.63,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (11:30 ET)",
+    "url": "https://finance.yahoo.com/quote/ASTS/"
+   },
+   "reason": "Kâr hedefi: ASTS girişten %5 düştü (35,08 $ → 33,32 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ASTS",
+     "url": "https://finance.yahoo.com/quote/ASTS/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-21",
+   "by": "bot",
+   "realizedPL": 61.43,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -9413,17 +9396,17 @@
   },
   {
    "date": "2026-12-21",
-   "at": "2026-12-21T11:28:19-05:00",
-   "totalValue": 2462.46,
-   "cash": 2492.61,
-   "positionsValue": -30.15,
-   "plPct": -17.92,
-   "twrPct": -17.92,
+   "at": "2026-12-21T11:33:22-05:00",
+   "totalValue": 2480.48,
+   "cash": 1306.63,
+   "positionsValue": 1173.85,
+   "plPct": -17.32,
+   "twrPct": -17.32,
    "netDeposits": 3000.0,
-   "leverage": 2.962,
-   "benchmarkPrice": 730.74,
-   "benchmarkValue": 3023.96,
-   "qqqPrice": 674.625,
+   "leverage": 2.454,
+   "benchmarkPrice": 730.34,
+   "benchmarkValue": 3022.3,
+   "qqqPrice": 674.41,
    "holdings": [
     {
      "ticker": "VKTX",
@@ -9435,36 +9418,29 @@
     {
      "ticker": "FRHC",
      "side": "long",
-     "value": 1265.03,
-     "u": 17.62,
+     "value": 1262.2,
+     "u": 14.79,
      "play": "dayLong"
     },
     {
      "ticker": "COCO",
      "side": "long",
-     "value": 1180.16,
-     "u": -67.25,
+     "value": 1181.65,
+     "u": -65.76,
      "play": "dayLong"
-    },
-    {
-     "ticker": "ASTS",
-     "side": "short",
-     "value": -1203.07,
-     "u": 44.34,
-     "play": "dayShort"
     },
     {
      "ticker": "KRMN",
      "side": "short",
-     "value": -1219.2,
-     "u": 28.21,
+     "value": -1211.18,
+     "u": 36.23,
      "play": "dayShort"
     },
     {
      "ticker": "TWST",
      "side": "short",
-     "value": -1239.57,
-     "u": 7.84,
+     "value": -1245.33,
+     "u": 2.08,
      "play": "dayShort"
     }
    ]
@@ -29060,6 +29036,63 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,96x, SPY +%0,46; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-21T11:33:22-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 730.34,
+    "spyChangePct": 0.41,
+    "qqqChangePct": -0.51,
+    "totalValue": 2480.48,
+    "benchmarkValue": 3022.3,
+    "leverage": 2.454,
+    "marginBuffer": 2176.13,
+    "positions": [
+     {
+      "ticker": "VKTX",
+      "side": "long",
+      "price": 29.03,
+      "dayChangePct": -25.14,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "FRHC",
+      "side": "long",
+      "price": 190.2743,
+      "dayChangePct": -3.25,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "COCO",
+      "side": "long",
+      "price": 55.6,
+      "dayChangePct": -11.72,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "KRMN",
+      "side": "short",
+      "price": 40.75,
+      "dayChangePct": 6.01,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "TWST",
+      "side": "short",
+      "price": 138.31,
+      "dayChangePct": 6.08,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "ASTS short kapatıldı (1.185,63 $)"
+    ]
    }
   ]
  },
@@ -37432,8 +37465,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 73.89,
-   "shortTermRealized": -469.26,
+   "commissions": 74.24,
+   "shortTermRealized": -407.83,
    "washDisallowed": 69.84
   }
  },
@@ -37710,19 +37743,19 @@
    "last": "2026-12-18"
   },
   "dayShort": {
-   "closed": 48,
-   "wins": 26,
-   "pl": -125.54,
+   "closed": 49,
+   "wins": 27,
+   "pl": -64.11,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-18"
+   "last": "2026-12-21"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-21T11:28:19-05:00",
+  "asOf": "2026-12-21T11:33:22-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -37824,20 +37857,20 @@
   "daysElapsed": 17,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -17.92,
-  "spyReturnPct": 0.8,
-  "excessPct": -18.72,
+  "returnPct": -17.32,
+  "spyReturnPct": 0.74,
+  "excessPct": -18.06,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -21.86,
+  "drawdownNowPct": -21.28,
   "trades": {
-   "closed": 96,
-   "wins": 50,
-   "winRatePct": 52.1,
-   "avgWin": 34.85,
+   "closed": 97,
+   "wins": 51,
+   "winRatePct": 52.6,
+   "avgWin": 35.37,
    "avgLoss": -48.08,
-   "profitFactor": 0.79,
-   "realizedPL": -469.26
+   "profitFactor": 0.82,
+   "realizedPL": -407.83
   },
   "monthly": [
    {
@@ -37848,9 +37881,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -18.0,
-    "spyPct": -0.18,
-    "excessPct": -17.82
+    "returnPct": -17.4,
+    "spyPct": -0.23,
+    "excessPct": -17.17
    }
   ],
   "uptime": {
@@ -37868,7 +37901,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -18.72,
+    "value": -18.06,
     "unit": "pct"
    },
    {
