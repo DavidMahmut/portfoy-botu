@@ -139,391 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2423.82,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "ENTG",
-    "name": "Entegris, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 8.2597,
-    "avgCost": 146.8534,
-    "costBasis": 1212.97,
-    "lastPrice": 144.22,
-    "lastPriceAt": "2026-12-22T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ENTG/"
-    },
-    "marketValue": 1191.21,
-    "exposure": 1191.21,
-    "unrealized": -21.76,
-    "unrealizedPct": -1.79,
-    "openedAt": "2026-12-22",
-    "openedTs": "2026-12-22T09:35:00-05:00",
-    "lastAddDate": "2026-12-22",
-    "stopPrice": null,
-    "extremeSinceEntry": 146.77999877929688,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): ENTG (Entegris, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,42, son 20 gün +%25,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.212,97 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 154.1961,
-    "exitDate": "2026-12-22",
-    "rank": 1,
-    "pick": {
-     "t": "ENTG",
-     "n": "Entegris, Inc.",
-     "ex": "Q",
-     "cap": 23.89,
-     "dv": 497.8,
-     "prevClose": 156.84,
-     "ref": 146.77,
-     "gap": -0.06421,
-     "mom": 0.25946,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06421,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%6,42, son 20 gün +%25,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.56,
-    "lastBarTs": "2026-12-22T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AMD",
-    "name": "Advanced Micro Devices, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 2.5658,
-    "avgCost": 472.7362,
-    "costBasis": 1212.95,
-    "lastPrice": 470.755,
-    "lastPriceAt": "2026-12-22T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AMD/"
-    },
-    "marketValue": 1207.86,
-    "exposure": 1207.86,
-    "unrealized": -5.09,
-    "unrealizedPct": -0.42,
-    "openedAt": "2026-12-22",
-    "openedTs": "2026-12-22T09:35:00-05:00",
-    "lastAddDate": "2026-12-22",
-    "stopPrice": null,
-    "extremeSinceEntry": 472.5,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): AMD (Advanced Micro Devices, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,08, son 20 gün +%19,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.212,97 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 496.373,
-    "exitDate": "2026-12-22",
-    "rank": 2,
-    "pick": {
-     "t": "AMD",
-     "n": "Advanced Micro Devices, Inc.",
-     "ex": "Q",
-     "cap": 835.71,
-     "dv": 14316.1,
-     "prevClose": 504.94,
-     "ref": 479.3,
-     "gap": -0.05078,
-     "mom": 0.1898,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.05078,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%5,08, son 20 gün +%19,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.39,
-    "lastBarTs": "2026-12-22T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "MPWR",
-    "name": "Monolithic Power Systems, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 0.8394,
-    "avgCost": 1444.9321,
-    "costBasis": 1212.88,
-    "lastPrice": 1412.78,
-    "lastPriceAt": "2026-12-22T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MPWR/"
-    },
-    "marketValue": 1185.89,
-    "exposure": 1185.89,
-    "unrealized": -26.99,
-    "unrealizedPct": -2.23,
-    "openedAt": "2026-12-22",
-    "openedTs": "2026-12-22T09:35:00-05:00",
-    "lastAddDate": "2026-12-22",
-    "stopPrice": null,
-    "extremeSinceEntry": 1444.2099609375,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): MPWR (Monolithic Power Systems, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%5,02, son 20 gün +%34,2, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.212,97 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 1517.1787,
-    "exitDate": "2026-12-22",
-    "rank": 3,
-    "pick": {
-     "t": "MPWR",
-     "n": "Monolithic Power Systems, Inc.",
-     "ex": "Q",
-     "cap": 74.74,
-     "dv": 1225.3,
-     "prevClose": 1532.98,
-     "ref": 1456.0,
-     "gap": -0.05022,
-     "mom": 0.34231,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.05022,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%5,02, son 20 gün +%34,2, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.29,
-    "lastBarTs": "2026-12-22T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "MP",
-    "name": "MP Materials Corp.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 31.1963,
-    "avgCost": 38.8818,
-    "costBasis": 1212.97,
-    "lastPrice": 40.66,
-    "lastPriceAt": "2026-12-22T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MP/"
-    },
-    "marketValue": -1268.44,
-    "exposure": 1268.44,
-    "unrealized": -55.47,
-    "unrealizedPct": -4.57,
-    "openedAt": "2026-12-22",
-    "openedTs": "2026-12-22T09:35:00-05:00",
-    "lastAddDate": "2026-12-22",
-    "stopPrice": null,
-    "extremeSinceEntry": 38.90129852294922,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): MP (MP Materials Corp.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%6,95, son 20 gün +%5,6, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.212,97 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 36.9377,
-    "exitDate": "2026-12-22",
-    "rank": 1,
-    "pick": {
-     "t": "MP",
-     "n": "MP Materials Corp.",
-     "ex": "N",
-     "cap": 6.39,
-     "dv": 256.4,
-     "prevClose": 35.85,
-     "ref": 38.34,
-     "gap": 0.06946,
-     "mom": 0.05596,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.06946,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%6,95, son 20 gün +%5,6, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 63.42,
-    "lastBarTs": "2026-12-22T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AMRZ",
-    "name": "Amrize Ltd",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 26.9115,
-    "avgCost": 45.0725,
-    "costBasis": 1212.97,
-    "lastPrice": 45.205,
-    "lastPriceAt": "2026-12-22T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AMRZ/"
-    },
-    "marketValue": -1216.53,
-    "exposure": 1216.53,
-    "unrealized": -3.56,
-    "unrealizedPct": -0.29,
-    "openedAt": "2026-12-22",
-    "openedTs": "2026-12-22T09:35:00-05:00",
-    "lastAddDate": "2026-12-22",
-    "stopPrice": null,
-    "extremeSinceEntry": 45.095001220703125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): AMRZ (Amrize Ltd). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,85, son 20 gün +%10,9, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.212,97 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 42.8189,
-    "exitDate": "2026-12-22",
-    "rank": 2,
-    "pick": {
-     "t": "AMRZ",
-     "n": "Amrize Ltd",
-     "ex": "N",
-     "cap": 23.07,
-     "dv": 188.4,
-     "prevClose": 43.32,
-     "ref": 45.42,
-     "gap": 0.04848,
-     "mom": 0.10935,
-     "a200": false,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.04848,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%4,85, son 20 gün +%10,9, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.83,
-    "lastBarTs": "2026-12-22T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "IRTC",
-    "name": "iRhythm Holdings, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 9.8257,
-    "avgCost": 123.4482,
-    "costBasis": 1212.96,
-    "lastPrice": 120.72,
-    "lastPriceAt": "2026-12-22T15:40:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:40 ET)",
-     "url": "https://finance.yahoo.com/quote/IRTC/"
-    },
-    "marketValue": -1186.16,
-    "exposure": 1186.16,
-    "unrealized": 26.8,
-    "unrealizedPct": 2.21,
-    "openedAt": "2026-12-22",
-    "openedTs": "2026-12-22T09:35:00-05:00",
-    "lastAddDate": "2026-12-22",
-    "stopPrice": null,
-    "extremeSinceEntry": 123.51000213623047,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): IRTC (iRhythm Holdings, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,32, son 20 gün +%25,5, 200 günlük ortalamanın üstünde; haber: Not yükseltme. Büyüklük hesabın 0,50 katı (1.212,97 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 117.2758,
-    "exitDate": "2026-12-22",
-    "rank": 3,
-    "pick": {
-     "t": "IRTC",
-     "n": "iRhythm Holdings, Inc.",
-     "ex": "Q",
-     "cap": 3.99,
-     "dv": 79.4,
-     "prevClose": 118.85,
-     "ref": 123.98,
-     "gap": 0.04316,
-     "mom": 0.25475,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.04316,
-     "headline": {
-      "title": "Needham names this medtech stock a top conviction pick for 2027",
-      "url": "https://finance.yahoo.com/healthcare/articles/needham-names-medtech-stock-top-131145070.html",
-      "publisher": "Investing.com",
-      "at": "2026-12-21T13:11:45+00:00"
-     },
-     "cat": "Not yükseltme",
-     "kind": "soft",
-     "why": "Açılış boşluk +%4,32, son 20 gün +%25,5, 200 günlük ortalamanın üstünde; haber: Not yükseltme",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.31,
-    "lastBarTs": "2026-12-22T15:40:00-05:00"
-   }
-  ],
-  "realizedPL": -535.94,
+  "cash": 2358.13,
+  "positions": [],
+  "realizedPL": -601.52,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 138.007,
-   "commission": 73.72,
-   "fees": 4.61,
+   "slippage": 141.648,
+   "commission": 75.82,
+   "fees": 4.73,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3584.96,
-  "shortValue": 3671.13,
-  "positionsValue": -86.17,
-  "totalValue": 2337.65,
-  "grossExposure": 7256.1,
-  "netExposure": -86.17,
-  "leverage": 3.104,
-  "maintenanceReq": 362.8,
-  "marginBuffer": 1974.85,
-  "regTInitialReq": 725.61,
-  "regTExcess": 1612.04,
-  "buyingPower": 16120.4,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2358.13,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2358.13,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2358.13,
+  "buyingPower": 23581.3,
   "marginEligible": true,
-  "closeoutMovePct": 27.22,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -662.35,
-  "totalPLPct": -22.08,
-  "twrPct": -22.08,
-  "asOf": "2026-12-22T15:45:54-05:00",
-  "benchmarkPrice": 727.9,
-  "benchmarkValue": 3012.21,
-  "benchmarkTwrPct": 0.41
+  "totalPL": -641.87,
+  "totalPLPct": -21.4,
+  "twrPct": -21.4,
+  "asOf": "2026-12-22T15:55:58-05:00",
+  "benchmarkPrice": 728.88,
+  "benchmarkValue": 3016.26,
+  "benchmarkTwrPct": 0.54
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -538,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 667.97,
-   "at": "2026-12-22T15:45:00-05:00",
-   "ddPct": -12.07,
+   "price": 669.46,
+   "at": "2026-12-22T15:55:00-05:00",
+   "ddPct": -11.87,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -583,7 +235,7 @@
     "2026-12-22"
    ]
   },
-  "lastRunAt": "2026-12-22T15:45:54-05:00",
+  "lastRunAt": "2026-12-22T15:55:58-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-22",
@@ -9637,6 +9289,246 @@
    "runId": "2026-12-22",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261222-07",
+   "ts": "2026-12-22T15:55:58-05:00",
+   "date": "2026-12-22",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "ENTG",
+   "name": "ENTG",
+   "kind": "Hisse",
+   "shares": 8.2597,
+   "quotePrice": 145.24,
+   "quoteAt": "2026-12-22T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 145.1674,
+   "value": 1199.04,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ENTG/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ENTG",
+     "url": "https://finance.yahoo.com/quote/ENTG/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-22",
+   "by": "bot",
+   "realizedPL": -14.32,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261222-08",
+   "ts": "2026-12-22T15:55:58-05:00",
+   "date": "2026-12-22",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "kind": "Hisse",
+   "shares": 2.5658,
+   "quotePrice": 475.475,
+   "quoteAt": "2026-12-22T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 475.2373,
+   "value": 1219.36,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AMD/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AMD",
+     "url": "https://finance.yahoo.com/quote/AMD/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-22",
+   "by": "bot",
+   "realizedPL": 6.03,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261222-09",
+   "ts": "2026-12-22T15:55:58-05:00",
+   "date": "2026-12-22",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "MPWR",
+   "name": "MPWR",
+   "kind": "Hisse",
+   "shares": 0.8394,
+   "quotePrice": 1420.8,
+   "quoteAt": "2026-12-22T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 1420.0896,
+   "value": 1192.02,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MPWR/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MPWR",
+     "url": "https://finance.yahoo.com/quote/MPWR/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-22",
+   "by": "bot",
+   "realizedPL": -21.24,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261222-10",
+   "ts": "2026-12-22T15:55:58-05:00",
+   "date": "2026-12-22",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "MP",
+   "name": "MP",
+   "kind": "Hisse",
+   "shares": 31.1963,
+   "quotePrice": 40.67,
+   "quoteAt": "2026-12-22T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 40.6903,
+   "value": 1269.39,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MP/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MP",
+     "url": "https://finance.yahoo.com/quote/MP/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-22",
+   "by": "bot",
+   "realizedPL": -56.77,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261222-11",
+   "ts": "2026-12-22T15:55:58-05:00",
+   "date": "2026-12-22",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "AMRZ",
+   "name": "AMRZ",
+   "kind": "Hisse",
+   "shares": 26.9115,
+   "quotePrice": 45.1839,
+   "quoteAt": "2026-12-22T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 45.2065,
+   "value": 1216.57,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AMRZ/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AMRZ",
+     "url": "https://finance.yahoo.com/quote/AMRZ/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-22",
+   "by": "bot",
+   "realizedPL": -3.96,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261222-12",
+   "ts": "2026-12-22T15:55:58-05:00",
+   "date": "2026-12-22",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "IRTC",
+   "name": "IRTC",
+   "kind": "Hisse",
+   "shares": 9.8257,
+   "quotePrice": 120.84,
+   "quoteAt": "2026-12-22T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 120.9004,
+   "value": 1187.93,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/IRTC/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: IRTC",
+     "url": "https://finance.yahoo.com/quote/IRTC/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-22",
+   "by": "bot",
+   "realizedPL": 24.68,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -9897,61 +9789,18 @@
   },
   {
    "date": "2026-12-22",
-   "at": "2026-12-22T15:45:54-05:00",
-   "totalValue": 2337.65,
-   "cash": 2423.82,
-   "positionsValue": -86.17,
-   "plPct": -22.08,
-   "twrPct": -22.08,
+   "at": "2026-12-22T15:55:58-05:00",
+   "totalValue": 2358.13,
+   "cash": 2358.13,
+   "positionsValue": 0.0,
+   "plPct": -21.4,
+   "twrPct": -21.4,
    "netDeposits": 3000.0,
-   "leverage": 3.104,
-   "benchmarkPrice": 727.9,
-   "benchmarkValue": 3012.21,
-   "qqqPrice": 667.97,
-   "holdings": [
-    {
-     "ticker": "ENTG",
-     "side": "long",
-     "value": 1191.21,
-     "u": -21.76,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "AMD",
-     "side": "long",
-     "value": 1207.86,
-     "u": -5.09,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "MPWR",
-     "side": "long",
-     "value": 1185.89,
-     "u": -26.99,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "MP",
-     "side": "short",
-     "value": -1268.44,
-     "u": -55.47,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "AMRZ",
-     "side": "short",
-     "value": -1216.53,
-     "u": -3.56,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "IRTC",
-     "side": "short",
-     "value": -1186.16,
-     "u": 26.8,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 728.88,
+   "benchmarkValue": 3016.26,
+   "qqqPrice": 669.46,
+   "holdings": []
   }
  ],
  "checks": {
@@ -32272,6 +32121,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,10x, SPY −%0,49; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-22T15:50:57-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 728.18,
+    "spyChangePct": -0.45,
+    "qqqChangePct": -1.44,
+    "totalValue": 2336.77,
+    "benchmarkValue": 3013.37,
+    "leverage": 3.11,
+    "marginBuffer": 1973.42,
+    "positions": [
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 144.53,
+      "dayChangePct": -7.84,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AMD",
+      "side": "long",
+      "price": 471.765,
+      "dayChangePct": -6.57,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MPWR",
+      "side": "long",
+      "price": 1412.585,
+      "dayChangePct": -7.83,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MP",
+      "side": "short",
+      "price": 40.8901,
+      "dayChangePct": 14.12,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AMRZ",
+      "side": "short",
+      "price": 45.16,
+      "dayChangePct": 4.2,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "IRTC",
+      "side": "short",
+      "price": 120.71,
+      "dayChangePct": 1.61,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,11x, SPY −%0,45; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-22T15:55:58-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 728.88,
+    "spyChangePct": -0.36,
+    "qqqChangePct": -1.26,
+    "totalValue": 2358.13,
+    "benchmarkValue": 3016.26,
+    "leverage": 0.0,
+    "marginBuffer": 2358.13,
+    "positions": [],
+    "actions": [
+     "ENTG long kapatıldı (1.199,04 $)",
+     "AMD long kapatıldı (1.219,36 $)",
+     "MPWR long kapatıldı (1.192,02 $)",
+     "MP short kapatıldı (1.269,39 $)",
+     "AMRZ short kapatıldı (1.216,57 $)",
+     "IRTC short kapatıldı (1.187,93 $)"
+    ]
    }
   ]
  },
@@ -40625,7 +40559,7 @@
    "date": "2026-12-22",
    "at": "2026-12-22T09:35:41-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −65,58 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -40635,7 +40569,8 @@
     "LONG MPWR 1.212,97 $, hedef 1.517,18 $ (Açılış boşluk −%5,02, son 20 gün +%34,2, 200 günlük ortalamanın üstünde).",
     "SHORT MP 1.212,97 $, hedef 36,94 $ (Açılış boşluk +%6,95, son 20 gün +%5,6, 200 günlük ortalamanın altında).",
     "SHORT AMRZ 1.212,97 $, hedef 42,82 $ (Açılış boşluk +%4,85, son 20 gün +%10,9, 200 günlük ortalamanın altında).",
-    "SHORT IRTC 1.212,97 $, hedef 117,28 $ (Açılış boşluk +%4,32, son 20 gün +%25,5, 200 günlük ortalamanın üstünde; haber: Not yükseltme)."
+    "SHORT IRTC 1.212,97 $, hedef 117,28 $ (Açılış boşluk +%4,32, son 20 gün +%25,5, 200 günlük ortalamanın üstünde; haber: Not yükseltme).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −65,58 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -41118,8 +41053,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 78.33,
-   "shortTermRealized": -535.94,
+   "commissions": 80.55,
+   "shortTermRealized": -601.52,
    "washDisallowed": 69.84
   }
  },
@@ -41388,27 +41323,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 51,
-   "wins": 25,
-   "pl": -474.19,
+   "closed": 54,
+   "wins": 26,
+   "pl": -503.72,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "dayShort": {
-   "closed": 51,
-   "wins": 28,
-   "pl": -61.75,
+   "closed": 54,
+   "wins": 29,
+   "pl": -97.8,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-22T15:45:54-05:00",
+  "asOf": "2026-12-22T15:55:58-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -41510,20 +41445,20 @@
   "daysElapsed": 18,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -22.08,
-  "spyReturnPct": 0.41,
-  "excessPct": -22.49,
+  "returnPct": -21.4,
+  "spyReturnPct": 0.54,
+  "excessPct": -21.94,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -25.82,
+  "drawdownNowPct": -25.17,
   "trades": {
-   "closed": 102,
-   "wins": 53,
-   "winRatePct": 52.0,
-   "avgWin": 34.88,
-   "avgLoss": -48.67,
-   "profitFactor": 0.78,
-   "realizedPL": -535.94
+   "closed": 108,
+   "wins": 55,
+   "winRatePct": 50.9,
+   "avgWin": 34.17,
+   "avgLoss": -46.81,
+   "profitFactor": 0.76,
+   "realizedPL": -601.52
   },
   "monthly": [
    {
@@ -41534,9 +41469,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -22.16,
-    "spyPct": -0.57,
-    "excessPct": -21.59
+    "returnPct": -21.48,
+    "spyPct": -0.43,
+    "excessPct": -21.05
    }
   ],
   "uptime": {
@@ -41554,7 +41489,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -22.49,
+    "value": -21.94,
     "unit": "pct"
    },
    {
