@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T17:11-05:00",
+ "asOf": "2026-12-22T17:41-05:00",
  "week": {
   "start": "2026-12-21",
   "end": "2026-12-25",
@@ -200,11 +200,11 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 106.126,
+   "price": 106.134,
    "prev": 106.16,
    "date": "2026-12-22",
-   "d1": -0.03,
-   "w1": 0.38,
+   "d1": -0.02,
+   "w1": 0.39,
    "chgUnit": "%",
    "spark": [
     104.84,
@@ -221,7 +221,7 @@
     106.05,
     106.29,
     106.16,
-    106.126
+    106.134
    ]
   },
   {
@@ -386,11 +386,11 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 48281.8711,
+   "price": 48354.5898,
    "prev": 44984.3203,
    "date": "2026-12-22",
-   "d1": 7.33,
-   "w1": 7.84,
+   "d1": 7.49,
+   "w1": 8.0,
    "chgUnit": "%",
    "spark": [
     47297.5195,
@@ -407,7 +407,7 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    48281.8711
+    48354.5898
    ]
   },
   {
@@ -417,11 +417,11 @@
    "unit": "",
    "dec": 4,
    "why": "Doların avroya karşı değeri.",
-   "price": 1.0702,
+   "price": 1.0705,
    "prev": 1.0681,
    "date": "2026-12-22",
-   "d1": 0.2,
-   "w1": -0.38,
+   "d1": 0.23,
+   "w1": -0.35,
    "chgUnit": "%",
    "spark": [
     1.0858,
@@ -438,7 +438,7 @@
     1.0672,
     1.0731,
     1.0681,
-    1.0702
+    1.0705
    ]
   },
   {
@@ -448,11 +448,11 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.4671,
+   "price": 51.4757,
    "prev": 51.3191,
    "date": "2026-12-22",
-   "d1": 0.29,
-   "w1": 0.61,
+   "d1": 0.31,
+   "w1": 0.62,
    "chgUnit": "%",
    "spark": [
     50.8555,
@@ -469,11 +469,11 @@
     51.256,
     51.4065,
     51.3191,
-    51.4671
+    51.4757
    ]
   }
  ],
- "marketsAt": "2026-12-22T17:11-05:00",
+ "marketsAt": "2026-12-22T17:41-05:00",
  "econ": [
   {
    "at": "2026-12-21T08:30-05:00",
@@ -631,13 +631,13 @@
   {
    "at": "2026-12-23T08:30-05:00",
    "day": "2026-12-23",
-   "name": "Core PCE Price Index MM",
+   "name": "Core PCE Price Index YY",
    "tr": "Çekirdek PCE enflasyonu (Fed'in izlediği ölçü)",
    "imp": 3,
    "period": "Nov",
    "actual": null,
    "expected": null,
-   "last": 0.3,
+   "last": 3.3,
    "unit": "%",
    "why": "Fed'in %2 hedefini ölçtüğü gösterge.",
    "more": [
@@ -705,13 +705,35 @@
      "expected": null,
      "last": 0.3,
      "unit": "%"
-    },
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Consumption, Adjusted MM",
+   "tr": "Kişisel gelir ve harcama",
+   "imp": 2,
+   "period": "Nov",
+   "actual": null,
+   "expected": null,
+   "last": 0.3,
+   "unit": "%",
+   "why": null,
+   "more": [
     {
-     "name": "PCE Prices Final",
+     "name": "Personal Consump Real MM",
      "actual": null,
      "expected": null,
-     "last": 2.1,
-     "unit": ""
+     "last": null,
+     "unit": "%"
+    },
+    {
+     "name": "Personal Income MM",
+     "actual": null,
+     "expected": null,
+     "last": 0.7,
+     "unit": "%"
     }
    ]
   },
@@ -770,28 +792,6 @@
      "expected": null,
      "last": 187.0,
      "unit": ""
-    }
-   ]
-  },
-  {
-   "at": "2026-12-23T08:30-05:00",
-   "day": "2026-12-23",
-   "name": "Personal Consump Real MM",
-   "tr": "Kişisel gelir ve harcama",
-   "imp": 2,
-   "period": "Nov",
-   "actual": null,
-   "expected": null,
-   "last": null,
-   "unit": "%",
-   "why": null,
-   "more": [
-    {
-     "name": "Personal Income MM",
-     "actual": null,
-     "expected": null,
-     "last": 0.7,
-     "unit": "%"
     }
    ]
   },
@@ -1045,7 +1045,7 @@
    "more": []
   }
  ],
- "econAt": "2026-12-22T17:11-05:00",
+ "econAt": "2026-12-22T17:41-05:00",
  "earnings": [
   {
    "t": "PAYX",
@@ -1059,9 +1059,9 @@
    "surprisePct": 1.86
   }
  ],
- "earningsAt": "2026-12-22T17:11-05:00",
+ "earningsAt": "2026-12-22T17:41-05:00",
  "ipos": [],
- "iposAt": "2026-12-22T17:11-05:00",
+ "iposAt": "2026-12-22T17:41-05:00",
  "special": [
   {
    "day": "2026-12-24",
