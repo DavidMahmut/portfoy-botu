@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-22T19:42-05:00",
+ "asOf": "2026-12-23T09:37-05:00",
  "week": {
   "start": "2026-12-21",
   "end": "2026-12-25",
   "label": "21 Aralık – 25 Aralık 2026"
  },
- "today": "2026-12-22",
+ "today": "2026-12-23",
  "markets": [
   {
    "t": "^GSPC",
@@ -14,14 +14,13 @@
    "unit": "",
    "dec": 0,
    "why": "ABD'nin en büyük 500 şirketi; piyasanın genel yönü.",
-   "price": 7349.1602,
-   "prev": 7301.3301,
-   "date": "2026-12-21",
-   "d1": 0.66,
-   "w1": 5.22,
+   "price": 7314.4102,
+   "prev": 7349.1602,
+   "date": "2026-12-23",
+   "d1": -0.47,
+   "w1": 6.11,
    "chgUnit": "%",
    "spark": [
-    7404.2002,
     7401.2598,
     7405.98,
     7297.0698,
@@ -35,7 +34,8 @@
     6974.0801,
     7196.6001,
     7301.3301,
-    7349.1602
+    7349.1602,
+    7314.4102
    ]
   },
   {
@@ -45,11 +45,11 @@
    "unit": "",
    "dec": 0,
    "why": "Teknoloji ağırlıklı 100 büyük şirket; botun endeks kolu bunu izler (QQQ).",
-   "price": 27528.2559,
+   "price": 27500.0352,
    "prev": 27897.9199,
-   "date": "2026-12-22",
-   "d1": -1.33,
-   "w1": 7.0,
+   "date": "2026-12-23",
+   "d1": -1.43,
+   "w1": 6.89,
    "chgUnit": "%",
    "spark": [
     27367.5605,
@@ -66,7 +66,7 @@
     27406.2891,
     27826.7598,
     27897.9199,
-    27528.2559
+    27500.0352
    ]
   },
   {
@@ -76,14 +76,13 @@
    "unit": "",
    "dec": 0,
    "why": "30 büyük sanayi ve finans şirketi.",
-   "price": 49799.8281,
-   "prev": 49574.6289,
-   "date": "2026-12-21",
-   "d1": 0.45,
-   "w1": 2.68,
+   "price": 49871.3008,
+   "prev": 49799.8281,
+   "date": "2026-12-23",
+   "d1": 0.14,
+   "w1": 4.52,
    "chgUnit": "%",
    "spark": [
-    50935.3281,
     51257.3203,
     51156.8711,
     50760.7891,
@@ -97,7 +96,8 @@
     47916.4219,
     48973.7891,
     49574.6289,
-    49799.8281
+    49799.8281,
+    49871.3008
    ]
   },
   {
@@ -107,13 +107,14 @@
    "unit": "",
    "dec": 0,
    "why": "Küçük şirketler; faiz ve ekonomi beklentisine en duyarlı grup.",
-   "price": 2676.8665,
-   "prev": 2695.6599,
-   "date": "2026-12-22",
-   "d1": -0.7,
-   "w1": 3.53,
+   "price": 2695.6599,
+   "prev": 2687.1699,
+   "date": "2026-12-21",
+   "d1": 0.32,
+   "w1": 2.87,
    "chgUnit": "%",
    "spark": [
+    2766.0601,
     2781.24,
     2778.7,
     2772.9099,
@@ -127,8 +128,7 @@
     2606.77,
     2667.8601,
     2687.1699,
-    2695.6599,
-    2676.8665
+    2695.6599
    ]
   },
   {
@@ -138,11 +138,11 @@
    "unit": "",
    "dec": 2,
    "why": "Beklenen oynaklık: 15 altı sakin, 20 üstü gergin, 30 üstü panik.",
-   "price": 17.35,
+   "price": 17.32,
    "prev": 17.0,
-   "date": "2026-12-22",
-   "d1": 2.06,
-   "w1": -31.69,
+   "date": "2026-12-23",
+   "d1": 1.88,
+   "w1": -31.81,
    "chgUnit": "%",
    "spark": [
     18.38,
@@ -159,7 +159,7 @@
     20.38,
     17.39,
     17.0,
-    17.35
+    17.32
    ]
   },
   {
@@ -169,11 +169,11 @@
    "unit": "%",
    "dec": 2,
    "why": "Yükselince büyüme hisseleri baskılanır, ipotek ve kredi pahalanır.",
-   "price": 5.011,
+   "price": 5.02,
    "prev": 5.01,
-   "date": "2026-12-22",
-   "d1": 0.001,
-   "w1": 0.172,
+   "date": "2026-12-23",
+   "d1": 0.01,
+   "w1": 0.181,
    "chgUnit": "puan",
    "spark": [
     5.076,
@@ -190,7 +190,7 @@
     4.971,
     4.979,
     5.01,
-    5.011
+    5.02
    ]
   },
   {
@@ -200,11 +200,11 @@
    "unit": "",
    "dec": 2,
    "why": "Güçlü dolar, emtiayı ve ABD şirketlerinin yurt dışı gelirini baskılar.",
-   "price": 106.126,
+   "price": 106.411,
    "prev": 106.16,
-   "date": "2026-12-22",
-   "d1": -0.03,
-   "w1": 0.38,
+   "date": "2026-12-23",
+   "d1": 0.24,
+   "w1": 0.65,
    "chgUnit": "%",
    "spark": [
     104.84,
@@ -221,7 +221,7 @@
     106.05,
     106.29,
     106.16,
-    106.126
+    106.411
    ]
   },
   {
@@ -231,14 +231,13 @@
    "unit": "$",
    "dec": 2,
    "why": "ABD ham petrolü: enflasyonu, enerji ve havayolu hisselerini etkiler.",
-   "price": 84.26,
-   "prev": 81.94,
-   "date": "2026-12-22",
-   "d1": 2.83,
-   "w1": 10.75,
+   "price": 81.27,
+   "prev": 84.34,
+   "date": "2026-12-23",
+   "d1": -3.64,
+   "w1": 3.74,
    "chgUnit": "%",
    "spark": [
-    86.99,
     84.36,
     83.15,
     81.59,
@@ -252,7 +251,8 @@
     81.51,
     81.25,
     81.94,
-    84.26
+    84.34,
+    81.27
    ]
   },
   {
@@ -262,14 +262,13 @@
    "unit": "$",
    "dec": 2,
    "why": "Dünya petrol fiyatının ölçüsü.",
-   "price": 91.31,
-   "prev": 90.61,
-   "date": "2026-12-22",
-   "d1": 0.77,
-   "w1": 9.79,
+   "price": 88.27,
+   "prev": 93.9,
+   "date": "2026-12-23",
+   "d1": -6.0,
+   "w1": 2.43,
    "chgUnit": "%",
    "spark": [
-    95.33,
     92.94,
     91.63,
     89.89,
@@ -283,7 +282,8 @@
     89.66,
     90.02,
     90.61,
-    91.31
+    93.9,
+    88.27
    ]
   },
   {
@@ -293,14 +293,13 @@
    "unit": "$",
    "dec": 3,
    "why": "Enerji maliyeti; kış aylarında sert oynar.",
-   "price": 3.517,
-   "prev": 3.499,
-   "date": "2026-12-22",
-   "d1": 0.51,
-   "w1": -8.7,
+   "price": 3.163,
+   "prev": 3.579,
+   "date": "2026-12-23",
+   "d1": -11.62,
+   "w1": -18.84,
    "chgUnit": "%",
    "spark": [
-    3.552,
     3.659,
     3.584,
     3.477,
@@ -314,7 +313,8 @@
     3.607,
     3.571,
     3.499,
-    3.517
+    3.579,
+    3.163
    ]
   },
   {
@@ -324,14 +324,13 @@
    "unit": "$",
    "dec": 0,
    "why": "Güvenli liman: korku ve faiz indirimi beklentisiyle yükselir.",
-   "price": 3618.5,
-   "prev": 3635.8999,
-   "date": "2026-12-22",
-   "d1": -0.48,
-   "w1": -3.2,
+   "price": 3594.3,
+   "prev": 3607.3,
+   "date": "2026-12-23",
+   "d1": -0.36,
+   "w1": -1.22,
    "chgUnit": "%",
    "spark": [
-    3679.5,
     3770.8999,
     3783.3,
     3784.8,
@@ -345,7 +344,8 @@
     3734.6001,
     3677.8999,
     3635.8999,
-    3618.5
+    3607.3,
+    3594.3
    ]
   },
   {
@@ -355,14 +355,13 @@
    "unit": "$",
    "dec": 3,
    "why": "Sanayi talebinin göstergesi: yükselmesi büyüme beklentisine işaret eder.",
-   "price": 5.4875,
-   "prev": 5.416,
-   "date": "2026-12-22",
-   "d1": 1.32,
-   "w1": 4.65,
+   "price": 5.423,
+   "prev": 5.3885,
+   "date": "2026-12-23",
+   "d1": 0.64,
+   "w1": 3.84,
    "chgUnit": "%",
    "spark": [
-    5.589,
     5.618,
     5.578,
     5.469,
@@ -376,7 +375,8 @@
     5.4115,
     5.383,
     5.416,
-    5.4875
+    5.3885,
+    5.423
    ]
   },
   {
@@ -386,14 +386,13 @@
    "unit": "$",
    "dec": 0,
    "why": "Risk iştahının göstergesi; kripto hisselerini (COIN, MSTR) sürükler.",
-   "price": 47519.0,
-   "prev": 44984.3203,
+   "price": 46347.9102,
+   "prev": 47983.5195,
    "date": "2026-12-23",
-   "d1": 5.63,
-   "w1": 6.13,
+   "d1": -3.41,
+   "w1": 1.41,
    "chgUnit": "%",
    "spark": [
-    47297.5195,
     50420.1289,
     46876.6289,
     46930.4453,
@@ -407,7 +406,8 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    47519.0
+    47983.5195,
+    46347.9102
    ]
   },
   {
@@ -417,11 +417,11 @@
    "unit": "",
    "dec": 4,
    "why": "Doların avroya karşı değeri.",
-   "price": 1.0703,
+   "price": 1.0673,
    "prev": 1.0707,
    "date": "2026-12-23",
-   "d1": -0.03,
-   "w1": -0.52,
+   "d1": -0.31,
+   "w1": -0.8,
    "chgUnit": "%",
    "spark": [
     1.0844,
@@ -438,7 +438,7 @@
     1.0731,
     1.0681,
     1.0707,
-    1.0703
+    1.0673
    ]
   },
   {
@@ -448,11 +448,11 @@
    "unit": "₺",
    "dec": 2,
    "why": "Doların Türk lirası karşılığı.",
-   "price": 51.4796,
+   "price": 51.4873,
    "prev": 51.4592,
    "date": "2026-12-23",
-   "d1": 0.04,
-   "w1": 0.48,
+   "d1": 0.05,
+   "w1": 0.49,
    "chgUnit": "%",
    "spark": [
     50.8845,
@@ -469,11 +469,11 @@
     51.4065,
     51.3191,
     51.4592,
-    51.4796
+    51.4873
    ]
   }
  ],
- "marketsAt": "2026-12-22T19:42-05:00",
+ "marketsAt": "2026-12-23T09:37-05:00",
  "econ": [
   {
    "at": "2026-12-21T08:30-05:00",
@@ -486,19 +486,6 @@
    "expected": null,
    "last": -0.06,
    "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-22T08:55-05:00",
-   "day": "2026-12-22",
-   "name": "Redbook YY",
-   "tr": null,
-   "imp": 0,
-   "period": null,
-   "actual": 11.6,
-   "expected": null,
-   "last": 9.8,
-   "unit": "%",
    "more": []
   },
   {
@@ -561,7 +548,7 @@
    "tr": null,
    "imp": 0,
    "period": null,
-   "actual": null,
+   "actual": 7.3,
    "expected": null,
    "last": 7.32,
    "unit": "",
@@ -574,7 +561,7 @@
    "tr": null,
    "imp": 0,
    "period": null,
-   "actual": null,
+   "actual": 139.9,
    "expected": null,
    "last": 148.7,
    "unit": "",
@@ -587,7 +574,7 @@
    "tr": null,
    "imp": 0,
    "period": null,
-   "actual": null,
+   "actual": 188.9,
    "expected": null,
    "last": 200.9,
    "unit": "",
@@ -600,7 +587,7 @@
    "tr": null,
    "imp": 0,
    "period": null,
-   "actual": null,
+   "actual": 477.6,
    "expected": null,
    "last": 502.7,
    "unit": "",
@@ -613,7 +600,7 @@
    "tr": "Konut başlangıçları / inşaat izinleri",
    "imp": 1,
    "period": "Nov",
-   "actual": null,
+   "actual": -6.4,
    "expected": null,
    "last": -8.2,
    "unit": "%",
@@ -621,7 +608,7 @@
    "more": [
     {
      "name": "Build Permits R Numb",
-     "actual": null,
+     "actual": 1.21,
      "expected": null,
      "last": 1.19,
      "unit": ""
@@ -635,7 +622,7 @@
    "tr": "Çekirdek PCE enflasyonu (Fed'in izlediği ölçü)",
    "imp": 3,
    "period": "Nov",
-   "actual": null,
+   "actual": 3.4,
    "expected": null,
    "last": 3.3,
    "unit": "%",
@@ -643,14 +630,14 @@
    "more": [
     {
      "name": "Core PCE Price Index MM",
-     "actual": null,
+     "actual": 0.2,
      "expected": null,
      "last": 0.3,
      "unit": "%"
     },
     {
      "name": "Core PCE Prices Fnal",
-     "actual": null,
+     "actual": 2.6,
      "expected": null,
      "last": 2.5,
      "unit": ""
@@ -660,19 +647,26 @@
   {
    "at": "2026-12-23T08:30-05:00",
    "day": "2026-12-23",
-   "name": "GDP Final",
+   "name": "GDP Deflator Final",
    "tr": "Büyüme (GSYH)",
    "imp": 3,
    "period": "Q3",
-   "actual": null,
+   "actual": 2.0,
    "expected": null,
-   "last": 4.3,
+   "last": 1.8,
    "unit": "",
    "why": "Ekonominin çeyreklik büyüme hızı.",
    "more": [
     {
+     "name": "GDP Final",
+     "actual": 4.3,
+     "expected": null,
+     "last": 4.3,
+     "unit": ""
+    },
+    {
      "name": "GDP Sales Final",
-     "actual": null,
+     "actual": 2.4,
      "expected": null,
      "last": 2.6,
      "unit": ""
@@ -686,7 +680,7 @@
    "tr": "PCE enflasyonu",
    "imp": 3,
    "period": "Nov",
-   "actual": null,
+   "actual": 3.8,
    "expected": null,
    "last": 3.8,
    "unit": "%",
@@ -694,16 +688,67 @@
    "more": [
     {
      "name": "PCE Price Index MM",
-     "actual": null,
+     "actual": 0.1,
      "expected": null,
      "last": 0.3,
      "unit": "%"
     },
     {
      "name": "PCE Prices Final",
-     "actual": null,
+     "actual": 2.2,
      "expected": null,
      "last": 2.1,
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Consumption, Adjusted MM",
+   "tr": "Kişisel gelir ve harcama",
+   "imp": 2,
+   "period": "Nov",
+   "actual": 0.4,
+   "expected": null,
+   "last": 0.3,
+   "unit": "%",
+   "why": null,
+   "more": [
+    {
+     "name": "Personal Consump Real MM",
+     "actual": 0.3,
+     "expected": null,
+     "last": null,
+     "unit": "%"
+    },
+    {
+     "name": "Personal Income MM",
+     "actual": 0.3,
+     "expected": null,
+     "last": 0.7,
+     "unit": "%"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-23T08:30-05:00",
+   "day": "2026-12-23",
+   "name": "Cont Jobless Clm",
+   "tr": "Haftalık işsizlik başvuruları",
+   "imp": 2,
+   "period": null,
+   "actual": 1.65,
+   "expected": null,
+   "last": 1.68,
+   "unit": "",
+   "why": "İş piyasasının en güncel göstergesi; her perşembe 08:30.",
+   "more": [
+    {
+     "name": "Jobless Clm 4Wk Avg",
+     "actual": 184.5,
+     "expected": null,
+     "last": 187.0,
      "unit": ""
     }
    ]
@@ -715,7 +760,7 @@
    "tr": "Dayanıklı mal siparişleri",
    "imp": 2,
    "period": "Nov",
-   "actual": null,
+   "actual": -1.6,
    "expected": null,
    "last": 0.2,
    "unit": "",
@@ -723,68 +768,17 @@
    "more": [
     {
      "name": "Durables Ex-Defense MM",
-     "actual": null,
+     "actual": -2.1,
      "expected": null,
      "last": 0.4,
      "unit": "%"
     },
     {
      "name": "Durables Ex-Transport",
-     "actual": null,
+     "actual": -0.2,
      "expected": null,
      "last": 0.5,
      "unit": ""
-    }
-   ]
-  },
-  {
-   "at": "2026-12-23T08:30-05:00",
-   "day": "2026-12-23",
-   "name": "Initial Jobless Clm",
-   "tr": "Haftalık işsizlik başvuruları",
-   "imp": 2,
-   "period": null,
-   "actual": null,
-   "expected": null,
-   "last": 181.0,
-   "unit": "",
-   "why": "İş piyasasının en güncel göstergesi; her perşembe 08:30.",
-   "more": [
-    {
-     "name": "Cont Jobless Clm",
-     "actual": null,
-     "expected": null,
-     "last": 1.68,
-     "unit": ""
-    },
-    {
-     "name": "Jobless Clm 4Wk Avg",
-     "actual": null,
-     "expected": null,
-     "last": 187.0,
-     "unit": ""
-    }
-   ]
-  },
-  {
-   "at": "2026-12-23T08:30-05:00",
-   "day": "2026-12-23",
-   "name": "Personal Consump Real MM",
-   "tr": "Kişisel gelir ve harcama",
-   "imp": 2,
-   "period": "Nov",
-   "actual": null,
-   "expected": null,
-   "last": null,
-   "unit": "%",
-   "why": null,
-   "more": [
-    {
-     "name": "Personal Income MM",
-     "actual": null,
-     "expected": null,
-     "last": 0.7,
-     "unit": "%"
     }
    ]
   },
@@ -795,22 +789,9 @@
    "tr": null,
    "imp": 0,
    "period": "Q3",
-   "actual": null,
+   "actual": 3.7,
    "expected": null,
    "last": 3.8,
-   "unit": "",
-   "more": []
-  },
-  {
-   "at": "2026-12-23T08:30-05:00",
-   "day": "2026-12-23",
-   "name": "Nondefe Cap Ex-Air",
-   "tr": null,
-   "imp": 0,
-   "period": "Nov",
-   "actual": null,
-   "expected": null,
-   "last": 1.2,
    "unit": "",
    "more": []
   },
@@ -1038,12 +1019,12 @@
    "more": []
   }
  ],
- "econAt": "2026-12-22T19:42-05:00",
+ "econAt": "2026-12-23T09:37-05:00",
  "earnings": [
   {
    "t": "PAYX",
    "name": "Paychex, Inc.",
-   "capB": 39.0,
+   "capB": 39.3,
    "day": "2026-12-22",
    "when": null,
    "event": null,
@@ -1052,9 +1033,9 @@
    "surprisePct": 1.86
   }
  ],
- "earningsAt": "2026-12-22T19:42-05:00",
+ "earningsAt": "2026-12-23T09:37-05:00",
  "ipos": [],
- "iposAt": "2026-12-22T19:42-05:00",
+ "iposAt": "2026-12-23T09:37-05:00",
  "special": [
   {
    "day": "2026-12-24",
