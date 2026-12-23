@@ -139,389 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2355.92,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "BIO",
-    "name": "Bio-Rad Laboratories, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 3.2928,
-    "avgCost": 358.069,
-    "costBasis": 1179.05,
-    "lastPrice": 350.17,
-    "lastPriceAt": "2026-12-23T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/BIO/"
-    },
-    "marketValue": 1153.04,
-    "exposure": 1153.04,
-    "unrealized": -26.01,
-    "unrealizedPct": -2.21,
-    "openedAt": "2026-12-23",
-    "openedTs": "2026-12-23T09:30:00-05:00",
-    "lastAddDate": "2026-12-23",
-    "stopPrice": null,
-    "extremeSinceEntry": 357.8900146484375,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): BIO (Bio-Rad Laboratories, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,67, son 20 gün −%1,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.179,07 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 375.9725,
-    "exitDate": "2026-12-23",
-    "rank": 1,
-    "pick": {
-     "t": "BIO",
-     "n": "Bio-Rad Laboratories, Inc.",
-     "ex": "N",
-     "cap": 7.83,
-     "dv": 75.8,
-     "prevClose": 353.6,
-     "ref": 344.16,
-     "gap": -0.0267,
-     "mom": -0.01477,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.0267,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,67, son 20 gün −%1,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 57.65,
-    "lastBarTs": "2026-12-23T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ENTG",
-    "name": "Entegris, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 8.2336,
-    "avgCost": 143.2016,
-    "costBasis": 1179.06,
-    "lastPrice": 145.92,
-    "lastPriceAt": "2026-12-23T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ENTG/"
-    },
-    "marketValue": 1201.45,
-    "exposure": 1201.45,
-    "unrealized": 22.39,
-    "unrealizedPct": 1.9,
-    "openedAt": "2026-12-23",
-    "openedTs": "2026-12-23T09:35:00-05:00",
-    "lastAddDate": "2026-12-23",
-    "stopPrice": null,
-    "extremeSinceEntry": 143.1300048828125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): ENTG (Entegris, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,27, son 20 gün +%16,2, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.179,07 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "taxBasisAdj": 14.32,
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 150.3617,
-    "exitDate": "2026-12-23",
-    "rank": 2,
-    "pick": {
-     "t": "ENTG",
-     "n": "Entegris, Inc.",
-     "ex": "Q",
-     "cap": 23.89,
-     "dv": 497.8,
-     "prevClose": 144.68,
-     "ref": 141.4,
-     "gap": -0.02267,
-     "mom": 0.16181,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.02267,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,27, son 20 gün +%16,2, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.07,
-    "lastBarTs": "2026-12-23T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "PBF",
-    "name": "PBF Energy Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 19.114,
-    "avgCost": 61.6858,
-    "costBasis": 1179.06,
-    "lastPrice": 61.385,
-    "lastPriceAt": "2026-12-23T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/PBF/"
-    },
-    "marketValue": 1173.31,
-    "exposure": 1173.31,
-    "unrealized": -5.75,
-    "unrealizedPct": -0.49,
-    "openedAt": "2026-12-23",
-    "openedTs": "2026-12-23T09:35:00-05:00",
-    "lastAddDate": "2026-12-23",
-    "stopPrice": null,
-    "extremeSinceEntry": 61.654998779296875,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): PBF (PBF Energy Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,08, son 20 gün +%1,1, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.179,07 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "taxBasisAdj": 20.27,
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 64.7701,
-    "exitDate": "2026-12-23",
-    "rank": 3,
-    "pick": {
-     "t": "PBF",
-     "n": "PBF Energy Inc.",
-     "ex": "N",
-     "cap": 7.32,
-     "dv": 142.3,
-     "prevClose": 62.12,
-     "ref": 60.83,
-     "gap": -0.02077,
-     "mom": 0.01074,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.02077,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,08, son 20 gün +%1,1, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.67,
-    "lastBarTs": "2026-12-23T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "MP",
-    "name": "MP Materials Corp.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 27.5684,
-    "avgCost": 42.7686,
-    "costBasis": 1179.06,
-    "lastPrice": 43.67,
-    "lastPriceAt": "2026-12-23T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MP/"
-    },
-    "marketValue": -1203.91,
-    "exposure": 1203.91,
-    "unrealized": -24.85,
-    "unrealizedPct": -2.11,
-    "openedAt": "2026-12-23",
-    "openedTs": "2026-12-23T09:35:00-05:00",
-    "lastAddDate": "2026-12-23",
-    "stopPrice": null,
-    "extremeSinceEntry": 42.790000915527344,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): MP (MP Materials Corp.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%5,32, son 20 gün +%20,3, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.179,07 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "taxBasisAdj": 56.77,
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 40.6302,
-    "exitDate": "2026-12-23",
-    "rank": 1,
-    "pick": {
-     "t": "MP",
-     "n": "MP Materials Corp.",
-     "ex": "N",
-     "cap": 6.39,
-     "dv": 256.4,
-     "prevClose": 40.84,
-     "ref": 43.0119,
-     "gap": 0.05318,
-     "mom": 0.20295,
-     "a200": false,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.05318,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%5,32, son 20 gün +%20,3, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.2,
-    "lastBarTs": "2026-12-23T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "NTES",
-    "name": "NetEase, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 10.6385,
-    "avgCost": 110.8296,
-    "costBasis": 1179.06,
-    "lastPrice": 110.475,
-    "lastPriceAt": "2026-12-23T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/NTES/"
-    },
-    "marketValue": -1175.29,
-    "exposure": 1175.29,
-    "unrealized": 3.77,
-    "unrealizedPct": 0.32,
-    "openedAt": "2026-12-23",
-    "openedTs": "2026-12-23T09:35:00-05:00",
-    "lastAddDate": "2026-12-23",
-    "stopPrice": null,
-    "extremeSinceEntry": 110.88500213623047,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): NTES (NetEase, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,04, son 20 gün +%8,7, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.179,07 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 105.2881,
-    "exitDate": "2026-12-23",
-    "rank": 2,
-    "pick": {
-     "t": "NTES",
-     "n": "NetEase, Inc.",
-     "ex": "Q",
-     "cap": 68.55,
-     "dv": 99.9,
-     "prevClose": 108.57,
-     "ref": 111.87,
-     "gap": 0.0304,
-     "mom": 0.08733,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.0304,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%3,04, son 20 gün +%8,7, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.76,
-    "lastBarTs": "2026-12-23T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "MRP",
-    "name": "Millrose Properties, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 50.0915,
-    "avgCost": 23.5382,
-    "costBasis": 1179.06,
-    "lastPrice": 23.595,
-    "lastPriceAt": "2026-12-23T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/MRP/"
-    },
-    "marketValue": -1181.91,
-    "exposure": 1181.91,
-    "unrealized": -2.85,
-    "unrealizedPct": -0.24,
-    "openedAt": "2026-12-23",
-    "openedTs": "2026-12-23T09:35:00-05:00",
-    "lastAddDate": "2026-12-23",
-    "stopPrice": null,
-    "extremeSinceEntry": 23.549999237060547,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): MRP (Millrose Properties, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%2,54, son 20 gün −%6,6, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.179,07 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 22.3613,
-    "exitDate": "2026-12-23",
-    "rank": 3,
-    "pick": {
-     "t": "MRP",
-     "n": "Millrose Properties, Inc.",
-     "ex": "N",
-     "cap": 3.51,
-     "dv": 55.6,
-     "prevClose": 22.85,
-     "ref": 23.43,
-     "gap": 0.02538,
-     "mom": -0.0662,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.02538,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%2,54, son 20 gün −%6,6, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.1,
-    "lastBarTs": "2026-12-23T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -601.52,
+  "cash": 2400.8,
+  "positions": [],
+  "realizedPL": -556.64,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 145.186,
-   "commission": 77.92,
-   "fees": 4.85,
+   "slippage": 148.6928,
+   "commission": 80.02,
+   "fees": 4.97,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3527.8,
-  "shortValue": 3561.11,
-  "positionsValue": -33.31,
-  "totalValue": 2322.61,
-  "grossExposure": 7088.91,
-  "netExposure": -33.31,
-  "leverage": 3.052,
-  "maintenanceReq": 354.45,
-  "marginBuffer": 1968.16,
-  "regTInitialReq": 708.89,
-  "regTExcess": 1613.72,
-  "buyingPower": 16137.19,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2400.8,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2400.8,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2400.8,
+  "buyingPower": 24008.0,
   "marginEligible": true,
-  "closeoutMovePct": 27.76,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -677.39,
-  "totalPLPct": -22.58,
-  "twrPct": -22.58,
-  "asOf": "2026-12-23T15:45:43-05:00",
-  "benchmarkPrice": 733.4,
-  "benchmarkValue": 3034.97,
-  "benchmarkTwrPct": 1.17
+  "totalPL": -599.2,
+  "totalPLPct": -19.97,
+  "twrPct": -19.97,
+  "asOf": "2026-12-23T15:55:48-05:00",
+  "benchmarkPrice": 734.14,
+  "benchmarkValue": 3038.03,
+  "benchmarkTwrPct": 1.27
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -536,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 675.77,
-   "at": "2026-12-23T15:45:00-05:00",
-   "ddPct": -11.04,
+   "price": 676.93,
+   "at": "2026-12-23T15:55:00-05:00",
+   "ddPct": -10.89,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -582,7 +236,7 @@
     "2026-12-23"
    ]
   },
-  "lastRunAt": "2026-12-23T15:45:43-05:00",
+  "lastRunAt": "2026-12-23T15:55:48-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-23",
@@ -10095,6 +9749,246 @@
    "runId": "2026-12-23",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261223-07",
+   "ts": "2026-12-23T15:55:48-05:00",
+   "date": "2026-12-23",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "MP",
+   "name": "MP",
+   "kind": "Hisse",
+   "shares": 27.5684,
+   "quotePrice": 40.6302,
+   "quoteAt": "2026-12-23T15:50:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 40.6505,
+   "value": 1120.67,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:50 ET)",
+    "url": "https://finance.yahoo.com/quote/MP/"
+   },
+   "reason": "Kâr hedefi: MP girişten %5 düştü (42,77 $ → 40,63 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MP",
+     "url": "https://finance.yahoo.com/quote/MP/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-23",
+   "by": "bot",
+   "realizedPL": 58.04,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261223-08",
+   "ts": "2026-12-23T15:55:48-05:00",
+   "date": "2026-12-23",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "BIO",
+   "name": "BIO",
+   "kind": "Hisse",
+   "shares": 3.2928,
+   "quotePrice": 349.45,
+   "quoteAt": "2026-12-23T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 349.2753,
+   "value": 1150.09,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/BIO/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: BIO",
+     "url": "https://finance.yahoo.com/quote/BIO/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-23",
+   "by": "bot",
+   "realizedPL": -29.35,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261223-09",
+   "ts": "2026-12-23T15:55:48-05:00",
+   "date": "2026-12-23",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "ENTG",
+   "name": "ENTG",
+   "kind": "Hisse",
+   "shares": 8.2336,
+   "quotePrice": 146.465,
+   "quoteAt": "2026-12-23T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 146.3918,
+   "value": 1205.33,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ENTG/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ENTG",
+     "url": "https://finance.yahoo.com/quote/ENTG/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-23",
+   "by": "bot",
+   "realizedPL": 25.88,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261223-10",
+   "ts": "2026-12-23T15:55:48-05:00",
+   "date": "2026-12-23",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "PBF",
+   "name": "PBF",
+   "kind": "Hisse",
+   "shares": 19.114,
+   "quotePrice": 61.62,
+   "quoteAt": "2026-12-23T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 61.5892,
+   "value": 1177.22,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/PBF/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: PBF",
+     "url": "https://finance.yahoo.com/quote/PBF/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-23",
+   "by": "bot",
+   "realizedPL": -2.24,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261223-11",
+   "ts": "2026-12-23T15:55:48-05:00",
+   "date": "2026-12-23",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "NTES",
+   "name": "NTES",
+   "kind": "Hisse",
+   "shares": 10.6385,
+   "quotePrice": 110.85,
+   "quoteAt": "2026-12-23T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 110.9054,
+   "value": 1179.87,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/NTES/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NTES",
+     "url": "https://finance.yahoo.com/quote/NTES/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-23",
+   "by": "bot",
+   "realizedPL": -1.16,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261223-12",
+   "ts": "2026-12-23T15:55:48-05:00",
+   "date": "2026-12-23",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "MRP",
+   "name": "MRP",
+   "kind": "Hisse",
+   "shares": 50.0915,
+   "quotePrice": 23.645,
+   "quoteAt": "2026-12-23T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 23.6568,
+   "value": 1185.0,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/MRP/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: MRP",
+     "url": "https://finance.yahoo.com/quote/MRP/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-23",
+   "by": "bot",
+   "realizedPL": -6.29,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -10370,61 +10264,18 @@
   },
   {
    "date": "2026-12-23",
-   "at": "2026-12-23T15:45:43-05:00",
-   "totalValue": 2322.61,
-   "cash": 2355.92,
-   "positionsValue": -33.31,
-   "plPct": -22.58,
-   "twrPct": -22.58,
+   "at": "2026-12-23T15:55:48-05:00",
+   "totalValue": 2400.8,
+   "cash": 2400.8,
+   "positionsValue": 0.0,
+   "plPct": -19.97,
+   "twrPct": -19.97,
    "netDeposits": 3000.0,
-   "leverage": 3.052,
-   "benchmarkPrice": 733.4,
-   "benchmarkValue": 3034.97,
-   "qqqPrice": 675.77,
-   "holdings": [
-    {
-     "ticker": "BIO",
-     "side": "long",
-     "value": 1153.04,
-     "u": -26.01,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "ENTG",
-     "side": "long",
-     "value": 1201.45,
-     "u": 22.39,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "PBF",
-     "side": "long",
-     "value": 1173.31,
-     "u": -5.75,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "MP",
-     "side": "short",
-     "value": -1203.91,
-     "u": -24.85,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "NTES",
-     "side": "short",
-     "value": -1175.29,
-     "u": 3.77,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "MRP",
-     "side": "short",
-     "value": -1181.91,
-     "u": -2.85,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 734.14,
+   "benchmarkValue": 3038.03,
+   "qqqPrice": 676.935,
+   "holdings": []
   }
  ],
  "checks": {
@@ -33649,6 +33500,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,05x, SPY +%0,26; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-23T15:50:46-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 733.74,
+    "spyChangePct": 0.31,
+    "qqqChangePct": -0.3,
+    "totalValue": 2318.27,
+    "benchmarkValue": 3036.37,
+    "leverage": 3.06,
+    "marginBuffer": 1963.59,
+    "positions": [
+     {
+      "ticker": "BIO",
+      "side": "long",
+      "price": 349.775,
+      "dayChangePct": -2.5,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 145.715,
+      "dayChangePct": -7.09,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "PBF",
+      "side": "long",
+      "price": 61.55,
+      "dayChangePct": 1.99,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MP",
+      "side": "short",
+      "price": 43.789,
+      "dayChangePct": 22.21,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NTES",
+      "side": "short",
+      "price": 110.355,
+      "dayChangePct": 3.05,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "MRP",
+      "side": "short",
+      "price": 23.645,
+      "dayChangePct": 3.84,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,06x, SPY +%0,31; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-23T15:55:48-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 734.14,
+    "spyChangePct": 0.36,
+    "qqqChangePct": -0.16,
+    "totalValue": 2400.8,
+    "benchmarkValue": 3038.03,
+    "leverage": 0.0,
+    "marginBuffer": 2400.8,
+    "positions": [],
+    "actions": [
+     "MP short kapatıldı (1.120,67 $)",
+     "BIO long kapatıldı (1.150,09 $)",
+     "ENTG long kapatıldı (1.205,33 $)",
+     "PBF long kapatıldı (1.177,22 $)",
+     "NTES short kapatıldı (1.179,87 $)",
+     "MRP short kapatıldı (1.185,00 $)"
+    ]
    }
   ]
  },
@@ -42476,7 +42412,7 @@
    "date": "2026-12-23",
    "at": "2026-12-23T09:35:36-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 44,88 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -42486,7 +42422,8 @@
     "LONG PBF 1.179,07 $, hedef 64,77 $ (Açılış boşluk −%2,08, son 20 gün +%1,1, 200 günlük ortalamanın üstünde).",
     "SHORT MP 1.179,07 $, hedef 40,63 $ (Açılış boşluk +%5,32, son 20 gün +%20,3, 200 günlük ortalamanın altında).",
     "SHORT NTES 1.179,07 $, hedef 105,29 $ (Açılış boşluk +%3,04, son 20 gün +%8,7, 200 günlük ortalamanın altında).",
-    "SHORT MRP 1.179,07 $, hedef 22,36 $ (Açılış boşluk +%2,54, son 20 gün −%6,6, 200 günlük ortalamanın altında)."
+    "SHORT MRP 1.179,07 $, hedef 22,36 $ (Açılış boşluk +%2,54, son 20 gün −%6,6, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu 44,88 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -42987,8 +42924,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 82.77,
-   "shortTermRealized": -601.52,
+   "commissions": 84.99,
+   "shortTermRealized": -556.64,
    "washDisallowed": 161.2
   }
  },
@@ -43257,27 +43194,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 54,
-   "wins": 26,
-   "pl": -503.72,
+   "closed": 57,
+   "wins": 27,
+   "pl": -509.43,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-22"
+   "last": "2026-12-23"
   },
   "dayShort": {
-   "closed": 54,
-   "wins": 29,
-   "pl": -97.8,
+   "closed": 57,
+   "wins": 30,
+   "pl": -47.21,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-22"
+   "last": "2026-12-23"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-23T15:45:43-05:00",
+  "asOf": "2026-12-23T15:55:48-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -43379,20 +43316,20 @@
   "daysElapsed": 19,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -22.58,
-  "spyReturnPct": 1.17,
-  "excessPct": -23.75,
+  "returnPct": -19.97,
+  "spyReturnPct": 1.27,
+  "excessPct": -21.24,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -26.29,
+  "drawdownNowPct": -23.81,
   "trades": {
-   "closed": 108,
-   "wins": 55,
-   "winRatePct": 50.9,
-   "avgWin": 34.17,
-   "avgLoss": -46.81,
-   "profitFactor": 0.76,
-   "realizedPL": -601.52
+   "closed": 114,
+   "wins": 57,
+   "winRatePct": 50.0,
+   "avgWin": 34.44,
+   "avgLoss": -44.21,
+   "profitFactor": 0.78,
+   "realizedPL": -556.64
   },
   "monthly": [
    {
@@ -43403,9 +43340,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -22.66,
-    "spyPct": 0.18,
-    "excessPct": -22.84
+    "returnPct": -20.05,
+    "spyPct": 0.29,
+    "excessPct": -20.34
    }
   ],
   "uptime": {
@@ -43423,7 +43360,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -23.75,
+    "value": -21.24,
     "unit": "pct"
    },
    {
