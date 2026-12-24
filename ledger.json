@@ -172,7 +172,7 @@
   "totalPL": -752.95,
   "totalPLPct": -25.1,
   "twrPct": -25.1,
-  "asOf": "2026-12-24T15:09:16-05:00",
+  "asOf": "2026-12-24T15:14:20-05:00",
   "benchmarkPrice": 739.3,
   "benchmarkValue": 3059.38,
   "benchmarkTwrPct": 1.98
@@ -237,7 +237,7 @@
     "2026-12-24"
    ]
   },
-  "lastRunAt": "2026-12-24T15:09:16-05:00",
+  "lastRunAt": "2026-12-24T15:14:20-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-24",
@@ -10768,7 +10768,7 @@
   },
   {
    "date": "2026-12-24",
-   "at": "2026-12-24T15:09:16-05:00",
+   "at": "2026-12-24T15:14:20-05:00",
    "totalValue": 2247.05,
    "cash": 2247.05,
    "positionsValue": 0.0,
@@ -32479,6 +32479,21 @@
     "positions": [],
     "actions": [],
     "note": "Normal: SPY +%0,66; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-24T15:14:20-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 739.3,
+    "spyChangePct": 0.66,
+    "qqqChangePct": 0.52,
+    "totalValue": 2247.05,
+    "benchmarkValue": 3059.38,
+    "leverage": 0.0,
+    "marginBuffer": 2247.05,
+    "positions": [],
+    "actions": [],
+    "note": "Normal: SPY +%0,66; işlem gerekmedi."
    }
   ]
  },
@@ -42592,7 +42607,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-24T15:09:16-05:00",
+  "asOf": "2026-12-24T15:14:20-05:00",
   "strategy": "v8",
   "history": [
    {
