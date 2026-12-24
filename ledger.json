@@ -139,391 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2398.56,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "TEL",
-    "name": "TE Connectivity plc",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 5.5082,
-    "avgCost": 217.9289,
-    "costBasis": 1200.4,
-    "lastPrice": 219.46,
-    "lastPriceAt": "2026-12-24T12:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
-     "url": "https://finance.yahoo.com/quote/TEL/"
-    },
-    "marketValue": 1208.83,
-    "exposure": 1208.83,
-    "unrealized": 8.43,
-    "unrealizedPct": 0.7,
-    "openedAt": "2026-12-24",
-    "openedTs": "2026-12-24T09:30:00-05:00",
-    "lastAddDate": "2026-12-24",
-    "stopPrice": null,
-    "extremeSinceEntry": 217.82000732421875,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): TEL (TE Connectivity plc). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,22, son 20 gün +%4,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.200,40 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 12:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 228.8253,
-    "exitDate": "2026-12-24",
-    "rank": 1,
-    "pick": {
-     "t": "TEL",
-     "n": "TE Connectivity plc",
-     "ex": "N",
-     "cap": 62.06,
-     "dv": 446.9,
-     "prevClose": 218.12,
-     "ref": 213.28,
-     "gap": -0.02219,
-     "mom": 0.04509,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02219,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,22, son 20 gün +%4,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.44,
-    "lastBarTs": "2026-12-24T12:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "DINO",
-    "name": "HF Sinclair Corporation",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 13.499,
-    "avgCost": 88.925,
-    "costBasis": 1200.4,
-    "lastPrice": 88.315,
-    "lastPriceAt": "2026-12-24T12:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
-     "url": "https://finance.yahoo.com/quote/DINO/"
-    },
-    "marketValue": 1192.16,
-    "exposure": 1192.16,
-    "unrealized": -8.24,
-    "unrealizedPct": -0.69,
-    "openedAt": "2026-12-24",
-    "openedTs": "2026-12-24T09:35:00-05:00",
-    "lastAddDate": "2026-12-24",
-    "stopPrice": null,
-    "extremeSinceEntry": 88.88059997558594,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): DINO (HF Sinclair Corporation). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%1,48, son 20 gün +%2,1, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.200,40 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 12:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 93.3713,
-    "exitDate": "2026-12-24",
-    "rank": 2,
-    "pick": {
-     "t": "DINO",
-     "n": "HF Sinclair Corporation",
-     "ex": "N",
-     "cap": 14.97,
-     "dv": 229.4,
-     "prevClose": 88.16,
-     "ref": 86.8551,
-     "gap": -0.0148,
-     "mom": 0.02132,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.0148,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%1,48, son 20 gün +%2,1, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.61,
-    "lastBarTs": "2026-12-24T12:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "ENTG",
-    "name": "Entegris, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 8.2534,
-    "avgCost": 145.4427,
-    "costBasis": 1200.4,
-    "lastPrice": 144.8782,
-    "lastPriceAt": "2026-12-24T12:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
-     "url": "https://finance.yahoo.com/quote/ENTG/"
-    },
-    "marketValue": 1195.74,
-    "exposure": 1195.74,
-    "unrealized": -4.66,
-    "unrealizedPct": -0.39,
-    "openedAt": "2026-12-24",
-    "openedTs": "2026-12-24T09:35:00-05:00",
-    "lastAddDate": "2026-12-24",
-    "stopPrice": null,
-    "extremeSinceEntry": 145.3699951171875,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): ENTG (Entegris, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%1,34, son 20 gün +%14,6, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.200,40 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 12:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 152.7148,
-    "exitDate": "2026-12-24",
-    "rank": 3,
-    "pick": {
-     "t": "ENTG",
-     "n": "Entegris, Inc.",
-     "ex": "Q",
-     "cap": 22.04,
-     "dv": 477.4,
-     "prevClose": 146.46,
-     "ref": 144.5,
-     "gap": -0.01338,
-     "mom": 0.14583,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.01338,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%1,34, son 20 gün +%14,6, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.79,
-    "lastBarTs": "2026-12-24T12:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "AGLT",
-    "name": "Agility Robotics, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 73.7034,
-    "avgCost": 16.2869,
-    "costBasis": 1200.4,
-    "lastPrice": 17.6,
-    "lastPriceAt": "2026-12-24T12:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
-     "url": "https://finance.yahoo.com/quote/AGLT/"
-    },
-    "marketValue": -1297.18,
-    "exposure": 1297.18,
-    "unrealized": -96.78,
-    "unrealizedPct": -8.06,
-    "openedAt": "2026-12-24",
-    "openedTs": "2026-12-24T09:35:00-05:00",
-    "lastAddDate": "2026-12-24",
-    "stopPrice": null,
-    "extremeSinceEntry": 16.295000076293945,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): AGLT (Agility Robotics, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%5,19, son 20 gün +%170,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.200,40 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 12:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 15.4726,
-    "exitDate": "2026-12-24",
-    "rank": 1,
-    "pick": {
-     "t": "AGLT",
-     "n": "Agility Robotics, Inc.",
-     "ex": "Q",
-     "cap": 3.83,
-     "dv": 50.2,
-     "prevClose": 14.555,
-     "ref": 15.31,
-     "gap": 0.05187,
-     "mom": 1.70037,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.05187,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%5,19, son 20 gün +%170,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 64.86,
-    "lastBarTs": "2026-12-24T12:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "HOOD",
-    "name": "Robinhood Markets, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 15.7404,
-    "avgCost": 76.2619,
-    "costBasis": 1200.39,
-    "lastPrice": 76.305,
-    "lastPriceAt": "2026-12-24T12:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
-     "url": "https://finance.yahoo.com/quote/HOOD/"
-    },
-    "marketValue": -1201.07,
-    "exposure": 1201.07,
-    "unrealized": -0.68,
-    "unrealizedPct": -0.06,
-    "openedAt": "2026-12-24",
-    "openedTs": "2026-12-24T09:35:00-05:00",
-    "lastAddDate": "2026-12-24",
-    "stopPrice": null,
-    "extremeSinceEntry": 76.30000305175781,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): HOOD (Robinhood Markets, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,50, son 20 gün +%15,4, 200 günlük ortalamanın altında; haber: Beklenti düşürüldü / kötü bilanço. Büyüklük hesabın 0,50 katı (1.200,40 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 12:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 72.4488,
-    "exitDate": "2026-12-24",
-    "rank": 2,
-    "pick": {
-     "t": "HOOD",
-     "n": "Robinhood Markets, Inc.",
-     "ex": "Q",
-     "cap": 59.75,
-     "dv": 1351.3,
-     "prevClose": 75.75,
-     "ref": 79.16,
-     "gap": 0.04502,
-     "mom": 0.15385,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.04502,
-     "headline": {
-      "title": "Robinhood Has Disappointed for Three Months. Mizuho Still Sees 45% Upside",
-      "url": "https://www.tikr.com/blog/robinhood-has-disappointed-for-three-months-mizuho-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261224-23jfrrjx",
-      "publisher": "TIKR",
-      "at": "2026-12-24T12:59:48+00:00"
-     },
-     "cat": "Beklenti düşürüldü / kötü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk +%4,50, son 20 gün +%15,4, 200 günlük ortalamanın altında; haber: Beklenti düşürüldü / kötü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.05,
-    "lastBarTs": "2026-12-24T12:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "GLNG",
-    "name": "Golar LNG Limited",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 26.2973,
-    "avgCost": 45.6472,
-    "costBasis": 1200.4,
-    "lastPrice": 46.17,
-    "lastPriceAt": "2026-12-24T12:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
-     "url": "https://finance.yahoo.com/quote/GLNG/"
-    },
-    "marketValue": -1214.15,
-    "exposure": 1214.15,
-    "unrealized": -13.75,
-    "unrealizedPct": -1.15,
-    "openedAt": "2026-12-24",
-    "openedTs": "2026-12-24T09:35:00-05:00",
-    "lastAddDate": "2026-12-24",
-    "stopPrice": null,
-    "extremeSinceEntry": 45.66999816894531,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): GLNG (Golar LNG Limited). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,11, son 20 gün +%11,2, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.200,40 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 12:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 43.3648,
-    "exitDate": "2026-12-24",
-    "rank": 3,
-    "pick": {
-     "t": "GLNG",
-     "n": "Golar LNG Limited",
-     "ex": "Q",
-     "cap": 4.57,
-     "dv": 65.6,
-     "prevClose": 44.055,
-     "ref": 45.865,
-     "gap": 0.04109,
-     "mom": 0.11194,
-     "a200": false,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.04109,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%4,11, son 20 gün +%11,2, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 60.71,
-    "lastBarTs": "2026-12-24T12:45:00-05:00"
-   }
-  ],
-  "realizedPL": -556.64,
+  "cash": 2247.05,
+  "positions": [],
+  "realizedPL": -708.15,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 152.2884,
-   "commission": 82.12,
-   "fees": 5.1,
+   "slippage": 155.9441,
+   "commission": 84.22,
+   "fees": 5.22,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3596.73,
-  "shortValue": 3712.4,
-  "positionsValue": -115.67,
-  "totalValue": 2282.89,
-  "grossExposure": 7309.13,
-  "netExposure": -115.67,
-  "leverage": 3.202,
-  "maintenanceReq": 365.46,
-  "marginBuffer": 1917.43,
-  "regTInitialReq": 730.91,
-  "regTExcess": 1551.98,
-  "buyingPower": 15519.77,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2247.05,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2247.05,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2247.05,
+  "buyingPower": 22470.5,
   "marginEligible": true,
-  "closeoutMovePct": 26.23,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -717.11,
-  "totalPLPct": -23.9,
-  "twrPct": -23.9,
-  "asOf": "2026-12-24T12:48:23-05:00",
-  "benchmarkPrice": 739.18,
-  "benchmarkValue": 3058.89,
-  "benchmarkTwrPct": 1.96
+  "totalPL": -752.95,
+  "totalPLPct": -25.1,
+  "twrPct": -25.1,
+  "asOf": "2026-12-24T12:58:26-05:00",
+  "benchmarkPrice": 739.41,
+  "benchmarkValue": 3059.84,
+  "benchmarkTwrPct": 1.99
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -538,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 680.62,
-   "at": "2026-12-24T12:45:00-05:00",
-   "ddPct": -10.4,
+   "price": 680.36,
+   "at": "2026-12-24T12:55:00-05:00",
+   "ddPct": -10.44,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -585,7 +237,7 @@
     "2026-12-24"
    ]
   },
-  "lastRunAt": "2026-12-24T12:48:23-05:00",
+  "lastRunAt": "2026-12-24T12:58:26-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-24",
@@ -10586,6 +10238,246 @@
    "runId": "2026-12-24",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261224-07",
+   "ts": "2026-12-24T12:58:26-05:00",
+   "date": "2026-12-24",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "TEL",
+   "name": "TEL",
+   "kind": "Hisse",
+   "shares": 5.5082,
+   "quotePrice": 219.435,
+   "quoteAt": "2026-12-24T12:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 219.3253,
+   "value": 1208.09,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (12:55 ET)",
+    "url": "https://finance.yahoo.com/quote/TEL/"
+   },
+   "reason": "Gün sonu (12:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: TEL",
+     "url": "https://finance.yahoo.com/quote/TEL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-24",
+   "by": "bot",
+   "realizedPL": 7.3,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261224-08",
+   "ts": "2026-12-24T12:58:26-05:00",
+   "date": "2026-12-24",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "DINO",
+   "name": "DINO",
+   "kind": "Hisse",
+   "shares": 13.499,
+   "quotePrice": 88.17,
+   "quoteAt": "2026-12-24T12:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 88.1259,
+   "value": 1189.61,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (12:55 ET)",
+    "url": "https://finance.yahoo.com/quote/DINO/"
+   },
+   "reason": "Gün sonu (12:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: DINO",
+     "url": "https://finance.yahoo.com/quote/DINO/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-24",
+   "by": "bot",
+   "realizedPL": -11.18,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261224-09",
+   "ts": "2026-12-24T12:58:26-05:00",
+   "date": "2026-12-24",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "ENTG",
+   "name": "ENTG",
+   "kind": "Hisse",
+   "shares": 8.2534,
+   "quotePrice": 143.71,
+   "quoteAt": "2026-12-24T12:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 143.6382,
+   "value": 1185.5,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (12:55 ET)",
+    "url": "https://finance.yahoo.com/quote/ENTG/"
+   },
+   "reason": "Gün sonu (12:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: ENTG",
+     "url": "https://finance.yahoo.com/quote/ENTG/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-24",
+   "by": "bot",
+   "realizedPL": -15.28,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261224-10",
+   "ts": "2026-12-24T12:58:26-05:00",
+   "date": "2026-12-24",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "AGLT",
+   "name": "AGLT",
+   "kind": "Hisse",
+   "shares": 73.7034,
+   "quotePrice": 17.835,
+   "quoteAt": "2026-12-24T12:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 17.8439,
+   "value": 1315.16,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (12:55 ET)",
+    "url": "https://finance.yahoo.com/quote/AGLT/"
+   },
+   "reason": "Gün sonu (12:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: AGLT",
+     "url": "https://finance.yahoo.com/quote/AGLT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-24",
+   "by": "bot",
+   "realizedPL": -115.11,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261224-11",
+   "ts": "2026-12-24T12:58:26-05:00",
+   "date": "2026-12-24",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "HOOD",
+   "name": "Robinhood",
+   "kind": "Hisse",
+   "shares": 15.7404,
+   "quotePrice": 76.58,
+   "quoteAt": "2026-12-24T12:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 76.6183,
+   "value": 1206.0,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (12:55 ET)",
+    "url": "https://finance.yahoo.com/quote/HOOD/"
+   },
+   "reason": "Gün sonu (12:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: HOOD",
+     "url": "https://finance.yahoo.com/quote/HOOD/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-24",
+   "by": "bot",
+   "realizedPL": -5.96,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261224-12",
+   "ts": "2026-12-24T12:58:26-05:00",
+   "date": "2026-12-24",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "GLNG",
+   "name": "GLNG",
+   "kind": "Hisse",
+   "shares": 26.2973,
+   "quotePrice": 46.04,
+   "quoteAt": "2026-12-24T12:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 46.063,
+   "value": 1211.33,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (12:55 ET)",
+    "url": "https://finance.yahoo.com/quote/GLNG/"
+   },
+   "reason": "Gün sonu (12:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: GLNG",
+     "url": "https://finance.yahoo.com/quote/GLNG/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-24",
+   "by": "bot",
+   "realizedPL": -11.28,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -10876,61 +10768,18 @@
   },
   {
    "date": "2026-12-24",
-   "at": "2026-12-24T12:48:23-05:00",
-   "totalValue": 2282.89,
-   "cash": 2398.56,
-   "positionsValue": -115.67,
-   "plPct": -23.9,
-   "twrPct": -23.9,
+   "at": "2026-12-24T12:58:26-05:00",
+   "totalValue": 2247.05,
+   "cash": 2247.05,
+   "positionsValue": 0.0,
+   "plPct": -25.1,
+   "twrPct": -25.1,
    "netDeposits": 3000.0,
-   "leverage": 3.202,
-   "benchmarkPrice": 739.18,
-   "benchmarkValue": 3058.89,
-   "qqqPrice": 680.62,
-   "holdings": [
-    {
-     "ticker": "TEL",
-     "side": "long",
-     "value": 1208.83,
-     "u": 8.43,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "DINO",
-     "side": "long",
-     "value": 1192.16,
-     "u": -8.24,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "ENTG",
-     "side": "long",
-     "value": 1195.74,
-     "u": -4.66,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "AGLT",
-     "side": "short",
-     "value": -1297.18,
-     "u": -96.78,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "HOOD",
-     "side": "short",
-     "value": -1201.07,
-     "u": -0.68,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "GLNG",
-     "side": "short",
-     "value": -1214.15,
-     "u": -13.75,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 739.41,
+   "benchmarkValue": 3059.84,
+   "qqqPrice": 680.36,
+   "holdings": []
   }
  ],
  "checks": {
@@ -32155,6 +32004,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,20x, SPY +%0,65; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-24T12:53:25-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 739.37,
+    "spyChangePct": 0.67,
+    "qqqChangePct": 0.53,
+    "totalValue": 2255.41,
+    "benchmarkValue": 3059.67,
+    "leverage": 3.245,
+    "marginBuffer": 1889.52,
+    "positions": [
+     {
+      "ticker": "TEL",
+      "side": "long",
+      "price": 219.43,
+      "dayChangePct": 0.6,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "DINO",
+      "side": "long",
+      "price": 88.17,
+      "dayChangePct": 0.0,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "ENTG",
+      "side": "long",
+      "price": 144.0,
+      "dayChangePct": -1.52,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "AGLT",
+      "side": "short",
+      "price": 17.765,
+      "dayChangePct": 22.18,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HOOD",
+      "side": "short",
+      "price": 76.65,
+      "dayChangePct": 1.17,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GLNG",
+      "side": "short",
+      "price": 46.19,
+      "dayChangePct": 4.86,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,25x, SPY +%0,67; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-24T12:58:26-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 739.41,
+    "spyChangePct": 0.68,
+    "qqqChangePct": 0.46,
+    "totalValue": 2247.05,
+    "benchmarkValue": 3059.84,
+    "leverage": 0.0,
+    "marginBuffer": 2247.05,
+    "positions": [],
+    "actions": [
+     "TEL long kapatıldı (1.208,09 $)",
+     "DINO long kapatıldı (1.189,61 $)",
+     "ENTG long kapatıldı (1.185,50 $)",
+     "AGLT short kapatıldı (1.315,16 $)",
+     "HOOD short kapatıldı (1.206,00 $)",
+     "GLNG short kapatıldı (1.211,33 $)"
+    ]
    }
   ]
  },
@@ -41441,7 +41375,7 @@
    "date": "2026-12-24",
    "at": "2026-12-24T09:35:53-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −151,51 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -41451,7 +41385,8 @@
     "LONG ENTG 1.200,40 $, hedef 152,71 $ (Açılış boşluk −%1,34, son 20 gün +%14,6, 200 günlük ortalamanın üstünde).",
     "SHORT AGLT 1.200,40 $, hedef 15,47 $ (Açılış boşluk +%5,19, son 20 gün +%170,0, 200 günlük ortalamanın üstünde).",
     "SHORT HOOD 1.200,40 $, hedef 72,45 $ (Açılış boşluk +%4,50, son 20 gün +%15,4, 200 günlük ortalamanın altında; haber: Beklenti düşürüldü / kötü bilanço).",
-    "SHORT GLNG 1.200,40 $, hedef 43,36 $ (Açılış boşluk +%4,11, son 20 gün +%11,2, 200 günlük ortalamanın altında)."
+    "SHORT GLNG 1.200,40 $, hedef 43,36 $ (Açılış boşluk +%4,11, son 20 gün +%11,2, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −151,51 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -41977,8 +41912,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 87.22,
-   "shortTermRealized": -556.64,
+   "commissions": 89.44,
+   "shortTermRealized": -708.15,
    "washDisallowed": 161.2
   }
  },
@@ -42247,27 +42182,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 57,
-   "wins": 27,
-   "pl": -509.43,
+   "closed": 60,
+   "wins": 28,
+   "pl": -528.59,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "dayShort": {
-   "closed": 57,
+   "closed": 60,
    "wins": 30,
-   "pl": -47.21,
+   "pl": -179.56,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-24T12:48:23-05:00",
+  "asOf": "2026-12-24T12:58:26-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -42369,20 +42304,20 @@
   "daysElapsed": 20,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -23.9,
-  "spyReturnPct": 1.96,
-  "excessPct": -25.87,
+  "returnPct": -25.1,
+  "spyReturnPct": 1.99,
+  "excessPct": -27.09,
   "maxDrawdownPct": -29.48,
   "maxDrawdownAt": "2026-12-17T11:32:47-05:00",
-  "drawdownNowPct": -27.55,
+  "drawdownNowPct": -28.69,
   "trades": {
-   "closed": 114,
-   "wins": 57,
-   "winRatePct": 50.0,
-   "avgWin": 34.44,
-   "avgLoss": -44.21,
-   "profitFactor": 0.78,
-   "realizedPL": -556.64
+   "closed": 120,
+   "wins": 58,
+   "winRatePct": 48.3,
+   "avgWin": 33.98,
+   "avgLoss": -43.21,
+   "profitFactor": 0.74,
+   "realizedPL": -708.15
   },
   "monthly": [
    {
@@ -42393,9 +42328,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -23.98,
-    "spyPct": 0.97,
-    "excessPct": -24.95
+    "returnPct": -25.17,
+    "spyPct": 1.01,
+    "excessPct": -26.18
    }
   ],
   "uptime": {
@@ -42413,7 +42348,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -25.87,
+    "value": -27.09,
     "unit": "pct"
    },
    {
