@@ -139,392 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2244.79,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "SLS",
-    "name": "SELLAS Life Sciences Group, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 113.5343,
-    "avgCost": 9.8959,
-    "costBasis": 1123.52,
-    "lastPrice": 9.66,
-    "lastPriceAt": "2026-12-28T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SLS/"
-    },
-    "marketValue": 1096.74,
-    "exposure": 1096.74,
-    "unrealized": -26.78,
-    "unrealizedPct": -2.38,
-    "openedAt": "2026-12-28",
-    "openedTs": "2026-12-28T09:35:00-05:00",
-    "lastAddDate": "2026-12-28",
-    "stopPrice": null,
-    "extremeSinceEntry": 9.890999794006348,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): SLS (SELLAS Life Sciences Group, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%6,45, son 20 gün −%19,3, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.123,53 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "taxBasisAdj": 24.92,
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 10.3907,
-    "exitDate": "2026-12-28",
-    "rank": 1,
-    "pick": {
-     "t": "SLS",
-     "n": "SELLAS Life Sciences Group, Inc.",
-     "ex": "Q",
-     "cap": 2.23,
-     "dv": 137.2,
-     "prevClose": 10.305,
-     "ref": 9.64,
-     "gap": -0.06453,
-     "mom": -0.19303,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.06453,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%6,45, son 20 gün −%19,3, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 54.84,
-    "lastBarTs": "2026-12-28T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "RCL",
-    "name": "Royal Caribbean Cruises Ltd.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 3.7415,
-    "avgCost": 300.2801,
-    "costBasis": 1123.5,
-    "lastPrice": 302.43,
-    "lastPriceAt": "2026-12-28T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/RCL/"
-    },
-    "marketValue": 1131.54,
-    "exposure": 1131.54,
-    "unrealized": 8.04,
-    "unrealizedPct": 0.72,
-    "openedAt": "2026-12-28",
-    "openedTs": "2026-12-28T09:35:00-05:00",
-    "lastAddDate": "2026-12-28",
-    "stopPrice": null,
-    "extremeSinceEntry": 300.1300048828125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): RCL (Royal Caribbean Cruises Ltd.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,95, son 20 gün −%1,3, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.123,53 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 315.2941,
-    "exitDate": "2026-12-28",
-    "rank": 2,
-    "pick": {
-     "t": "RCL",
-     "n": "Royal Caribbean Cruises Ltd.",
-     "ex": "N",
-     "cap": 82.77,
-     "dv": 624.4,
-     "prevClose": 309.99,
-     "ref": 297.75,
-     "gap": -0.03949,
-     "mom": -0.01312,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.03949,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,95, son 20 gün −%1,3, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 56.58,
-    "lastBarTs": "2026-12-28T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CCL",
-    "name": "Carnival Corporation Ltd.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 37.457,
-    "avgCost": 29.995,
-    "costBasis": 1123.52,
-    "lastPrice": 29.825,
-    "lastPriceAt": "2026-12-28T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CCL/"
-    },
-    "marketValue": 1117.16,
-    "exposure": 1117.16,
-    "unrealized": -6.36,
-    "unrealizedPct": -0.57,
-    "openedAt": "2026-12-28",
-    "openedTs": "2026-12-28T09:35:00-05:00",
-    "lastAddDate": "2026-12-28",
-    "stopPrice": null,
-    "extremeSinceEntry": 29.979999542236328,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): CCL (Carnival Corporation Ltd.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,34, son 20 gün +%9,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço. Büyüklük hesabın 0,50 katı (1.123,53 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 31.4948,
-    "exitDate": "2026-12-28",
-    "rank": 3,
-    "pick": {
-     "t": "CCL",
-     "n": "Carnival Corporation Ltd.",
-     "ex": "N",
-     "cap": 40.73,
-     "dv": 587.6,
-     "prevClose": 30.5622,
-     "ref": 29.54,
-     "gap": -0.03345,
-     "mom": 0.09151,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03345,
-     "headline": {
-      "title": "FSLR, CLF, AGX, CCL, SPHR Stocks Among Goldman Sachs’ Top Picks For 2027",
-      "url": "https://stocktwits.com/news-articles/markets/equity/fslr-clf-agx-ccl-sphr-stocks-among-goldman-sachs-top-picks-for-2027/cNdM9yvRa9c",
-      "publisher": "Stocktwits",
-      "at": "2026-12-28T05:32:05+00:00"
-     },
-     "cat": "Beklenti yükseltildi / güçlü bilanço",
-     "kind": "hard",
-     "why": "Açılış boşluk −%3,34, son 20 gün +%9,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 55.86,
-    "lastBarTs": "2026-12-28T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "KKR",
-    "name": "KKR & Co. Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 11.9972,
-    "avgCost": 93.6482,
-    "costBasis": 1123.52,
-    "lastPrice": 93.805,
-    "lastPriceAt": "2026-12-28T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/KKR/"
-    },
-    "marketValue": -1125.4,
-    "exposure": 1125.4,
-    "unrealized": -1.88,
-    "unrealizedPct": -0.17,
-    "openedAt": "2026-12-28",
-    "openedTs": "2026-12-28T09:35:00-05:00",
-    "lastAddDate": "2026-12-28",
-    "stopPrice": null,
-    "extremeSinceEntry": 93.69499969482422,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): KKR (KKR & Co. Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%4,84, son 20 gün −%5,4, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.123,53 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 88.9658,
-    "exitDate": "2026-12-28",
-    "rank": 1,
-    "pick": {
-     "t": "KKR",
-     "n": "KKR & Co. Inc.",
-     "ex": "N",
-     "cap": 84.02,
-     "dv": 478.7,
-     "prevClose": 89.06,
-     "ref": 93.37,
-     "gap": 0.04839,
-     "mom": -0.05356,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.04839,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%4,84, son 20 gün −%5,4, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 56.27,
-    "lastBarTs": "2026-12-28T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "GH",
-    "name": "Guardant Health, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 6.4424,
-    "avgCost": 174.3928,
-    "costBasis": 1123.51,
-    "lastPrice": 173.925,
-    "lastPriceAt": "2026-12-28T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/GH/"
-    },
-    "marketValue": -1120.49,
-    "exposure": 1120.49,
-    "unrealized": 3.02,
-    "unrealizedPct": 0.27,
-    "openedAt": "2026-12-28",
-    "openedTs": "2026-12-28T09:35:00-05:00",
-    "lastAddDate": "2026-12-28",
-    "stopPrice": null,
-    "extremeSinceEntry": 174.47999572753906,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): GH (Guardant Health, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,70, son 20 gün +%9,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.123,53 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 165.6732,
-    "exitDate": "2026-12-28",
-    "rank": 2,
-    "pick": {
-     "t": "GH",
-     "n": "Guardant Health, Inc.",
-     "ex": "Q",
-     "cap": 23.88,
-     "dv": 313.4,
-     "prevClose": 168.5761,
-     "ref": 174.81,
-     "gap": 0.03698,
-     "mom": 0.09922,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03698,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%3,70, son 20 gün +%9,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 56.02,
-    "lastBarTs": "2026-12-28T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "BJ",
-    "name": "BJ's Wholesale Club Holdings, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 11.765,
-    "avgCost": 95.4972,
-    "costBasis": 1123.52,
-    "lastPrice": 94.535,
-    "lastPriceAt": "2026-12-28T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/BJ/"
-    },
-    "marketValue": -1112.2,
-    "exposure": 1112.2,
-    "unrealized": 11.32,
-    "unrealizedPct": 1.01,
-    "openedAt": "2026-12-28",
-    "openedTs": "2026-12-28T09:35:00-05:00",
-    "lastAddDate": "2026-12-28",
-    "stopPrice": null,
-    "extremeSinceEntry": 95.54499816894531,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): BJ (BJ's Wholesale Club Holdings, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,17, son 20 gün −%6,0, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.123,53 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 90.7223,
-    "exitDate": "2026-12-28",
-    "rank": 3,
-    "pick": {
-     "t": "BJ",
-     "n": "BJ's Wholesale Club Holdings, Inc.",
-     "ex": "N",
-     "cap": 12.19,
-     "dv": 188.8,
-     "prevClose": 95.61,
-     "ref": 98.6453,
-     "gap": 0.03175,
-     "mom": -0.05988,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.03175,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%3,17, son 20 gün −%6,0, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 55.61,
-    "lastBarTs": "2026-12-28T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -708.15,
+  "cash": 2229.54,
+  "positions": [],
+  "realizedPL": -723.4,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 159.3094,
-   "commission": 86.37,
-   "fees": 5.34,
+   "slippage": 162.6705,
+   "commission": 88.52,
+   "fees": 5.48,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3345.44,
-  "shortValue": 3358.1,
-  "positionsValue": -12.66,
-  "totalValue": 2232.13,
-  "grossExposure": 6703.53,
-  "netExposure": -12.66,
-  "leverage": 3.003,
-  "maintenanceReq": 335.18,
-  "marginBuffer": 1896.95,
-  "regTInitialReq": 670.35,
-  "regTExcess": 1561.78,
-  "buyingPower": 15617.77,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2229.54,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2229.54,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2229.54,
+  "buyingPower": 22295.4,
   "marginEligible": true,
-  "closeoutMovePct": 28.3,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -767.87,
-  "totalPLPct": -25.6,
-  "twrPct": -25.6,
-  "asOf": "2026-12-28T15:45:50-05:00",
-  "benchmarkPrice": 738.21,
-  "benchmarkValue": 3054.85,
-  "benchmarkTwrPct": 1.83
+  "totalPL": -770.46,
+  "totalPLPct": -25.68,
+  "twrPct": -25.68,
+  "asOf": "2026-12-28T15:55:55-05:00",
+  "benchmarkPrice": 738.58,
+  "benchmarkValue": 3056.4,
+  "benchmarkTwrPct": 1.88
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -539,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 677.51,
-   "at": "2026-12-28T15:45:00-05:00",
-   "ddPct": -10.81,
+   "price": 678.9,
+   "at": "2026-12-28T15:55:00-05:00",
+   "ddPct": -10.63,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -587,7 +238,7 @@
     "2026-12-28"
    ]
   },
-  "lastRunAt": "2026-12-28T15:45:50-05:00",
+  "lastRunAt": "2026-12-28T15:55:55-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-28",
@@ -11036,6 +10687,246 @@
    "runId": "2026-12-28",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261228-07",
+   "ts": "2026-12-28T15:55:55-05:00",
+   "date": "2026-12-28",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SLS",
+   "name": "SLS",
+   "kind": "Hisse",
+   "shares": 113.5343,
+   "quotePrice": 9.74,
+   "quoteAt": "2026-12-28T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 9.7351,
+   "value": 1105.27,
+   "commission": 0.4,
+   "fees": 0.06,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SLS/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SLS",
+     "url": "https://finance.yahoo.com/quote/SLS/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-28",
+   "by": "bot",
+   "realizedPL": -18.72,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261228-08",
+   "ts": "2026-12-28T15:55:55-05:00",
+   "date": "2026-12-28",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "RCL",
+   "name": "RCL",
+   "kind": "Hisse",
+   "shares": 3.7415,
+   "quotePrice": 302.06,
+   "quoteAt": "2026-12-28T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 301.909,
+   "value": 1129.59,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/RCL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: RCL",
+     "url": "https://finance.yahoo.com/quote/RCL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-28",
+   "by": "bot",
+   "realizedPL": 5.7,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261228-09",
+   "ts": "2026-12-28T15:55:55-05:00",
+   "date": "2026-12-28",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "CCL",
+   "name": "CCL",
+   "kind": "Hisse",
+   "shares": 37.457,
+   "quotePrice": 29.84,
+   "quoteAt": "2026-12-28T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 29.8251,
+   "value": 1117.16,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CCL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CCL",
+     "url": "https://finance.yahoo.com/quote/CCL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-28",
+   "by": "bot",
+   "realizedPL": -6.75,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261228-10",
+   "ts": "2026-12-28T15:55:55-05:00",
+   "date": "2026-12-28",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "KKR",
+   "name": "KKR",
+   "kind": "Hisse",
+   "shares": 11.9972,
+   "quotePrice": 93.789,
+   "quoteAt": "2026-12-28T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 93.8359,
+   "value": 1125.77,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/KKR/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: KKR",
+     "url": "https://finance.yahoo.com/quote/KKR/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-28",
+   "by": "bot",
+   "realizedPL": -2.6,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261228-11",
+   "ts": "2026-12-28T15:55:55-05:00",
+   "date": "2026-12-28",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "GH",
+   "name": "GH",
+   "kind": "Hisse",
+   "shares": 6.4424,
+   "quotePrice": 175.08,
+   "quoteAt": "2026-12-28T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 175.1675,
+   "value": 1128.5,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/GH/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: GH",
+     "url": "https://finance.yahoo.com/quote/GH/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-28",
+   "by": "bot",
+   "realizedPL": -5.34,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261228-12",
+   "ts": "2026-12-28T15:55:55-05:00",
+   "date": "2026-12-28",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "BJ",
+   "name": "BJ",
+   "kind": "Hisse",
+   "shares": 11.765,
+   "quotePrice": 94.3609,
+   "quoteAt": "2026-12-28T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 94.4081,
+   "value": 1110.71,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/BJ/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: BJ",
+     "url": "https://finance.yahoo.com/quote/BJ/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-28",
+   "by": "bot",
+   "realizedPL": 12.46,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -11341,61 +11232,18 @@
   },
   {
    "date": "2026-12-28",
-   "at": "2026-12-28T15:45:50-05:00",
-   "totalValue": 2232.13,
-   "cash": 2244.79,
-   "positionsValue": -12.66,
-   "plPct": -25.6,
-   "twrPct": -25.6,
+   "at": "2026-12-28T15:55:55-05:00",
+   "totalValue": 2229.54,
+   "cash": 2229.54,
+   "positionsValue": 0.0,
+   "plPct": -25.68,
+   "twrPct": -25.68,
    "netDeposits": 3000.0,
-   "leverage": 3.003,
-   "benchmarkPrice": 738.21,
-   "benchmarkValue": 3054.85,
-   "qqqPrice": 677.5103,
-   "holdings": [
-    {
-     "ticker": "SLS",
-     "side": "long",
-     "value": 1096.74,
-     "u": -26.78,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "RCL",
-     "side": "long",
-     "value": 1131.54,
-     "u": 8.04,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CCL",
-     "side": "long",
-     "value": 1117.16,
-     "u": -6.36,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "KKR",
-     "side": "short",
-     "value": -1125.4,
-     "u": -1.88,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "GH",
-     "side": "short",
-     "value": -1120.49,
-     "u": 3.02,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "BJ",
-     "side": "short",
-     "value": -1112.2,
-     "u": 11.32,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 738.58,
+   "benchmarkValue": 3056.4,
+   "qqqPrice": 678.9,
+   "holdings": []
   }
  ],
  "checks": {
@@ -33194,6 +33042,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,00x, SPY −%0,27; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-28T15:50:53-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 738.03,
+    "spyChangePct": -0.3,
+    "qqqChangePct": -0.43,
+    "totalValue": 2237.12,
+    "benchmarkValue": 3054.11,
+    "leverage": 2.995,
+    "marginBuffer": 1902.09,
+    "positions": [
+     {
+      "ticker": "SLS",
+      "side": "long",
+      "price": 9.665,
+      "dayChangePct": -5.98,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "RCL",
+      "side": "long",
+      "price": 302.21,
+      "dayChangePct": -2.34,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CCL",
+      "side": "long",
+      "price": 29.8586,
+      "dayChangePct": -2.14,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "KKR",
+      "side": "short",
+      "price": 93.71,
+      "dayChangePct": -0.5,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "GH",
+      "side": "short",
+      "price": 173.83,
+      "dayChangePct": -1.52,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BJ",
+      "side": "short",
+      "price": 94.345,
+      "dayChangePct": -2.29,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,00x, SPY −%0,30; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-28T15:55:55-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 738.58,
+    "spyChangePct": -0.22,
+    "qqqChangePct": -0.28,
+    "totalValue": 2229.54,
+    "benchmarkValue": 3056.4,
+    "leverage": 0.0,
+    "marginBuffer": 2229.54,
+    "positions": [],
+    "actions": [
+     "SLS long kapatıldı (1.105,27 $)",
+     "RCL long kapatıldı (1.129,59 $)",
+     "CCL long kapatıldı (1.117,16 $)",
+     "KKR short kapatıldı (1.125,77 $)",
+     "GH short kapatıldı (1.128,50 $)",
+     "BJ short kapatıldı (1.110,71 $)"
+    ]
    }
   ]
  },
@@ -42964,7 +42897,7 @@
    "date": "2026-12-28",
    "at": "2026-12-28T09:35:30-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −15,25 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -42974,7 +42907,8 @@
     "LONG CCL 1.123,53 $, hedef 31,49 $ (Açılış boşluk −%3,34, son 20 gün +%9,2, 200 günlük ortalamanın üstünde; haber: Beklenti yükseltildi / güçlü bilanço).",
     "SHORT KKR 1.123,53 $, hedef 88,97 $ (Açılış boşluk +%4,84, son 20 gün −%5,4, 200 günlük ortalamanın altında).",
     "SHORT GH 1.123,53 $, hedef 165,67 $ (Açılış boşluk +%3,70, son 20 gün +%9,9, 200 günlük ortalamanın üstünde).",
-    "SHORT BJ 1.123,53 $, hedef 90,72 $ (Açılış boşluk +%3,17, son 20 gün −%6,0, 200 günlük ortalamanın altında)."
+    "SHORT BJ 1.123,53 $, hedef 90,72 $ (Açılış boşluk +%3,17, son 20 gün −%6,0, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −15,25 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -43491,8 +43425,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 91.71,
-   "shortTermRealized": -708.15,
+   "commissions": 94.0,
+   "shortTermRealized": -723.4,
    "washDisallowed": 186.12
   }
  },
@@ -43761,27 +43695,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 60,
-   "wins": 28,
-   "pl": -528.59,
+   "closed": 63,
+   "wins": 29,
+   "pl": -548.36,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-24"
+   "last": "2026-12-28"
   },
   "dayShort": {
-   "closed": 60,
-   "wins": 30,
-   "pl": -179.56,
+   "closed": 63,
+   "wins": 31,
+   "pl": -175.04,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-24"
+   "last": "2026-12-28"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-28T15:45:50-05:00",
+  "asOf": "2026-12-28T15:55:55-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -43883,20 +43817,20 @@
   "daysElapsed": 21,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -25.6,
-  "spyReturnPct": 1.83,
-  "excessPct": -27.42,
+  "returnPct": -25.68,
+  "spyReturnPct": 1.88,
+  "excessPct": -27.56,
   "maxDrawdownPct": -30.06,
   "maxDrawdownAt": "2026-12-28T09:42:06-05:00",
-  "drawdownNowPct": -29.16,
+  "drawdownNowPct": -29.25,
   "trades": {
-   "closed": 120,
-   "wins": 58,
-   "winRatePct": 48.3,
-   "avgWin": 33.98,
-   "avgLoss": -43.21,
-   "profitFactor": 0.74,
-   "realizedPL": -708.15
+   "closed": 126,
+   "wins": 60,
+   "winRatePct": 47.6,
+   "avgWin": 33.15,
+   "avgLoss": -41.09,
+   "profitFactor": 0.73,
+   "realizedPL": -723.4
   },
   "monthly": [
    {
@@ -43907,9 +43841,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -25.67,
-    "spyPct": 0.84,
-    "excessPct": -26.51
+    "returnPct": -25.75,
+    "spyPct": 0.89,
+    "excessPct": -26.64
    }
   ],
   "uptime": {
@@ -43927,7 +43861,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -27.42,
+    "value": -27.56,
     "unit": "pct"
    },
    {
