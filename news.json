@@ -1,21 +1,29 @@
 {
- "asOf": "2026-12-28T13:49:42-05:00",
+ "asOf": "2026-12-28T14:09:46-05:00",
  "sections": [
   {
    "ticker": "SLS",
    "name": "SELLAS Life Sciences Group, Inc.",
    "role": "long",
-   "dayChangePct": -6.27,
-   "unrealizedPct": -2.64,
+   "dayChangePct": -6.71,
+   "unrealizedPct": -3.09,
    "items": []
   },
   {
    "ticker": "RCL",
    "name": "Royal Caribbean Cruises Ltd.",
    "role": "long",
-   "dayChangePct": -2.35,
-   "unrealizedPct": 0.63,
+   "dayChangePct": -1.99,
+   "unrealizedPct": 1.0,
    "items": [
+    {
+     "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon",
+     "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-monday-185046387.html",
+     "at": "2026-12-28T13:50-05:00",
+     "tags": []
+    },
     {
      "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
      "summary": "Cruise line equities slid Monday after President Donald Trump announced U.S. military strikes on Cuba, compounding earlier pressure from the Iran conflict.",
@@ -44,7 +52,16 @@
      "url": "https://www.trefis.com/stock/rcl/articles/639215/cruise-stocks-fell-after-the-cuba-strike-should-you-sell-royal-caribbean-at-300/2026-12-28",
      "at": "2026-12-28T12:50-05:00",
      "tags": []
-    },
+    }
+   ]
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival Corporation Ltd.",
+   "role": "long",
+   "dayChangePct": -1.88,
+   "unrealizedPct": -0.2,
+   "items": [
     {
      "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
      "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP M…",
@@ -55,16 +72,7 @@
       "Policy & politics",
       "AI & chips"
      ]
-    }
-   ]
-  },
-  {
-   "ticker": "CCL",
-   "name": "Carnival Corporation Ltd.",
-   "role": "long",
-   "dayChangePct": -2.21,
-   "unrealizedPct": -0.53,
-   "items": [
+    },
     {
      "title": "Why Is Royal Caribbean Cruises Stock Falling Monday?",
      "summary": "Royal Caribbean Cruises Ltd. (NYSE:RCL) stock fell about 2% on Monday amid pressure on cruise stocks following the escalating tensions between the U.S. and Cuba. U.S. forces hit a Cuban military site and shipyard near Havana in an operation President Donald Tr…",
@@ -90,17 +98,6 @@
      "tags": [
       "AI & chips"
      ]
-    },
-    {
-     "title": "Wall Street slips and dollar rises after US strikes on Cuba",
-     "summary": "Cruise operators and airlines came under pressure following the US strikes on Cuba, while chipmakers extended losses amid concerns over tighter US restrictions on semiconductor exports to China.View on euronews",
-     "publisher": "Euronews",
-     "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
-     "at": "2026-12-28T09:45-05:00",
-     "tags": [
-      "Policy & politics",
-      "AI & chips"
-     ]
     }
    ]
   },
@@ -108,8 +105,8 @@
    "ticker": "KKR",
    "name": "KKR & Co. Inc.",
    "role": "short",
-   "dayChangePct": -0.36,
-   "unrealizedPct": -0.2,
+   "dayChangePct": -0.37,
+   "unrealizedPct": -0.19,
    "items": [
     {
      "title": "S&P 500 Earnings Calls: About 1,200 Records, Few Regrets",
@@ -137,8 +134,8 @@
    "ticker": "GH",
    "name": "Guardant Health, Inc.",
    "role": "short",
-   "dayChangePct": -1.07,
-   "unrealizedPct": -0.13,
+   "dayChangePct": -1.47,
+   "unrealizedPct": 0.27,
    "items": [
     {
      "title": "Does Tempus AI Stock's Rally Change Anything?",
@@ -157,8 +154,8 @@
    "ticker": "BJ",
    "name": "BJ's Wholesale Club Holdings, Inc.",
    "role": "short",
-   "dayChangePct": -1.53,
-   "unrealizedPct": 0.44,
+   "dayChangePct": -1.74,
+   "unrealizedPct": 0.65,
    "items": [
     {
      "title": "Is It Too Late To Buy Costco Stock?",
@@ -177,6 +174,17 @@
    "dayChangePct": null,
    "unrealizedPct": null,
    "items": [
+    {
+     "title": "Wall Street slips and dollar rises after US strikes on Cuba",
+     "summary": "Cruise operators and airlines came under pressure following the US strikes on Cuba, while chipmakers extended losses amid concerns over tighter US restrictions on semiconductor exports to China.View on euronews",
+     "publisher": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+     "at": "2026-12-28T09:45-05:00",
+     "tags": [
+      "Policy & politics",
+      "AI & chips"
+     ]
+    },
     {
      "title": "Airline, cruise stocks fall premarket after U.S. attacks Cuba",
      "summary": "Investing.com -- U.S. airline and cruise stocks fell in premarket trading on Monday after President Donald Trump said the U.S. military had launched a strike against Cuba.",
@@ -203,17 +211,6 @@
      "at": "2026-12-28T00:13-05:00",
      "tags": [
       "AI & chips"
-     ]
-    },
-    {
-     "title": "Billionaire Daniel Sundheim Bought 4 Million Shares of a Cruise Company That Already Sold 68% of Its 2027 Capacity",
-     "summary": "D1 Capital quietly built a nine-figure stake in a cruise line just as analysts started cutting forecasts and a river ran dry. What does the fund see in Viking that the earnings misses hide?",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/25/billionaire-daniel-sundheim-bought-4-million-shares-of-a-cruise-company-that-already-sold-68-of-its-2027-capacity/",
-     "at": "2026-12-25T15:22-05:00",
-     "tags": [
-      "Earnings",
-      "Analysts"
      ]
     }
    ]
@@ -357,17 +354,6 @@
    ]
   },
   {
-   "title": "3 Funds With Oil And Gas Exposure After Iraqs 12 Million Bpd Reset",
-   "summary": "Oil and gas funds can look identical on your screen. Pick one on ticker alone and you might end up with a very different bet than you meant, from heavy ExxonMobil and Chevron exposure to a mix that leans more toward metals and agriculture. Fresh deals in Iraq,…",
-   "publisher": "Simply Wall St.",
-   "url": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-160525635.html",
-   "at": "2026-12-28T11:05-05:00",
-   "tags": [
-    "Energy",
-    "Corporate"
-   ]
-  },
-  {
    "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
    "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.7%, and the actively t",
    "publisher": "MT Newswires",
@@ -388,6 +374,14 @@
    ]
   },
   {
+   "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
+   "summary": "Energy stocks rose Monday afternoon with the NYSE Energy Sector Index and the State Street Energy Se",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-185911865.html",
+   "at": "2026-12-28T13:59-05:00",
+   "tags": []
+  },
+  {
    "title": "Why Did Altria Stop Talking Up This Business?",
    "summary": "At Thursday's close, Altria stock traded at about 16 times its earnings over the past year, against roughly 22 times for the S&P 500. That lower price buys a business whose cigarette and cigar sales have shrunk two years running, so part of what you own is a b…",
    "publisher": "Trefis",
@@ -399,7 +393,7 @@
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-28T13:49:42-05:00",
+  "asOf": "2026-12-28T14:09:46-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -409,6 +403,113 @@
    "Tüm yazılar": 30
   },
   "market": [
+   {
+    "title": "WisdomTree U.S. MidCap Quality Growth Fund declares annual distribution of $0.0947",
+    "url": "https://seekingalpha.com/news/4687018-wisdomtree-us-midcap-quality-growth-fund-declares-annual-distribution-of-00947",
+    "at": "2026-12-28T14:06-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "EON Resources Inc. (EONR) Shareholder/Analyst Call Transcript",
+    "url": "https://seekingalpha.com/article/4980646-eon-resources-inc-eonr-shareholder-analyst-call-transcript",
+    "at": "2026-12-28T14:06-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "EONR",
+     "EONR.WS"
+    ],
+    "author": null
+   },
+   {
+    "title": "Viking Holdings: More Pain In Q4 '26 And 2027 - Premium Valuation Risks (Rating Downgrade)",
+    "url": "https://seekingalpha.com/article/4980651-viking-holdings-more-pain-in-q4-26-and-2027-premium-valuation-risks-downgrade",
+    "at": "2026-12-28T14:06-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "CCL",
+     "DIS",
+     "DIS:CA",
+     "ZDIS:CA",
+     "NCLH",
+     "RCL"
+    ],
+    "author": null
+   },
+   {
+    "title": "JetBlue Airways retreats 5% amid Cuban airspace closure for commercial flights",
+    "url": "https://seekingalpha.com/news/4687016-jetblue-airways-retreats-5-percent-amid-cuban-airspace-closure-for-commercial-flights",
+    "at": "2026-12-28T14:00-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "S&P 500 Outlook 2027: Why I See 8,500 Within Reach",
+    "url": "https://seekingalpha.com/article/4980650-sp500-outlook-2027-why-i-see-8500-within-reach",
+    "at": "2026-12-28T14:00-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SP500",
+     "SPY",
+     "SPX",
+     "IVV",
+     "VOO",
+     "QQQ"
+    ],
+    "author": null
+   },
+   {
+    "title": "Arista: Defies Gravity As AI Rebounds - Hefty Growth Premium",
+    "url": "https://seekingalpha.com/article/4980649-arista-defies-gravity-as-ai-rebounds-hefty-growth-premium",
+    "at": "2026-12-28T13:54-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ANET"
+    ],
+    "author": null
+   },
+   {
+    "title": "Sovereign, agentic AI to shape technology industry in 2027, Counterpoint says",
+    "url": "https://seekingalpha.com/news/4687013-sovereign-agentic-ai-to-shape-technology-industry-in-2027-counterpoint-says",
+    "at": "2026-12-28T13:51-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "WisdomTree U.S. SmallCap Quality Growth Fund declares annual distribution of $0.1548",
+    "url": "https://seekingalpha.com/news/4687014-wisdomtree-us-smallcap-quality-growth-fund-declares-annual-distribution-of-01548",
+    "at": "2026-12-28T13:49-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Using MSFU During Price Weakness In 2027",
+    "url": "https://seekingalpha.com/article/4980648-using-msfu-during-price-weakness-in-2027",
+    "at": "2026-12-28T13:49-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "MSFT",
+     "MSFT:CA",
+     "ZMSF:CA",
+     "MSFU"
+    ],
+    "author": null
+   },
+   {
+    "title": "Shopify: Adding To My Wishlist, Not My Cart",
+    "url": "https://seekingalpha.com/article/4980647-shopify-adding-to-my-wishlist-not-my-cart",
+    "at": "2026-12-28T13:48-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SHOP",
+     "SHOP:CA"
+    ],
+    "author": null
+   },
    {
     "title": "WisdomTree Artificial Intelligence and Innovation Fund declares annual distribution of $0.6188",
     "url": "https://seekingalpha.com/news/4687012-wisdomtree-artificial-intelligence-and-innovation-fund-declares-annual-distribution-of-06188",
@@ -429,22 +530,6 @@
     "title": "WisdomTree Bloomberg U.S. Dollar Bullish Fund declares annual distribution of $0.7903",
     "url": "https://seekingalpha.com/news/4687011-wisdomtree-bloomberg-us-dollar-bullish-fund-declares-annual-distribution-of-07903",
     "at": "2026-12-28T13:44-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "China submits draft AI law to legislature for first reading: report",
-    "url": "https://seekingalpha.com/news/4687008-china-submits-draft-ai-law-to-legislature-for-first-reading-report",
-    "at": "2026-12-28T13:43-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "WisdomTree Cybersecurity Fund declares annual distribution of $0.0298",
-    "url": "https://seekingalpha.com/news/4687009-wisdomtree-cybersecurity-fund-declares-annual-distribution-of-00298",
-    "at": "2026-12-28T13:41-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
@@ -481,14 +566,6 @@
     "author": null
    },
    {
-    "title": "WisdomTree Emerging Currency Strategy Fund declares annual distribution of $0.5942",
-    "url": "https://seekingalpha.com/news/4687007-wisdomtree-emerging-currency-strategy-fund-declares-annual-distribution-of-05942",
-    "at": "2026-12-28T13:18-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "Why Certara Shares Are Due To Break Out Again",
     "url": "https://seekingalpha.com/article/4980639-why-certara-shares-are-due-to-break-out-again",
     "at": "2026-12-28T13:16-05:00",
@@ -514,14 +591,6 @@
     "author": null
    },
    {
-    "title": "WisdomTree U.S Quality Growth Fund declares annual distribution of $0.0716",
-    "url": "https://seekingalpha.com/news/4687006-wisdomtree-us-quality-growth-fund-declares-annual-distribution-of-00716",
-    "at": "2026-12-28T13:15-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "Nvidia: The Importance Of Having An Edge In Investing (Rating Downgrade)",
     "url": "https://seekingalpha.com/article/4980638-nvidia-the-importance-of-having-an-edge-in-investing-rating-downgrade",
     "at": "2026-12-28T13:09-05:00",
@@ -530,79 +599,6 @@
      "NVDA",
      "NVDA:CA",
      "ZNVD:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "SCHD: 0.8% Dividend Growth And 5% Treasuries Signal Limited Upside In 2027",
-    "url": "https://seekingalpha.com/article/4980637-schd-0-8-percent-dividend-growth-and-5-percent-treasuries-signal-limited-upside-in-2027",
-    "at": "2026-12-28T13:02-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SCHD"
-    ],
-    "author": null
-   },
-   {
-    "title": "Marathon Petroleum: The Stock Got The Memo, The FY2027 Consensus Did Not",
-    "url": "https://seekingalpha.com/article/4980636-marathon-petroleum-the-stock-got-the-memo-the-fy27-consensus-did-not",
-    "at": "2026-12-28T12:55-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "MPC"
-    ],
-    "author": null
-   },
-   {
-    "title": "HIX: Discount Deepens But Lackluster Results Compared To Peers",
-    "url": "https://seekingalpha.com/article/4980635-hix-discount-deepens-but-lackluster-results-compared-to-peers",
-    "at": "2026-12-28T12:53-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "DHF",
-     "HIX"
-    ],
-    "author": null
-   },
-   {
-    "title": "I'm Buying 3 AI Power Stocks While Yields Scare Others",
-    "url": "https://seekingalpha.com/article/4980634-im-buying-3-ai-power-stocks-while-yields-scare-others",
-    "at": "2026-12-28T12:41-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "GEV",
-     "CEG",
-     "VRT",
-     "VRT:CA",
-     "GEV:CA",
-     "CEGS:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "Micron's Biggest AI Windfall May Come From Conventional DRAM",
-    "url": "https://seekingalpha.com/article/4980633-micron-biggest-ai-windfall-may-come-from-conventional-dram",
-    "at": "2026-12-28T12:39-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "MU",
-     "MU:CA",
-     "ZMIC:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "My 2027 S&P Outlook: More Of What 2026 Started",
-    "url": "https://seekingalpha.com/article/4980631-my-2027-s-and-p-outlook-more-of-what-2026-started",
-    "at": "2026-12-28T12:30-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SPY",
-     "DIA",
-     "QQQ",
-     "IVV",
-     "VOO",
-     "IWM"
     ],
     "author": null
    }
@@ -686,28 +682,28 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-28T13:49:42-05:00"
+  "lastGood": "2026-12-28T14:09:46-05:00"
  },
  "digest": {
   "date": "2026-12-28",
   "title": "Daily brief — Monday, December 28, 2026",
-  "generatedAt": "2026-12-28T13:49-05:00",
+  "generatedAt": "2026-12-28T14:09-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -0.24%, Nasdaq 100 -0.45%, Dow +0.00%, Russell 2000 -0.37%. VIX 15.7; 10-yr yield 5.04% (+1 bp); WTI $79.97 (-1.19%); gold $3,600 (-1.29%). "
+    "text": "S&P 500 -0.34%, Nasdaq 100 -0.58%, Dow -0.08%, Russell 2000 -0.37%. VIX 15.7; 10-yr yield 5.04% (+1 bp); WTI $79.79 (-1.41%); gold $3,600 (-1.28%). "
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $738.44) is 0.2% above its 200-day average ($737.04). Basket rule: the momentum basket stays invested."
+    "text": "The S&P 500 (SPY $737.74) is 0.1% above its 200-day average ($737.04). Basket rule: the momentum basket stays invested."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,217.42 (-1.32% vs the previous close); cash $2,244.79; 6 positions, leverage 3.03x. Best holding today: KKR -0.36%; weakest: SLS -6.27%."
+    "text": "Net value $2,227.14 (-0.89% vs the previous close); cash $2,244.79; 6 positions, leverage 3.01x. Best holding today: KKR -0.37%; weakest: SLS -6.71%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Policy & politics (10), AI & chips (9), Energy (6), Earnings (4)."
+    "text": "Policy & politics (10), AI & chips (9), Energy (5), Earnings (4)."
    }
   ],
   "headlines": [
@@ -757,24 +753,24 @@
   "movers": [
    {
     "ticker": "SLS",
-    "changePct": -6.27,
+    "changePct": -6.71,
     "title": null,
     "url": null,
     "publisher": null
    },
    {
     "ticker": "RCL",
-    "changePct": -2.35,
-    "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
-    "url": "https://stocktwits.com/news-articles/markets/equity/rcl-cch-nclh-uso-stocks-dip-us-cruise-liner-stocks-suffer-amid-us-strike-on-cuba-but-oil-supply-concerns-quickly-fade/cNdMu18Raaf",
-    "publisher": "Stocktwits"
+    "changePct": -1.99,
+    "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-monday-185046387.html",
+    "publisher": "MT Newswires"
    },
    {
     "ticker": "CCL",
-    "changePct": -2.21,
-    "title": "Why Is Royal Caribbean Cruises Stock Falling Monday?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/why-royal-caribbean-cruises-stock-165225888.html",
-    "publisher": "Benzinga"
+    "changePct": -1.88,
+    "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+    "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
+    "publisher": "Yahoo Finance Video"
    }
   ],
   "note": "Generated automatically from market data, the bot's ledger and the headline feeds (rule-based, no AI). Not investment advice."
