@@ -139,271 +139,42 @@
   }
  },
  "portfolio": {
-  "cash": 107.51,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "NSIT",
-    "name": "Insight Enterprises, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 6.3316,
-    "avgCost": 176.063,
-    "costBasis": 1114.76,
-    "lastPrice": 176.07,
-    "lastPriceAt": "2026-12-29T15:40:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:40 ET)",
-     "url": "https://finance.yahoo.com/quote/NSIT/"
-    },
-    "marketValue": 1114.8,
-    "exposure": 1114.8,
-    "unrealized": 0.04,
-    "unrealizedPct": 0.0,
-    "openedAt": "2026-12-29",
-    "openedTs": "2026-12-29T09:30:00-05:00",
-    "lastAddDate": "2026-12-29",
-    "stopPrice": null,
-    "extremeSinceEntry": 175.97500610351562,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): NSIT (Insight Enterprises, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%3,73, son 20 gün +%8,7, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.114,77 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 184.8662,
-    "exitDate": "2026-12-29",
-    "rank": 1,
-    "pick": {
-     "t": "NSIT",
-     "n": "Insight Enterprises, Inc.",
-     "ex": "Q",
-     "cap": 5.07,
-     "dv": 97.8,
-     "prevClose": 176.055,
-     "ref": 169.485,
-     "gap": -0.03732,
-     "mom": 0.0875,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03732,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%3,73, son 20 gün +%8,7, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 55.74,
-    "lastBarTs": "2026-12-29T15:40:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "HDB",
-    "name": "HDFC Bank Limited",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 40.3116,
-    "avgCost": 27.6538,
-    "costBasis": 1114.77,
-    "lastPrice": 27.89,
-    "lastPriceAt": "2026-12-29T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/HDB/"
-    },
-    "marketValue": 1124.29,
-    "exposure": 1124.29,
-    "unrealized": 9.52,
-    "unrealizedPct": 0.85,
-    "openedAt": "2026-12-29",
-    "openedTs": "2026-12-29T09:35:00-05:00",
-    "lastAddDate": "2026-12-29",
-    "stopPrice": null,
-    "extremeSinceEntry": 27.639999389648438,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): HDB (HDFC Bank Limited). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,13, son 20 gün −%1,6, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.114,77 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 29.0365,
-    "exitDate": "2026-12-29",
-    "rank": 2,
-    "pick": {
-     "t": "HDB",
-     "n": "HDFC Bank Limited",
-     "ex": "N",
-     "cap": 144.49,
-     "dv": 220.7,
-     "prevClose": 28.08,
-     "ref": 27.4831,
-     "gap": -0.02126,
-     "mom": -0.01577,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02126,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,13, son 20 gün −%1,6, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 56.21,
-    "lastBarTs": "2026-12-29T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "NXPI",
-    "name": "NXP Semiconductors N.V.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 4.1334,
-    "avgCost": 269.6948,
-    "costBasis": 1114.76,
-    "lastPrice": 268.88,
-    "lastPriceAt": "2026-12-29T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/NXPI/"
-    },
-    "marketValue": 1111.39,
-    "exposure": 1111.39,
-    "unrealized": -3.37,
-    "unrealizedPct": -0.3,
-    "openedAt": "2026-12-29",
-    "openedTs": "2026-12-29T09:35:00-05:00",
-    "lastAddDate": "2026-12-29",
-    "stopPrice": null,
-    "extremeSinceEntry": 269.55999755859375,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): NXPI (NXP Semiconductors N.V.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%1,88, son 20 gün +%7,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.114,77 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 283.1795,
-    "exitDate": "2026-12-29",
-    "rank": 3,
-    "pick": {
-     "t": "NXPI",
-     "n": "NXP Semiconductors N.V.",
-     "ex": "Q",
-     "cap": 68.55,
-     "dv": 1260.4,
-     "prevClose": 272.13,
-     "ref": 267.005,
-     "gap": -0.01883,
-     "mom": 0.07481,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.01883,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%1,88, son 20 gün +%7,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 55.57,
-    "lastBarTs": "2026-12-29T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "YOU",
-    "name": "Clear Secure, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 18.2496,
-    "avgCost": 61.0844,
-    "costBasis": 1114.77,
-    "lastPrice": 59.865,
-    "lastPriceAt": "2026-12-29T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/YOU/"
-    },
-    "marketValue": -1092.51,
-    "exposure": 1092.51,
-    "unrealized": 22.26,
-    "unrealizedPct": 2.0,
-    "openedAt": "2026-12-29",
-    "openedTs": "2026-12-29T09:35:00-05:00",
-    "lastAddDate": "2026-12-29",
-    "stopPrice": null,
-    "extremeSinceEntry": 61.1150016784668,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): YOU (Clear Secure, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%6,38, son 20 gün +%4,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.114,77 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 58.0302,
-    "exitDate": "2026-12-29",
-    "rank": 2,
-    "pick": {
-     "t": "YOU",
-     "n": "Clear Secure, Inc.",
-     "ex": "N",
-     "cap": 5.79,
-     "dv": 103.6,
-     "prevClose": 58.14,
-     "ref": 61.85,
-     "gap": 0.06381,
-     "mom": 0.04362,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.06381,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%6,38, son 20 gün +%4,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 54.63,
-    "lastBarTs": "2026-12-29T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -613.68,
+  "cash": 2366.35,
+  "positions": [],
+  "realizedPL": -584.36,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 167.0684,
-   "commission": 91.32,
-   "fees": 5.61,
+   "slippage": 169.2919,
+   "commission": 92.72,
+   "fees": 5.73,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3350.48,
-  "shortValue": 1092.51,
-  "positionsValue": 2257.97,
-  "totalValue": 2365.48,
-  "grossExposure": 4443.0,
-  "netExposure": 2257.97,
-  "leverage": 1.878,
-  "maintenanceReq": 222.15,
-  "marginBuffer": 2143.33,
-  "regTInitialReq": 444.3,
-  "regTExcess": 1921.18,
-  "buyingPower": 19211.8,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2366.35,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2366.35,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2366.35,
+  "buyingPower": 23663.5,
   "marginEligible": true,
-  "closeoutMovePct": 48.24,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -634.52,
-  "totalPLPct": -21.15,
-  "twrPct": -21.15,
-  "asOf": "2026-12-29T15:45:46-05:00",
-  "benchmarkPrice": 736.17,
-  "benchmarkValue": 3046.43,
+  "totalPL": -633.65,
+  "totalPLPct": -21.12,
+  "twrPct": -21.12,
+  "asOf": "2026-12-29T15:55:50-05:00",
+  "benchmarkPrice": 736.22,
+  "benchmarkValue": 3046.62,
   "benchmarkTwrPct": 1.55
  },
  "meta": {
@@ -419,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 674.51,
-   "at": "2026-12-29T15:45:00-05:00",
-   "ddPct": -11.21,
+   "price": 674.44,
+   "at": "2026-12-29T15:55:00-05:00",
+   "ddPct": -11.22,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -468,7 +239,7 @@
     "2026-12-29"
    ]
   },
-  "lastRunAt": "2026-12-29T15:45:46-05:00",
+  "lastRunAt": "2026-12-29T15:55:50-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-29",
@@ -11475,6 +11246,166 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261229-09",
+   "ts": "2026-12-29T15:55:50-05:00",
+   "date": "2026-12-29",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "NSIT",
+   "name": "NSIT",
+   "kind": "Hisse",
+   "shares": 6.3316,
+   "quotePrice": 176.87,
+   "quoteAt": "2026-12-29T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 176.7816,
+   "value": 1119.31,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/NSIT/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NSIT",
+     "url": "https://finance.yahoo.com/quote/NSIT/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-29",
+   "by": "bot",
+   "realizedPL": 4.16,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261229-10",
+   "ts": "2026-12-29T15:55:50-05:00",
+   "date": "2026-12-29",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "HDB",
+   "name": "HDB",
+   "kind": "Hisse",
+   "shares": 40.3116,
+   "quotePrice": 27.875,
+   "quoteAt": "2026-12-29T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 27.8611,
+   "value": 1123.13,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/HDB/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: HDB",
+     "url": "https://finance.yahoo.com/quote/HDB/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-29",
+   "by": "bot",
+   "realizedPL": 7.97,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261229-11",
+   "ts": "2026-12-29T15:55:50-05:00",
+   "date": "2026-12-29",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "NXPI",
+   "name": "NXPI",
+   "kind": "Hisse",
+   "shares": 4.1334,
+   "quotePrice": 269.07,
+   "quoteAt": "2026-12-29T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 268.9355,
+   "value": 1111.62,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/NXPI/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: NXPI",
+     "url": "https://finance.yahoo.com/quote/NXPI/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-29",
+   "by": "bot",
+   "realizedPL": -3.53,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261229-12",
+   "ts": "2026-12-29T15:55:50-05:00",
+   "date": "2026-12-29",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "YOU",
+   "name": "YOU",
+   "kind": "Hisse",
+   "shares": 18.2496,
+   "quotePrice": 59.9,
+   "quoteAt": "2026-12-29T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 59.93,
+   "value": 1093.7,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/YOU/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: YOU",
+     "url": "https://finance.yahoo.com/quote/YOU/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-29",
+   "by": "bot",
+   "realizedPL": 20.72,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -11795,47 +11726,18 @@
   },
   {
    "date": "2026-12-29",
-   "at": "2026-12-29T15:45:46-05:00",
-   "totalValue": 2365.48,
-   "cash": 107.51,
-   "positionsValue": 2257.97,
-   "plPct": -21.15,
-   "twrPct": -21.15,
+   "at": "2026-12-29T15:55:50-05:00",
+   "totalValue": 2366.35,
+   "cash": 2366.35,
+   "positionsValue": 0.0,
+   "plPct": -21.12,
+   "twrPct": -21.12,
    "netDeposits": 3000.0,
-   "leverage": 1.878,
-   "benchmarkPrice": 736.17,
-   "benchmarkValue": 3046.43,
-   "qqqPrice": 674.505,
-   "holdings": [
-    {
-     "ticker": "NSIT",
-     "side": "long",
-     "value": 1114.8,
-     "u": 0.04,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "HDB",
-     "side": "long",
-     "value": 1124.29,
-     "u": 9.52,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "NXPI",
-     "side": "long",
-     "value": 1111.39,
-     "u": -3.37,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "YOU",
-     "side": "short",
-     "value": -1092.51,
-     "u": 22.26,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 736.22,
+   "benchmarkValue": 3046.62,
+   "qqqPrice": 674.4367,
+   "holdings": []
   }
  ],
  "checks": {
@@ -33356,6 +33258,73 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 1,88x, SPY −%0,33; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-29T15:50:49-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 736.28,
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.61,
+    "totalValue": 2366.51,
+    "benchmarkValue": 3046.87,
+    "leverage": 1.879,
+    "marginBuffer": 2144.2,
+    "positions": [
+     {
+      "ticker": "NSIT",
+      "side": "long",
+      "price": 176.42,
+      "dayChangePct": 0.29,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HDB",
+      "side": "long",
+      "price": 27.89,
+      "dayChangePct": -0.68,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NXPI",
+      "side": "long",
+      "price": 268.88,
+      "dayChangePct": -1.13,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "YOU",
+      "side": "short",
+      "price": 59.93,
+      "dayChangePct": 3.11,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 1,88x, SPY −%0,31; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-29T15:55:50-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 736.22,
+    "spyChangePct": -0.32,
+    "qqqChangePct": -0.62,
+    "totalValue": 2366.35,
+    "benchmarkValue": 3046.62,
+    "leverage": 0.0,
+    "marginBuffer": 2366.35,
+    "positions": [],
+    "actions": [
+     "NSIT long kapatıldı (1.119,31 $)",
+     "HDB long kapatıldı (1.123,13 $)",
+     "NXPI long kapatıldı (1.111,62 $)",
+     "YOU short kapatıldı (1.093,70 $)"
+    ]
    }
   ]
  },
@@ -43590,7 +43559,7 @@
    "date": "2026-12-29",
    "at": "2026-12-29T09:35:50-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 139,04 $ · 2/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -43600,7 +43569,8 @@
     "LONG NXPI 1.114,77 $, hedef 283,18 $ (Açılış boşluk −%1,88, son 20 gün +%7,5, 200 günlük ortalamanın üstünde).",
     "SHORT IONQ 1.114,77 $, hedef 32,22 $ (Açılış boşluk +%8,26, son 20 gün +%18,3, 200 günlük ortalamanın altında; haber: Endekse giriş).",
     "SHORT YOU 1.114,77 $, hedef 58,03 $ (Açılış boşluk +%6,38, son 20 gün +%4,4, 200 günlük ortalamanın üstünde).",
-    "SHORT RGTI 1.114,77 $, hedef 10,68 $ (Açılış boşluk +%3,03, son 20 gün +%20,1, 200 günlük ortalamanın altında)."
+    "SHORT RGTI 1.114,77 $, hedef 10,68 $ (Açılış boşluk +%3,03, son 20 gün +%20,1, 200 günlük ortalamanın altında).",
+    "Gün sonu: 6 pozisyon kapandı (2 tanesi kâr hedefinde, 4 tanesi kapanışta); günlük işlemlerin sonucu 139,04 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -44132,8 +44102,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 96.93,
-   "shortTermRealized": -613.68,
+   "commissions": 98.45,
+   "shortTermRealized": -584.36,
    "washDisallowed": 186.12
   }
  },
@@ -44402,17 +44372,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 63,
-   "wins": 29,
-   "pl": -548.36,
+   "closed": 66,
+   "wins": 31,
+   "pl": -539.76,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   "dayShort": {
-   "closed": 65,
-   "wins": 33,
-   "pl": -65.32,
+   "closed": 66,
+   "wins": 34,
+   "pl": -44.6,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-29"
@@ -44422,7 +44392,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-29T15:45:46-05:00",
+  "asOf": "2026-12-29T15:55:50-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -44524,20 +44494,20 @@
   "daysElapsed": 22,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -21.15,
+  "returnPct": -21.12,
   "spyReturnPct": 1.55,
-  "excessPct": -22.7,
+  "excessPct": -22.68,
   "maxDrawdownPct": -30.06,
   "maxDrawdownAt": "2026-12-28T09:42:06-05:00",
-  "drawdownNowPct": -24.93,
+  "drawdownNowPct": -24.91,
   "trades": {
-   "closed": 128,
-   "wins": 62,
-   "winRatePct": 48.4,
-   "avgWin": 33.85,
-   "avgLoss": -41.09,
-   "profitFactor": 0.77,
-   "realizedPL": -613.68
+   "closed": 132,
+   "wins": 65,
+   "winRatePct": 49.2,
+   "avgWin": 32.79,
+   "avgLoss": -40.53,
+   "profitFactor": 0.78,
+   "realizedPL": -584.36
   },
   "monthly": [
    {
@@ -44548,9 +44518,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -21.23,
-    "spyPct": 0.56,
-    "excessPct": -21.79
+    "returnPct": -21.2,
+    "spyPct": 0.57,
+    "excessPct": -21.77
    }
   ],
   "uptime": {
@@ -44568,7 +44538,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -22.7,
+    "value": -22.68,
     "unit": "pct"
    },
    {
