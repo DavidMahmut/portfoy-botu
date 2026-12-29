@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-29T12:08:32-05:00",
+ "asOf": "2026-12-29T12:38:42-05:00",
  "sections": [
   {
    "ticker": "NSIT",
    "name": "Insight Enterprises, Inc.",
    "role": "long",
-   "dayChangePct": -0.59,
+   "dayChangePct": -0.6,
    "unrealizedPct": -0.68,
    "items": []
   },
@@ -13,16 +13,16 @@
    "ticker": "HDB",
    "name": "HDFC Bank Limited",
    "role": "long",
-   "dayChangePct": -0.62,
-   "unrealizedPct": 0.91,
+   "dayChangePct": -0.73,
+   "unrealizedPct": 0.8,
    "items": []
   },
   {
    "ticker": "NXPI",
    "name": "NXP Semiconductors N.V.",
    "role": "long",
-   "dayChangePct": -0.57,
-   "unrealizedPct": 0.26,
+   "dayChangePct": -0.4,
+   "unrealizedPct": 0.43,
    "items": [
     {
      "title": "NXPI vs QCOM: value and growth compared",
@@ -48,8 +48,8 @@
    "ticker": "IONQ",
    "name": "IonQ, Inc.",
    "role": "short",
-   "dayChangePct": 10.25,
-   "unrealizedPct": 3.88,
+   "dayChangePct": 9.96,
+   "unrealizedPct": 4.12,
    "items": [
     {
      "title": "Why IonQ Stock Jumped Today",
@@ -94,8 +94,8 @@
    "ticker": "YOU",
    "name": "Clear Secure, Inc.",
    "role": "short",
-   "dayChangePct": 3.51,
-   "unrealizedPct": 1.51,
+   "dayChangePct": 2.31,
+   "unrealizedPct": 2.66,
    "items": [
     {
      "title": "What Next For Clear Secure Stock After The Jump?",
@@ -265,6 +265,14 @@
      "url": "https://www.thestreet.com/investing/stocks/agility-robotics-stock-tumbles-11-ahead-of-a-major-january-reveal",
      "at": "2026-12-28T21:37-05:00",
      "tags": []
+    },
+    {
+     "title": "Agility Robotics Can Upend Humanoid Robot Markets",
+     "summary": "Agility Robotics (AGLT) advances its Digit 5 humanoid robot with $300 million in conditional orders, but faces cash burn, competition, and lock-up expirations that could pressure its roughly $4 billion valuation.",
+     "publisher": "MarketBeat",
+     "url": "https://www.marketbeat.com/articles/agility-robotics-can-upend-humanoid-robot-markets/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "at": "2026-12-28T12:15-05:00",
+     "tags": []
     }
    ]
   },
@@ -296,6 +304,17 @@
    "unrealizedPct": null,
    "items": [
     {
+     "title": "Neoclouds That Can’t Finance Their Builds Could “Go to Zero.” That’s a Big Risk for CoreWeave",
+     "summary": "Key TakeawaysCoreWeave fell in premarket trading Monday after the Financial Times reported that OpenAI missed internal fourth-quarter targets and burned $13. 5 billion of cash in a quarter.",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/neoclouds-that-cant-finance-their-builds-could-go-to-zero-thats-a-big-risk-for-coreweave?ref=yahoofinance&tlnk=yf-261229-pv7g79v6",
+     "at": "2026-12-29T11:51-05:00",
+     "tags": [
+      "Earnings",
+      "AI & chips"
+     ]
+    },
+    {
      "title": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off",
      "summary": "A bad OpenAI headline sent CoreWeave sliding before the bell, then the stock turned around by the close. Behind the rebound sits an interest bill that outruns operating profit, and one test that could prove the bears wrong.",
      "publisher": "24/7 Wall St.",
@@ -325,22 +344,31 @@
       "Earnings",
       "AI & chips"
      ]
-    },
-    {
-     "title": "Applied Digital Is Down 77% From Its May High. What Will It Take to Get Back to $50?",
-     "summary": "Key TakeawaysApplied Digital is down 77% from its May high, along with its tenant CoreWeave and its peers Galaxy Digital and IREN, even though new leases lifted its contracted base-term revenue above $41 billion. Financing is the problem: in the quarter to Aug…",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/applied-digital-is-down-77-from-its-may-high-what-will-it-take-to-get-back-to-50?ref=yahoofinance&tlnk=yf-261229-x38gwmg6",
-     "at": "2026-12-29T10:21-05:00",
-     "tags": [
-      "Earnings",
-      "Corporate"
-     ]
     }
    ]
   }
  ],
  "market": [
+  {
+   "title": "Update: US Equity Indexes Fall Amid Thin Trading Volumes, Higher Treasury Yields",
+   "summary": "(Updates with index/price moves and company news from the first paragraph.) US equity indexes sli",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-170038085.html",
+   "at": "2026-12-29T12:00-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
+  },
+  {
+   "title": "US Airstrike on Cuba Could Affect Stocks, Oil Prices and Retirement Accounts - What Experts Say",
+   "summary": "The U.S. airstrike on Cuba could affect stocks, oil prices and retirement accounts. Here's what financial experts say you should know.",
+   "publisher": "MoneyLion",
+   "url": "https://moneylion.com/trending/money/us-airstrike-cuba-affect-stocks-oil-retirement-experts-say",
+   "at": "2026-12-29T12:00-05:00",
+   "tags": [
+    "Energy"
+   ]
+  },
   {
    "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
    "summary": "Persistent drone strikes in the Strait of Hormuz limited Brent’s downside in thin holiday trading as oil markets largely shrugged off Trump’s attack on Cuba.",
@@ -349,6 +377,17 @@
    "at": "2026-12-29T11:15-05:00",
    "tags": [
     "Policy & politics",
+    "Energy"
+   ]
+  },
+  {
+   "title": "Can Valero's Feedstock Flexibility Drive Stronger Profitability?",
+   "summary": "VLO's Gulf Coast network and heavy sour crude capabilities position it to benefit from wider crude discounts. Can feedstock flexibility lift margins?",
+   "publisher": "Zacks",
+   "url": "https://finance.yahoo.com/energy/articles/valeros-feedstock-flexibility-drive-stronger-160400406.html",
+   "at": "2026-12-29T11:04-05:00",
+   "tags": [
+    "Earnings",
     "Energy"
    ]
   },
@@ -432,42 +471,10 @@
    "tags": [
     "Fed & rates"
    ]
-  },
-  {
-   "title": "7 ETF Investment Themes Likely to Prevail in 2027",
-   "summary": "Sticky inflation and global tensions loom large, but AI adoption, cybersecurity, obesity drugs, defense and short-term bonds may offer ETF prospects in 2027.",
-   "publisher": "Zacks",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/7-etf-investment-themes-likely-130000473.html",
-   "at": "2026-12-29T08:00-05:00",
-   "tags": [
-    "Fed & rates",
-    "AI & chips"
-   ]
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq slip as investors weigh Trump's next move with Cuba",
-   "summary": "The stock market stayed relatively quiet despite US hostilities with Iran, AI concerns, and geopolitical rumblings.",
-   "publisher": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-   "at": "2026-12-29T07:39-05:00",
-   "tags": [
-    "Policy & politics",
-    "AI & chips"
-   ]
-  },
-  {
-   "title": "UK Stock Market Today: FTSE 100 Futures Steady As Higher For Longer Rates Linger",
-   "summary": "The Morning Bull - UK Market Morning Update Tuesday, 29 Dec 2026 UK stocks look set for a cautious open, with sentiment pinned to US interest rate expectations rather than yesterday’s upbeat FTSE 100 close. A firm US dollar and steady global equity futures kee…",
-   "publisher": "Simply Wall St.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-070646288.html",
-   "at": "2026-12-29T02:06-05:00",
-   "tags": [
-    "Fed & rates"
-   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-29T12:08:32-05:00",
+  "asOf": "2026-12-29T12:38:42-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -478,17 +485,144 @@
   },
   "market": [
    {
-    "title": "SPDR Bloomberg Enhanced Roll Yield Commodity Strategy No K-1 ETF declares annual distribution of $8.99063",
-    "url": "https://seekingalpha.com/news/4687292-spdr-bloomberg-enhanced-roll-yield-commodity-strategy-no-k-1-etf-declares-annual-distribution-of-899063",
-    "at": "2026-12-29T12:04-05:00",
+    "title": "Cuba clouds Wave season for cruise industry, but opportunities could emerge—Wells Fargo",
+    "url": "https://seekingalpha.com/news/4687290-cuba-clouds-wave-season-for-cruise-industry-but-opportunities-could-emergewells-fargo",
+    "at": "2026-12-29T12:31-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
    },
    {
-    "title": "Trulieve in partnership with Tikun Olam for cannabis strains in Florida",
-    "url": "https://seekingalpha.com/news/4687291-trulieve-partnership-tikun-olam-cannabis-strains-florida",
-    "at": "2026-12-29T12:02-05:00",
+    "title": "FibroBiologics voluntarily moves stock listing to OTC Market; shares down",
+    "url": "https://seekingalpha.com/news/4687303-fibrobiologics-voluntarily-moves-stock-listing-to-otc-market-shares-down",
+    "at": "2026-12-29T12:27-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "WidePoint names Zeesuon Grace Park as CFO",
+    "url": "https://seekingalpha.com/news/4687299-widepoint-names-zeesuon-grace-park-as-cfo",
+    "at": "2026-12-29T12:26-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Altria: A Capital Return Play For 2027",
+    "url": "https://seekingalpha.com/article/4980901-altria-a-capital-return-play-for-2027",
+    "at": "2026-12-29T12:26-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "MO"
+    ],
+    "author": null
+   },
+   {
+    "title": "Anthropic: The IPO Rally Could End Badly",
+    "url": "https://seekingalpha.com/article/4980900-anthropic-the-ipo-rally-could-end-badly",
+    "at": "2026-12-29T12:22-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ANT"
+    ],
+    "author": null
+   },
+   {
+    "title": "Procure Space ETF declares $0.0214 dividend",
+    "url": "https://seekingalpha.com/news/4687298-procure-space-etf-declares-0_0214-dividend",
+    "at": "2026-12-29T12:21-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Micron: It's Not Just Slowing Growth That's The Problem, It's Why",
+    "url": "https://seekingalpha.com/article/4980899-micron-its-not-just-slowing-growth-thats-the-problem-its-why",
+    "at": "2026-12-29T12:21-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "MU",
+     "MU:CA",
+     "ZMIC:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation",
+    "url": "https://seekingalpha.com/article/4980898-the-stock-market-faces-a-steep-decline-in-2027-as-the-fed-fights-inflation",
+    "at": "2026-12-29T12:18-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "AFMC",
+     "AFSM",
+     "ARKK",
+     "AVUV",
+     "BAPR",
+     "IVOO"
+    ],
+    "author": null
+   },
+   {
+    "title": "SPDR Bridgewater All Weather ETF declares annual distribution of $1.600776",
+    "url": "https://seekingalpha.com/news/4687297-spdr-bridgewater-all-weather-etf-declares-annual-distribution-of-1600776",
+    "at": "2026-12-29T12:16-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "TKO Group: Looking To Get WWE Off The Mat In 2027",
+    "url": "https://seekingalpha.com/article/4980897-tko-group-looking-to-get-wwe-off-the-mat-in-2027",
+    "at": "2026-12-29T12:16-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "TKO"
+    ],
+    "author": null
+   },
+   {
+    "title": "SPDR Galaxy Transformative Tech Accelerators ETF declares annual distribution of $0.127586",
+    "url": "https://seekingalpha.com/news/4687296-spdr-galaxy-transformative-tech-accelerators-etf-declares-annual-distribution-of-0127586",
+    "at": "2026-12-29T12:13-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "2027 Market Outlook: Rate Hikes, AI Bubble, And War Could Flatten S&P 500",
+    "url": "https://seekingalpha.com/article/4980821-2027-market-outlook-rate-hikes-ai-bubble-and-war-could-flatten-s-and-p-500",
+    "at": "2026-12-29T12:12-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SPY",
+     "DIA",
+     "QQQ",
+     "IVV",
+     "VOO",
+     "IWM"
+    ],
+    "author": null
+   },
+   {
+    "title": "Nike: After Years Of Price Decline, Valuation Shoe Now Fits (Rating Upgrade)",
+    "url": "https://seekingalpha.com/article/4980896-nike-after-years-of-price-decline-valuation-shoe-now-fits-rating-upgrade",
+    "at": "2026-12-29T12:11-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "NKE",
+     "NKE:CA",
+     "ONON",
+     "DECK",
+     "ADDYY",
+     "LULU"
+    ],
+    "author": null
+   },
+   {
+    "title": "SPDR Galaxy Hedged Digital Asset Ecosystem ETF declares annual distribution of $0.130796",
+    "url": "https://seekingalpha.com/news/4687295-spdr-galaxy-hedged-digital-asset-ecosystem-etf-declares-annual-distribution-of-0130796",
+    "at": "2026-12-29T12:10-05:00",
     "kind": "news",
     "symbols": [],
     "author": null
@@ -501,22 +635,6 @@
     "symbols": [
      "DJCO"
     ],
-    "author": null
-   },
-   {
-    "title": "SpaceX stock jumps as it seeks approval for satellite network to bring internet to the Moon",
-    "url": "https://seekingalpha.com/news/4687289-spacex-stock-jumps-as-it-seeks-approval-for-satellite-network-to-bring-internet-to-the-moon",
-    "at": "2026-12-29T11:52-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Johnson & Johnson says it is moving forward with $5.5B talc settlement",
-    "url": "https://seekingalpha.com/news/4687288-johnson-johnson-says-moving-forward-with-55b-talc-settlement",
-    "at": "2026-12-29T11:51-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -552,22 +670,6 @@
     "author": null
    },
    {
-    "title": "Marelli moves closer to Chapter 11 exit after court approval",
-    "url": "https://seekingalpha.com/news/4687276-marelli-moves-closer-to-chapter-11-exit-after-court-approval",
-    "at": "2026-12-29T11:36-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "U.S. equities inch lower on the holiday-shortened week",
-    "url": "https://seekingalpha.com/news/4687239-us-equities-are-muted-on-the-holiday-shortened-week",
-    "at": "2026-12-29T11:35-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "AMD: A Broader AI Opportunity Makes The Pullback Attractive",
     "url": "https://seekingalpha.com/article/4980889-amd-a-broader-ai-opportunity-makes-the-pullback-attractive",
     "at": "2026-12-29T11:35-05:00",
@@ -579,90 +681,6 @@
      "AMD",
      "AMD:CA",
      "ZAMD:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "RTX: Defies Gravity Thanks To Multi-Year Defense/Commercial Tailwinds - Reiterate Hold",
-    "url": "https://seekingalpha.com/article/4980735-rtx-defies-gravity-thanks-to-multi-year-defense-commercial-tailwinds-reiterate-hold",
-    "at": "2026-12-29T11:30-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "RTX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Alibaba: Suffers AI Success As Quick Commerce Headwinds Lift - Contrarian Buy",
-    "url": "https://seekingalpha.com/article/4980888-alibaba-suffers-ai-success-as-quick-commerce-headwinds-lift-contrarian-buy",
-    "at": "2026-12-29T11:30-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "BABA"
-    ],
-    "author": null
-   },
-   {
-    "title": "Mortgage rates are set to close 2026 above 7% as the housing market stalls",
-    "url": "https://seekingalpha.com/news/4687286-mortgage-rates-are-set-to-close-2026-above-7-as-housing-market-stalls",
-    "at": "2026-12-29T11:28-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "SpaceX Is Playing A Different Game In AI",
-    "url": "https://seekingalpha.com/article/4980886-spacex-is-playing-a-different-game-in-ai",
-    "at": "2026-12-29T11:25-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "SPCX"
-    ],
-    "author": null
-   },
-   {
-    "title": "Watts Water Technologies: Data Center Drive Growth As Construction Softens",
-    "url": "https://seekingalpha.com/article/4980885-watts-water-technologies-data-center-drive-growth-as-construction-softens",
-    "at": "2026-12-29T11:20-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "WTS"
-    ],
-    "author": null
-   },
-   {
-    "title": "Discovery Mining: A Record Quarter At A Gold Price That Has Passed - Sell",
-    "url": "https://seekingalpha.com/article/4980884-discovery-mining-a-record-quarter-at-a-gold-price-that-has-passed-sell",
-    "at": "2026-12-29T11:18-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "DSVSF",
-     "DSV:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "Sandisk: NAND Price Risks Offset By High Backlog And Compressed Valuation",
-    "url": "https://seekingalpha.com/article/4980883-sandisk-nand-price-risks-offset-by-high-backlog-and-compressed-valuation",
-    "at": "2026-12-29T11:18-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "MU",
-     "SKHY",
-     "MU:CA",
-     "ZMIC:CA",
-     "SNDK",
-     "SNDK:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "NNN REIT: 6% Yield From A Dividend Aristocrat In Plain Sight",
-    "url": "https://seekingalpha.com/article/4980749-nnn-reit-6-percent-yield-from-a-dividend-aristocrat-in-plain-sight",
-    "at": "2026-12-29T11:15-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "NNN"
     ],
     "author": null
    }
@@ -725,28 +743,28 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-29T12:08:32-05:00"
+  "lastGood": "2026-12-29T12:38:42-05:00"
  },
  "digest": {
   "date": "2026-12-29",
   "title": "Daily brief — Tuesday, December 29, 2026",
-  "generatedAt": "2026-12-29T12:08-05:00",
+  "generatedAt": "2026-12-29T12:38-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -0.32%, Nasdaq 100 -0.28%, Dow -0.13%, Russell 2000 -0.23%. VIX 15.7; 10-yr yield 5.07% (+3 bp); WTI $79.65 (-0.30%); gold $3,566 (-1.04%). "
+    "text": "S&P 500 -0.38%, Nasdaq 100 -0.40%, Dow -0.15%, Russell 2000 -0.27%. VIX 15.8; 10-yr yield 5.06% (+2 bp); WTI $79.25 (-0.80%); gold $3,569 (-0.95%). "
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $736.18) is 0.2% below its 200-day average ($737.40). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $735.77) is 0.2% below its 200-day average ($737.40). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,347.68 (+5.30% vs the previous close); cash $1,167.42; 5 positions, leverage 2.35x. Best holding today: IONQ +10.25%; weakest: HDB -0.62%."
+    "text": "Net value $2,363.87 (+6.03% vs the previous close); cash $1,167.42; 5 positions, leverage 2.33x. Best holding today: IONQ +9.96%; weakest: HDB -0.73%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Earnings (8), Policy & politics (6), Energy (6), AI & chips (5)."
+    "text": "Earnings (9), Energy (8), Policy & politics (5), AI & chips (4)."
    },
    {
     "head": "Upcoming earnings (next 3 weeks)",
@@ -754,6 +772,26 @@
    }
   ],
   "headlines": [
+   {
+    "title": "Update: US Equity Indexes Fall Amid Thin Trading Volumes, Higher Treasury Yields",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-170038085.html",
+    "publisher": "MT Newswires",
+    "at": "2026-12-29T12:00-05:00",
+    "summary": "(Updates with index/price moves and company news from the first paragraph.) US equity indexes sli",
+    "tags": [
+     "Fed & rates"
+    ]
+   },
+   {
+    "title": "US Airstrike on Cuba Could Affect Stocks, Oil Prices and Retirement Accounts - What Experts Say",
+    "url": "https://moneylion.com/trending/money/us-airstrike-cuba-affect-stocks-oil-retirement-experts-say",
+    "publisher": "MoneyLion",
+    "at": "2026-12-29T12:00-05:00",
+    "summary": "The U.S.",
+    "tags": [
+     "Energy"
+    ]
+   },
    {
     "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
     "url": "https://finance.yahoo.com/energy/articles/hormuz-tensions-keep-brent-above-161500478.html",
@@ -766,32 +804,13 @@
     ]
    },
    {
-    "title": "Oil Majors 'Best Way' to Gain Upstream Exposure Amid Expectations of Lower Crude Prices, TPH Says",
-    "url": "https://finance.yahoo.com/energy/articles/oil-majors-apos-best-way-155848400.html",
-    "publisher": "MT Newswires",
-    "at": "2026-12-29T10:58-05:00",
-    "summary": "Global oil majors remain the \"best way\" to gain exposure to upstream oil operations amid expectation",
+    "title": "Can Valero's Feedstock Flexibility Drive Stronger Profitability?",
+    "url": "https://finance.yahoo.com/energy/articles/valeros-feedstock-flexibility-drive-stronger-160400406.html",
+    "publisher": "Zacks",
+    "at": "2026-12-29T11:04-05:00",
+    "summary": "VLO's Gulf Coast network and heavy sour crude capabilities position it to benefit from wider crude discounts.",
     "tags": [
-     "Energy"
-    ]
-   },
-   {
-    "title": "Too Late To Buy ConocoPhillips After A 55% Year?",
-    "url": "https://www.trefis.com/stock/cop/articles/639907/too-late-to-buy-conocophillips-after-a-55-year/2026-12-29",
-    "publisher": "Trefis",
-    "at": "2026-12-29T10:15-05:00",
-    "summary": "If you own ConocoPhillips, the oil and gas producer, you may wonder whether it is too late to buy more.",
-    "tags": [
-     "Energy"
-    ]
-   },
-   {
-    "title": "Oil Prices Stable  Tuesday Morning Despite Attacks on Oil Tankers in The Middle East",
-    "url": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-stable-tuesday-morning-150914267.html",
-    "publisher": "MT Newswires",
-    "at": "2026-12-29T10:09-05:00",
-    "summary": "Oil prices were relatively flat Tuesday morning despite several reports of attacks on oil tankers in",
-    "tags": [
+     "Earnings",
      "Energy"
     ]
    }
@@ -799,21 +818,21 @@
   "movers": [
    {
     "ticker": "IONQ",
-    "changePct": 10.25,
+    "changePct": 9.96,
     "title": "Why IonQ Stock Jumped Today",
     "url": "https://www.fool.com/investing/2026/12/29/why-ionq-stock-jumped-today/",
     "publisher": "Motley Fool"
    },
    {
     "ticker": "YOU",
-    "changePct": 3.51,
+    "changePct": 2.31,
     "title": "What Next For Clear Secure Stock After The Jump?",
     "url": "https://www.trefis.com/stock/you/articles/639828/what-next-for-clear-secure-stock-after-the-jump/2026-12-29",
     "publisher": "Trefis"
    },
    {
     "ticker": "HDB",
-    "changePct": -0.62,
+    "changePct": -0.73,
     "title": null,
     "url": null,
     "publisher": null
