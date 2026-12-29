@@ -139,7 +139,7 @@
   }
  },
  "portfolio": {
-  "cash": 1167.42,
+  "cash": 107.51,
   "positions": [
    {
     "stopMode": "day",
@@ -151,16 +151,16 @@
     "shares": 6.3316,
     "avgCost": 176.063,
     "costBasis": 1114.76,
-    "lastPrice": 175.03,
-    "lastPriceAt": "2026-12-29T12:40:00-05:00",
+    "lastPrice": 175.105,
+    "lastPriceAt": "2026-12-29T12:50:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:40 ET)",
+     "title": "Yahoo Finance 5 dk mum (12:50 ET)",
      "url": "https://finance.yahoo.com/quote/NSIT/"
     },
-    "marketValue": 1108.22,
-    "exposure": 1108.22,
-    "unrealized": -6.54,
-    "unrealizedPct": -0.59,
+    "marketValue": 1108.69,
+    "exposure": 1108.69,
+    "unrealized": -6.07,
+    "unrealizedPct": -0.54,
     "openedAt": "2026-12-29",
     "openedTs": "2026-12-29T09:30:00-05:00",
     "lastAddDate": "2026-12-29",
@@ -195,8 +195,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 55.41,
-    "lastBarTs": "2026-12-29T12:40:00-05:00"
+    "maintReq": 55.43,
+    "lastBarTs": "2026-12-29T12:50:00-05:00"
    },
    {
     "stopMode": "day",
@@ -208,16 +208,16 @@
     "shares": 40.3116,
     "avgCost": 27.6538,
     "costBasis": 1114.77,
-    "lastPrice": 27.865,
-    "lastPriceAt": "2026-12-29T12:45:00-05:00",
+    "lastPrice": 27.875,
+    "lastPriceAt": "2026-12-29T12:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (12:55 ET)",
      "url": "https://finance.yahoo.com/quote/HDB/"
     },
-    "marketValue": 1123.28,
-    "exposure": 1123.28,
-    "unrealized": 8.51,
-    "unrealizedPct": 0.76,
+    "marketValue": 1123.69,
+    "exposure": 1123.69,
+    "unrealized": 8.92,
+    "unrealizedPct": 0.8,
     "openedAt": "2026-12-29",
     "openedTs": "2026-12-29T09:35:00-05:00",
     "lastAddDate": "2026-12-29",
@@ -252,8 +252,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 56.16,
-    "lastBarTs": "2026-12-29T12:45:00-05:00"
+    "maintReq": 56.18,
+    "lastBarTs": "2026-12-29T12:55:00-05:00"
    },
    {
     "stopMode": "day",
@@ -265,16 +265,16 @@
     "shares": 4.1334,
     "avgCost": 269.6948,
     "costBasis": 1114.76,
-    "lastPrice": 271.53,
-    "lastPriceAt": "2026-12-29T12:45:00-05:00",
+    "lastPrice": 271.33,
+    "lastPriceAt": "2026-12-29T12:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (12:55 ET)",
      "url": "https://finance.yahoo.com/quote/NXPI/"
     },
-    "marketValue": 1122.34,
-    "exposure": 1122.34,
-    "unrealized": 7.58,
-    "unrealizedPct": 0.68,
+    "marketValue": 1121.52,
+    "exposure": 1121.52,
+    "unrealized": 6.76,
+    "unrealizedPct": 0.61,
     "openedAt": "2026-12-29",
     "openedTs": "2026-12-29T09:35:00-05:00",
     "lastAddDate": "2026-12-29",
@@ -309,70 +309,8 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 56.12,
-    "lastBarTs": "2026-12-29T12:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "IONQ",
-    "name": "IonQ, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 32.8707,
-    "avgCost": 33.9137,
-    "costBasis": 1114.77,
-    "lastPrice": 32.36,
-    "lastPriceAt": "2026-12-29T12:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
-     "url": "https://finance.yahoo.com/quote/IONQ/"
-    },
-    "marketValue": -1063.7,
-    "exposure": 1063.7,
-    "unrealized": 51.07,
-    "unrealizedPct": 4.58,
-    "openedAt": "2026-12-29",
-    "openedTs": "2026-12-29T09:35:00-05:00",
-    "lastAddDate": "2026-12-29",
-    "stopPrice": null,
-    "extremeSinceEntry": 33.93069839477539,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): IONQ (IonQ, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%8,26, son 20 gün +%18,3, 200 günlük ortalamanın altında; haber: Endekse giriş. Büyüklük hesabın 0,50 katı (1.114,77 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 32.218,
-    "exitDate": "2026-12-29",
-    "rank": 1,
-    "pick": {
-     "t": "IONQ",
-     "n": "IonQ, Inc.",
-     "ex": "N",
-     "cap": 13.69,
-     "dv": 985.2,
-     "prevClose": 29.55,
-     "ref": 31.99,
-     "gap": 0.08257,
-     "mom": 0.18342,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.08257,
-     "headline": {
-      "title": "IonQ Soars 6% After Hours on S&P MidCap 400 Index Inclusion",
-      "url": "https://www.tikr.com/blog/ionq-soars-6-after-hours-on-sp-midcap-400-index-inclusion?ref=yahoofinance&tlnk=yf-261228-m2548p2q",
-      "publisher": "TIKR",
-      "at": "2026-12-29T00:15:43+00:00"
-     },
-     "cat": "Endekse giriş",
-     "kind": "soft",
-     "why": "Açılış boşluk +%8,26, son 20 gün +%18,3, 200 günlük ortalamanın altında; haber: Endekse giriş",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 53.18,
-    "lastBarTs": "2026-12-29T12:45:00-05:00"
+    "maintReq": 56.08,
+    "lastBarTs": "2026-12-29T12:55:00-05:00"
    },
    {
     "stopMode": "day",
@@ -384,16 +322,16 @@
     "shares": 18.2496,
     "avgCost": 61.0844,
     "costBasis": 1114.77,
-    "lastPrice": 59.615,
-    "lastPriceAt": "2026-12-29T12:45:00-05:00",
+    "lastPrice": 59.645,
+    "lastPriceAt": "2026-12-29T12:55:00-05:00",
     "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (12:45 ET)",
+     "title": "Yahoo Finance 5 dk mum (12:55 ET)",
      "url": "https://finance.yahoo.com/quote/YOU/"
     },
-    "marketValue": -1087.95,
-    "exposure": 1087.95,
-    "unrealized": 26.82,
-    "unrealizedPct": 2.41,
+    "marketValue": -1088.5,
+    "exposure": 1088.5,
+    "unrealized": 26.27,
+    "unrealizedPct": 2.36,
     "openedAt": "2026-12-29",
     "openedTs": "2026-12-29T09:35:00-05:00",
     "lastAddDate": "2026-12-29",
@@ -428,45 +366,45 @@
      "taken": true
     },
     "borrowRate": 0.0,
-    "maintReq": 54.4,
-    "lastBarTs": "2026-12-29T12:45:00-05:00"
+    "maintReq": 54.42,
+    "lastBarTs": "2026-12-29T12:55:00-05:00"
    }
   ],
-  "realizedPL": -668.54,
+  "realizedPL": -613.68,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 166.5392,
-   "commission": 90.97,
+   "slippage": 167.0684,
+   "commission": 91.32,
    "fees": 5.61,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3353.84,
-  "shortValue": 2151.65,
-  "positionsValue": 1202.2,
-  "totalValue": 2369.62,
-  "grossExposure": 5505.49,
-  "netExposure": 1202.2,
-  "leverage": 2.323,
-  "maintenanceReq": 275.27,
-  "marginBuffer": 2094.35,
-  "regTInitialReq": 550.55,
-  "regTExcess": 1819.07,
-  "buyingPower": 18190.71,
+  "longValue": 3353.9,
+  "shortValue": 1088.5,
+  "positionsValue": 2265.4,
+  "totalValue": 2372.91,
+  "grossExposure": 4442.39,
+  "netExposure": 2265.4,
+  "leverage": 1.872,
+  "maintenanceReq": 222.11,
+  "marginBuffer": 2150.8,
+  "regTInitialReq": 444.24,
+  "regTExcess": 1928.67,
+  "buyingPower": 19286.71,
   "marginEligible": true,
-  "closeoutMovePct": 38.04,
+  "closeoutMovePct": 48.42,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -630.38,
-  "totalPLPct": -21.01,
-  "twrPct": -21.01,
-  "asOf": "2026-12-29T12:48:22-05:00",
-  "benchmarkPrice": 735.83,
-  "benchmarkValue": 3045.02,
-  "benchmarkTwrPct": 1.5
+  "totalPL": -627.09,
+  "totalPLPct": -20.9,
+  "twrPct": -20.9,
+  "asOf": "2026-12-29T12:58:25-05:00",
+  "benchmarkPrice": 736.01,
+  "benchmarkValue": 3045.77,
+  "benchmarkTwrPct": 1.53
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -481,9 +419,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 676.28,
-   "at": "2026-12-29T12:45:00-05:00",
-   "ddPct": -10.98,
+   "price": 676.31,
+   "at": "2026-12-29T12:55:00-05:00",
+   "ddPct": -10.97,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -530,7 +468,7 @@
     "2026-12-29"
    ]
   },
-  "lastRunAt": "2026-12-29T12:48:22-05:00",
+  "lastRunAt": "2026-12-29T12:58:25-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-29",
@@ -11497,6 +11435,46 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261229-08",
+   "ts": "2026-12-29T12:58:25-05:00",
+   "date": "2026-12-29",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "IONQ",
+   "name": "IONQ",
+   "kind": "Hisse",
+   "shares": 32.8707,
+   "quotePrice": 32.218,
+   "quoteAt": "2026-12-29T12:50:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 32.2341,
+   "value": 1059.56,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (12:50 ET)",
+    "url": "https://finance.yahoo.com/quote/IONQ/"
+   },
+   "reason": "Kâr hedefi: IONQ girişten %5 düştü (33,91 $ → 32,22 $); pozisyon %15 kârla kapatıldı.",
+   "rule": "günlük 3+3 kâr hedefi",
+   "sources": [
+    {
+     "title": "Yahoo Finance: IONQ",
+     "url": "https://finance.yahoo.com/quote/IONQ/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-29",
+   "by": "bot",
+   "realizedPL": 54.86,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -11817,51 +11795,44 @@
   },
   {
    "date": "2026-12-29",
-   "at": "2026-12-29T12:48:22-05:00",
-   "totalValue": 2369.62,
-   "cash": 1167.42,
-   "positionsValue": 1202.2,
-   "plPct": -21.01,
-   "twrPct": -21.01,
+   "at": "2026-12-29T12:58:25-05:00",
+   "totalValue": 2372.91,
+   "cash": 107.51,
+   "positionsValue": 2265.4,
+   "plPct": -20.9,
+   "twrPct": -20.9,
    "netDeposits": 3000.0,
-   "leverage": 2.323,
-   "benchmarkPrice": 735.83,
-   "benchmarkValue": 3045.02,
-   "qqqPrice": 676.2801,
+   "leverage": 1.872,
+   "benchmarkPrice": 736.01,
+   "benchmarkValue": 3045.77,
+   "qqqPrice": 676.31,
    "holdings": [
     {
      "ticker": "NSIT",
      "side": "long",
-     "value": 1108.22,
-     "u": -6.54,
+     "value": 1108.69,
+     "u": -6.07,
      "play": "dayLong"
     },
     {
      "ticker": "HDB",
      "side": "long",
-     "value": 1123.28,
-     "u": 8.51,
+     "value": 1123.69,
+     "u": 8.92,
      "play": "dayLong"
     },
     {
      "ticker": "NXPI",
      "side": "long",
-     "value": 1122.34,
-     "u": 7.58,
+     "value": 1121.52,
+     "u": 6.76,
      "play": "dayLong"
-    },
-    {
-     "ticker": "IONQ",
-     "side": "short",
-     "value": -1063.7,
-     "u": 51.07,
-     "play": "dayShort"
     },
     {
      "ticker": "YOU",
      "side": "short",
-     "value": -1087.95,
-     "u": 26.82,
+     "value": -1088.5,
+     "u": 26.27,
      "play": "dayShort"
     }
    ]
@@ -31744,6 +31715,111 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,32x, SPY −%0,37; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-29T12:53:25-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 736.08,
+    "spyChangePct": -0.34,
+    "qqqChangePct": -0.32,
+    "totalValue": 2372.17,
+    "benchmarkValue": 3046.06,
+    "leverage": 2.319,
+    "marginBuffer": 2097.08,
+    "positions": [
+     {
+      "ticker": "NSIT",
+      "side": "long",
+      "price": 175.105,
+      "dayChangePct": -0.46,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HDB",
+      "side": "long",
+      "price": 27.865,
+      "dayChangePct": -0.77,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NXPI",
+      "side": "long",
+      "price": 271.3,
+      "dayChangePct": -0.24,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "IONQ",
+      "side": "short",
+      "price": 32.265,
+      "dayChangePct": 9.11,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "YOU",
+      "side": "short",
+      "price": 59.62,
+      "dayChangePct": 2.58,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,32x, SPY −%0,34; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-29T12:58:25-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 736.01,
+    "spyChangePct": -0.35,
+    "qqqChangePct": -0.35,
+    "totalValue": 2372.91,
+    "benchmarkValue": 3045.77,
+    "leverage": 1.872,
+    "marginBuffer": 2150.8,
+    "positions": [
+     {
+      "ticker": "NSIT",
+      "side": "long",
+      "price": 175.105,
+      "dayChangePct": -0.46,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HDB",
+      "side": "long",
+      "price": 27.875,
+      "dayChangePct": -0.73,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "NXPI",
+      "side": "long",
+      "price": 271.33,
+      "dayChangePct": -0.23,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "YOU",
+      "side": "short",
+      "price": 59.645,
+      "dayChangePct": 2.62,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [
+     "IONQ short kapatıldı (1.059,56 $)"
+    ]
    }
   ]
  },
@@ -42520,8 +42596,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 96.58,
-   "shortTermRealized": -668.54,
+   "commissions": 96.93,
+   "shortTermRealized": -613.68,
    "washDisallowed": 186.12
   }
  },
@@ -42798,9 +42874,9 @@
    "last": "2026-12-28"
   },
   "dayShort": {
-   "closed": 64,
-   "wins": 32,
-   "pl": -120.18,
+   "closed": 65,
+   "wins": 33,
+   "pl": -65.32,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-29"
@@ -42810,7 +42886,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-29T12:48:22-05:00",
+  "asOf": "2026-12-29T12:58:25-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -42912,20 +42988,20 @@
   "daysElapsed": 22,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -21.01,
-  "spyReturnPct": 1.5,
-  "excessPct": -22.51,
+  "returnPct": -20.9,
+  "spyReturnPct": 1.53,
+  "excessPct": -22.43,
   "maxDrawdownPct": -30.06,
   "maxDrawdownAt": "2026-12-28T09:42:06-05:00",
-  "drawdownNowPct": -24.8,
+  "drawdownNowPct": -24.7,
   "trades": {
-   "closed": 127,
-   "wins": 61,
-   "winRatePct": 48.0,
-   "avgWin": 33.5,
+   "closed": 128,
+   "wins": 62,
+   "winRatePct": 48.4,
+   "avgWin": 33.85,
    "avgLoss": -41.09,
-   "profitFactor": 0.75,
-   "realizedPL": -668.54
+   "profitFactor": 0.77,
+   "realizedPL": -613.68
   },
   "monthly": [
    {
@@ -42936,9 +43012,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -21.09,
-    "spyPct": 0.52,
-    "excessPct": -21.61
+    "returnPct": -20.98,
+    "spyPct": 0.54,
+    "excessPct": -21.52
    }
   ],
   "uptime": {
@@ -42956,7 +43032,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -22.51,
+    "value": -22.43,
     "unit": "pct"
    },
    {
