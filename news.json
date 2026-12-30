@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-30T14:10:04-05:00",
+ "asOf": "2026-12-30T14:40:17-05:00",
  "sections": [
   {
    "ticker": "HDB",
    "name": "HDFC Bank Limited",
    "role": "long",
-   "dayChangePct": -2.13,
-   "unrealizedPct": 0.04,
+   "dayChangePct": -2.15,
+   "unrealizedPct": 0.02,
    "items": [
     {
      "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
@@ -30,8 +30,8 @@
    "ticker": "SN",
    "name": "SharkNinja, Inc.",
    "role": "long",
-   "dayChangePct": -1.5,
-   "unrealizedPct": -2.45,
+   "dayChangePct": -1.8,
+   "unrealizedPct": -2.76,
    "items": [
     {
      "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
@@ -57,8 +57,8 @@
    "ticker": "RYAN",
    "name": "Ryan Specialty Holdings, Inc.",
    "role": "long",
-   "dayChangePct": -1.59,
-   "unrealizedPct": -1.16,
+   "dayChangePct": -1.48,
+   "unrealizedPct": -1.04,
    "items": [
     {
      "title": "Here's Why Investors Should Hold Ryan Specialty Stock for Now",
@@ -76,8 +76,8 @@
    "ticker": "BB",
    "name": "BlackBerry Limited",
    "role": "short",
-   "dayChangePct": 11.87,
-   "unrealizedPct": -4.5,
+   "dayChangePct": 10.58,
+   "unrealizedPct": -3.3,
    "items": [
     {
      "title": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
@@ -123,8 +123,8 @@
    "ticker": "BMNR",
    "name": "BitMine Immersion Technologies, Inc.",
    "role": "short",
-   "dayChangePct": -1.1,
-   "unrealizedPct": 3.51,
+   "dayChangePct": -2.0,
+   "unrealizedPct": 4.39,
    "items": [
     {
      "title": "Bitmine Is Down 63% From Its January High. What Will It Take to Get Back to $34?",
@@ -167,9 +167,19 @@
    "ticker": "CRWD",
    "name": "CrowdStrike Holdings, Inc.",
    "role": "short",
-   "dayChangePct": 4.02,
-   "unrealizedPct": 0.63,
+   "dayChangePct": 3.18,
+   "unrealizedPct": 1.43,
    "items": [
+    {
+     "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+     "summary": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping.",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html",
+     "at": "2026-12-30T14:11-05:00",
+     "tags": [
+      "AI & chips"
+     ]
+    },
     {
      "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
      "summary": "Investing.com -- The cyberattack thesis has real support, but the ETF screen shows the trade is crowded. Every major cybersecurity ETF has a 14-day RSI between roughly 72 and 76. RSI above 70 is conventionally read as overbought.",
@@ -194,16 +204,6 @@
      "at": "2026-12-30T13:02-05:00",
      "tags": [
       "AI & chips"
-     ]
-    },
-    {
-     "title": "CrowdStrike Is Up 128.7% in 2026 and Michael Burry Is Short: Take Profits, or Buy More?",
-     "summary": "Key TakeawaysCrowdStrike is up 128. 7% in 2026, trailing Palo Alto Networks’ 183.",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/crowdstrike-is-up-128-7-in-2026-and-michael-burry-is-short-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-37cgxxcj",
-     "at": "2026-12-30T12:40-05:00",
-     "tags": [
-      "Earnings"
      ]
     }
    ]
@@ -347,6 +347,28 @@
  ],
  "market": [
   {
+   "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why  Fed Rate Hike Breather Could Be The Key",
+   "summary": "JPMorgan expects gold to climb to $4,500 per ounce by Q4 2027, driven by lower crude prices and an eventual Fed pause.",
+   "publisher": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-expects-gold-silver-to-recover-after-crashing-to-multi-year-lows-why-fed-rate-hike-breather-could-be-the-key/cNdzBfmRaQC",
+   "at": "2026-12-30T14:19-05:00",
+   "tags": [
+    "Fed & rates",
+    "Energy"
+   ]
+  },
+  {
+   "title": "Oil Refiners Poised for 'Above-Midcycle' Profitability in 2027 Amid Supply Disruptions, TPH Says",
+   "summary": "US oil refiners are expected to see \"above-midcycle\" profitability in 2027 as ongoing conflicts in R",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/energy/articles/oil-refiners-poised-apos-above-191012873.html",
+   "at": "2026-12-30T14:10-05:00",
+   "tags": [
+    "Earnings",
+    "Energy"
+   ]
+  },
+  {
    "title": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
    "summary": "(Updates with economic data, recent oil price movement, world markets' overview, and corporate stock",
    "publisher": "MT Newswires",
@@ -354,16 +376,6 @@
    "at": "2026-12-30T13:49-05:00",
    "tags": [
     "Energy"
-   ]
-  },
-  {
-   "title": "Equities Fall Intraday as Markets Await Fed Minutes",
-   "summary": "US benchmark equity indexes were lower intraday ahead of the release of the minutes of the Federal R",
-   "publisher": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html",
-   "at": "2026-12-30T13:25-05:00",
-   "tags": [
-    "Fed & rates"
    ]
   },
   {
@@ -428,28 +440,6 @@
    ]
   },
   {
-   "title": "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal",
-   "summary": "Oil falls nearly 9%, airline stocks rally and Bitcoin crosses $49,000 as Trump hints at an end to the Ukraine war. What should investors expect next?",
-   "publisher": "BeInCrypto",
-   "url": "https://beincrypto.com/trump-ukraine-peace-oil-airline-stocks-bitcoin/?utm_source=yahoo&utm_medium=syndication",
-   "at": "2026-12-30T12:01-05:00",
-   "tags": [
-    "Policy & politics",
-    "Energy"
-   ]
-  },
-  {
-   "title": "Nigeria central bank sees faster growth, lower inflation in 2027",
-   "summary": "By MacDonald Dzirutwe LAGOS, Dec 30 (Reuters) - Nigeria's central bank expects economic growth to rise to 5.13% in 2027 from an estimated 4.63% this year, supported by higher oil production, domestic",
-   "publisher": "Reuters",
-   "url": "https://finance.yahoo.com/economy/policy/articles/nigeria-central-bank-sees-faster-165356359.html",
-   "at": "2026-12-30T11:53-05:00",
-   "tags": [
-    "Fed & rates",
-    "Energy"
-   ]
-  },
-  {
    "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
    "summary": "Cybersecurity stocks were among the top gainers on Wednesday after Alphabet disclosed a breach involving its Gemini AI models a day ago.",
    "publisher": "Stocktwits",
@@ -470,10 +460,20 @@
    "tags": [
     "Fed & rates"
    ]
+  },
+  {
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
+   "summary": "Wall Street opened flat, but the calm hides a nine-day bond selloff and a Fed that keeps tightening. One afternoon release could decide who pays the price, from small caps to energy giants.",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/30/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning/",
+   "at": "2026-12-30T09:50-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-30T14:10:04-05:00",
+  "asOf": "2026-12-30T14:40:17-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -483,6 +483,97 @@
    "Tüm yazılar": 30
   },
   "market": [
+   {
+    "title": "Oklo: The $3 Billion Illusion",
+    "url": "https://seekingalpha.com/article/4981153-oklo-the-3-billion-illusion",
+    "at": "2026-12-30T14:31-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "LEU",
+     "META",
+     "META:CA",
+     "ZMET:CA",
+     "OKLO"
+    ],
+    "author": null
+   },
+   {
+    "title": "Quantum-Si: One Proteus Costs Twice What The Company Earned Last Quarter",
+    "url": "https://seekingalpha.com/article/4981152-quantum-si-one-proteus-costs-twice-what-the-company-earned-last-quarter",
+    "at": "2026-12-30T14:30-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "QSI",
+     "TMO",
+     "NAUT",
+     "TMO:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "Etsy: The Turnaround Is Real, The Discount Isn't",
+    "url": "https://seekingalpha.com/article/4981151-etsy-the-turnaround-is-real-the-discount-isnt",
+    "at": "2026-12-30T14:30-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ETSY"
+    ],
+    "author": null
+   },
+   {
+    "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside",
+    "url": "https://seekingalpha.com/news/4687699-fomc-minutes-show-almost-all-but-not-all-officials-see-inflation-risks-tilted-to-upside",
+    "at": "2026-12-30T14:26-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Thrown Out With The Sector: 3 Quant Strong Buy Stocks",
+    "url": "https://seekingalpha.com/article/4981150-thrown-out-with-the-sector-3-quant-strong-buy-stocks",
+    "at": "2026-12-30T14:22-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "WDC",
+     "SHG",
+     "GLNCY",
+     "GLCNF"
+    ],
+    "author": null
+   },
+   {
+    "title": "Ensysce Biosciences, Inc. (ENSC) Shareholder/Analyst Call Prepared Remarks Transcript",
+    "url": "https://seekingalpha.com/article/4981155-ensysce-biosciences-inc-ensc-shareholder-analyst-call-prepared-remarks-transcript",
+    "at": "2026-12-30T14:18-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ENSC"
+    ],
+    "author": null
+   },
+   {
+    "title": "Healthcare Stocks: 2027 Outlook",
+    "url": "https://seekingalpha.com/article/4981149-healthcare-stocks-2027-outlook",
+    "at": "2026-12-30T14:13-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "LLY",
+     "NVO",
+     "MRK",
+     "AZN",
+     "RHHBY",
+     "VRTX"
+    ],
+    "author": null
+   },
+   {
+    "title": "SLB shares on track to snap nine-session winning streak",
+    "url": "https://seekingalpha.com/news/4687698-slb-shares-on-track-to-snap-nine-session-winning-streak",
+    "at": "2026-12-30T14:12-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
    {
     "title": "GE Vernova: The Best Days Are Far From Over",
     "url": "https://seekingalpha.com/article/4981147-ge-vernova-the-best-days-are-far-from-over",
@@ -602,98 +693,6 @@
      "BFH.PR.C"
     ],
     "author": null
-   },
-   {
-    "title": "Commvault climbs 6% amid cybersecurity stocks’ advance after Google AI-code breach",
-    "url": "https://seekingalpha.com/news/4687696-commvault-climbs-6-percent-amid-cybersecurity-stocks-advance-after-google-ai-code-breach",
-    "at": "2026-12-30T13:23-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Skydance retreats 7% as major indices and media peers trade lower",
-    "url": "https://seekingalpha.com/news/4687695-skydance-retreats-7-percent-as-major-indices-and-media-peers-trade-lower",
-    "at": "2026-12-30T13:21-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "Gasoline Prices End 2026 At 10-Month Low",
-    "url": "https://seekingalpha.com/article/4981148-gasoline-prices-end-2026-10-month-low",
-    "at": "2026-12-30T13:15-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "UGA",
-     "USO",
-     "BNO",
-     "DBO",
-     "DBE",
-     "JJETF"
-    ],
-    "author": null
-   },
-   {
-    "title": "General Motors: Higher-Margin Pickups And Buybacks Could Drive EPS Growth",
-    "url": "https://seekingalpha.com/article/4981139-general-motors-higher-margin-pickups-and-buybacks-could-drive-eps-growth",
-    "at": "2026-12-30T13:13-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "GM"
-    ],
-    "author": null
-   },
-   {
-    "title": "NIE: The AI Recovery Will Drive Growth",
-    "url": "https://seekingalpha.com/article/4981138-nie-the-ai-recovery-will-drive-growth",
-    "at": "2026-12-30T13:09-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "NIE"
-    ],
-    "author": null
-   },
-   {
-    "title": "Chicago PMI Expands For Fourth Consecutive Month",
-    "url": "https://seekingalpha.com/article/4981143-chicago-pmi-expands-for-fourth-consecutive-month",
-    "at": "2026-12-30T12:55-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "AFMC",
-     "AFSM",
-     "ARKK",
-     "AVUV",
-     "BAPR",
-     "IVOO"
-    ],
-    "author": null
-   },
-   {
-    "title": "Sentiment Washout For Bitcoin?",
-    "url": "https://seekingalpha.com/article/4981140-sentiment-washout-for-bitcoin",
-    "at": "2026-12-30T12:40-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "BTC-USD",
-     "GBTC",
-     "BTG-USD",
-     "BCH-USD",
-     "BCHG",
-     "OBTC"
-    ],
-    "author": null
-   },
-   {
-    "title": "Kolibri Global Energy: One New Well Makes Me More Bullish",
-    "url": "https://seekingalpha.com/article/4981135-kolibri-global-energy-one-new-well-makes-me-more-bullish",
-    "at": "2026-12-30T12:36-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "KGEI",
-     "KEI:CA"
-    ],
-    "author": null
    }
   ],
   "tickers": [
@@ -788,35 +787,53 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-30T14:10:04-05:00"
+  "lastGood": "2026-12-30T14:40:17-05:00"
  },
  "digest": {
   "date": "2026-12-30",
   "title": "Daily brief — Wednesday, December 30, 2026",
-  "generatedAt": "2026-12-30T14:10-05:00",
+  "generatedAt": "2026-12-30T14:40-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -1.01%, Nasdaq 100 -1.02%, Dow -0.95%, Russell 2000 -1.60%. VIX 17.0; 10-yr yield 5.06% (-0 bp); WTI $76.98 (-2.47%); gold $3,529 (-1.00%). "
+    "text": "S&P 500 -1.23%, Nasdaq 100 -1.34%, Dow -1.14%, Russell 2000 -1.79%. VIX 17.3; 10-yr yield 5.05% (-1 bp); WTI $76.63 (-2.91%); gold $3,540 (-0.68%). "
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $728.83) is 1.2% below its 200-day average ($737.77). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $727.18) is 1.4% below its 200-day average ($737.77). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,317.59 (-2.06% vs the previous close); cash $2,364.10; 6 positions, leverage 3.05x. Best holding today: BB +11.87%; weakest: HDB -2.13%."
+    "text": "Net value $2,349.27 (-0.72% vs the previous close); cash $2,364.10; 6 positions, leverage 2.99x. Best holding today: BB +10.58%; weakest: HDB -2.15%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Energy (8), Fed & rates (6), AI & chips (5), Earnings (4)."
-   },
-   {
-    "head": "Upcoming earnings (next 3 weeks)",
-    "text": "BMNR (Jan 12), HDB (Jan 16)."
+    "text": "Energy (8), AI & chips (6), Fed & rates (6), Earnings (4)."
    }
   ],
   "headlines": [
+   {
+    "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why  Fed Rate Hike Breather Could Be The Key",
+    "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-expects-gold-silver-to-recover-after-crashing-to-multi-year-lows-why-fed-rate-hike-breather-could-be-the-key/cNdzBfmRaQC",
+    "publisher": "Stocktwits",
+    "at": "2026-12-30T14:19-05:00",
+    "summary": "JPMorgan expects gold to climb to $4,500 per ounce by Q4 2027, driven by lower crude prices and an eventual Fed pause.",
+    "tags": [
+     "Fed & rates",
+     "Energy"
+    ]
+   },
+   {
+    "title": "Oil Refiners Poised for 'Above-Midcycle' Profitability in 2027 Amid Supply Disruptions, TPH Says",
+    "url": "https://finance.yahoo.com/energy/articles/oil-refiners-poised-apos-above-191012873.html",
+    "publisher": "MT Newswires",
+    "at": "2026-12-30T14:10-05:00",
+    "summary": "US oil refiners are expected to see \"above-midcycle\" profitability in 2027 as ongoing conflicts in R",
+    "tags": [
+     "Earnings",
+     "Energy"
+    ]
+   },
    {
     "title": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-markets-184945804.html",
@@ -828,16 +845,6 @@
     ]
    },
    {
-    "title": "Equities Fall Intraday as Markets Await Fed Minutes",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html",
-    "publisher": "MT Newswires",
-    "at": "2026-12-30T13:25-05:00",
-    "summary": "US benchmark equity indexes were lower intraday ahead of the release of the minutes of the Federal R",
-    "tags": [
-     "Fed & rates"
-    ]
-   },
-   {
     "title": "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations",
     "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182446896.html",
     "publisher": "MT Newswires",
@@ -846,36 +853,26 @@
     "tags": [
      "Fed & rates"
     ]
-   },
-   {
-    "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-    "url": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/",
-    "publisher": "24/7 Wall St.",
-    "at": "2026-12-30T13:17-05:00",
-    "summary": "Stocks keep climbing while Treasurys pay more than the S&P 500 earns.",
-    "tags": [
-     "Fed & rates"
-    ]
    }
   ],
   "movers": [
    {
     "ticker": "BB",
-    "changePct": 11.87,
+    "changePct": 10.58,
     "title": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
     "url": "https://finance.yahoo.com/technology/articles/cybersecurity-stocks-gaining-attention-quantum-180744918.html",
     "publisher": "Simply Wall St."
    },
    {
     "ticker": "CRWD",
-    "changePct": 4.02,
-    "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
-    "url": "https://finance.yahoo.com/markets/options/articles/cybersecurity-etf-alternatives-sector-trades-184948430.html",
-    "publisher": "Investing.com"
+    "changePct": 3.18,
+    "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+    "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html",
+    "publisher": "Yahoo Finance"
    },
    {
     "ticker": "HDB",
-    "changePct": -2.13,
+    "changePct": -2.15,
     "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-155403147.html",
     "publisher": "MT Newswires"
