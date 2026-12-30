@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T16:11:22-05:00",
+ "asOf": "2026-12-30T16:41:29-05:00",
  "session": "post",
  "sessionLabel": "Piyasa sonrası (16:00–20:00 ET)",
  "equity": 2327.47,
@@ -8,12 +8,20 @@
  "items": [],
  "market": [
   {
+   "ticker": "SPY",
+   "label": "S&P 500 (SPY)",
+   "refClose": 729.58,
+   "price": 729.66,
+   "at": "2026-12-30T16:40:53-05:00",
+   "changePct": 0.01
+  },
+  {
    "ticker": "QQQ",
    "label": "Nasdaq 100 (QQQ)",
    "refClose": 669.55,
-   "price": 669.47,
-   "at": "2026-12-30T16:10:00-05:00",
-   "changePct": -0.01
+   "price": 669.41,
+   "at": "2026-12-30T16:40:00-05:00",
+   "changePct": -0.02
   }
  ],
  "note": "Yalnızca izleme: bot bu saatlerde işlem yapmaz, zarar-kes emirleri normal seansta işler. Seans dışında işlem hacmi düşüktür, fiyatlar sert oynayabilir ve ertesi açılış farklı olabilir.",
