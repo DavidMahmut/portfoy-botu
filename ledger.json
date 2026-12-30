@@ -139,396 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 2364.1,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "HDB",
-    "name": "HDFC Bank Limited",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 43.3181,
-    "avgCost": 27.3136,
-    "costBasis": 1183.17,
-    "lastPrice": 27.31,
-    "lastPriceAt": "2026-12-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/HDB/"
-    },
-    "marketValue": 1183.02,
-    "exposure": 1183.02,
-    "unrealized": -0.15,
-    "unrealizedPct": -0.01,
-    "openedAt": "2026-12-30",
-    "openedTs": "2026-12-30T09:35:00-05:00",
-    "lastAddDate": "2026-12-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 27.299999237060547,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): HDB (HDFC Bank Limited). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%1,71, son 20 gün −%3,0, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.183,17 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 28.6793,
-    "exitDate": "2026-12-30",
-    "rank": 1,
-    "pick": {
-     "t": "HDB",
-     "n": "HDFC Bank Limited",
-     "ex": "N",
-     "cap": 144.49,
-     "dv": 220.7,
-     "prevClose": 27.9,
-     "ref": 27.4238,
-     "gap": -0.01707,
-     "mom": -0.02957,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.01707,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%1,71, son 20 gün −%3,0, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 59.15,
-    "lastBarTs": "2026-12-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "SN",
-    "name": "SharkNinja, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 4.7424,
-    "avgCost": 249.4847,
-    "costBasis": 1183.16,
-    "lastPrice": 242.24,
-    "lastPriceAt": "2026-12-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/SN/"
-    },
-    "marketValue": 1148.8,
-    "exposure": 1148.8,
-    "unrealized": -34.36,
-    "unrealizedPct": -2.9,
-    "openedAt": "2026-12-30",
-    "openedTs": "2026-12-30T09:30:00-05:00",
-    "lastAddDate": "2026-12-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 249.36000061035156,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): SN (SharkNinja, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%1,64, son 20 gün +%4,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.183,17 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 261.9589,
-    "exitDate": "2026-12-30",
-    "rank": 2,
-    "pick": {
-     "t": "SN",
-     "n": "SharkNinja, Inc.",
-     "ex": "N",
-     "cap": 35.02,
-     "dv": 666.2,
-     "prevClose": 247.14,
-     "ref": 243.079,
-     "gap": -0.01643,
-     "mom": 0.04854,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.01643,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%1,64, son 20 gün +%4,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 57.44,
-    "lastBarTs": "2026-12-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "RYAN",
-    "name": "Ryan Specialty Holdings, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 25.0441,
-    "avgCost": 47.2436,
-    "costBasis": 1183.17,
-    "lastPrice": 46.91,
-    "lastPriceAt": "2026-12-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/RYAN/"
-    },
-    "marketValue": 1174.82,
-    "exposure": 1174.82,
-    "unrealized": -8.35,
-    "unrealizedPct": -0.71,
-    "openedAt": "2026-12-30",
-    "openedTs": "2026-12-30T09:35:00-05:00",
-    "lastAddDate": "2026-12-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 47.220001220703125,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): RYAN (Ryan Specialty Holdings, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%1,37, son 20 gün −%3,9, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.183,17 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 49.6058,
-    "exitDate": "2026-12-30",
-    "rank": 3,
-    "pick": {
-     "t": "RYAN",
-     "n": "Ryan Specialty Holdings, Inc.",
-     "ex": "N",
-     "cap": 5.66,
-     "dv": 74.6,
-     "prevClose": 47.45,
-     "ref": 46.8,
-     "gap": -0.0137,
-     "mom": -0.03928,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.0137,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%1,37, son 20 gün −%3,9, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.74,
-    "lastBarTs": "2026-12-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "BB",
-    "name": "BlackBerry Limited",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 85.347,
-    "avgCost": 13.8631,
-    "costBasis": 1183.17,
-    "lastPrice": 14.45,
-    "lastPriceAt": "2026-12-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/BB/"
-    },
-    "marketValue": -1233.26,
-    "exposure": 1233.26,
-    "unrealized": -50.09,
-    "unrealizedPct": -4.23,
-    "openedAt": "2026-12-30",
-    "openedTs": "2026-12-30T09:35:00-05:00",
-    "lastAddDate": "2026-12-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 13.869999885559082,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): BB (BlackBerry Limited). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%5,48, son 20 gün +%35,7, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.183,17 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 13.1699,
-    "exitDate": "2026-12-30",
-    "rank": 1,
-    "pick": {
-     "t": "BB",
-     "n": "BlackBerry Limited",
-     "ex": "N",
-     "cap": 7.62,
-     "dv": 201.6,
-     "prevClose": 12.96,
-     "ref": 13.67,
-     "gap": 0.05478,
-     "mom": 0.35707,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.05478,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%5,48, son 20 gün +%35,7, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 61.66,
-    "lastBarTs": "2026-12-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "BMNR",
-    "name": "BitMine Immersion Technologies, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 90.5364,
-    "avgCost": 13.0685,
-    "costBasis": 1183.17,
-    "lastPrice": 12.58,
-    "lastPriceAt": "2026-12-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/BMNR/"
-    },
-    "marketValue": -1138.95,
-    "exposure": 1138.95,
-    "unrealized": 44.22,
-    "unrealizedPct": 3.74,
-    "openedAt": "2026-12-30",
-    "openedTs": "2026-12-30T09:35:00-05:00",
-    "lastAddDate": "2026-12-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 13.074999809265137,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): BMNR (BitMine Immersion Technologies, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,65, son 20 gün −%5,2, 200 günlük ortalamanın altında; haber: Geri alım / temettü. Büyüklük hesabın 0,50 katı (1.183,17 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 12.4151,
-    "exitDate": "2026-12-30",
-    "rank": 2,
-    "pick": {
-     "t": "BMNR",
-     "n": "BitMine Immersion Technologies, Inc.",
-     "ex": "N",
-     "cap": 8.33,
-     "dv": 493.7,
-     "prevClose": 12.755,
-     "ref": 13.22,
-     "gap": 0.03646,
-     "mom": -0.05238,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.03646,
-     "headline": {
-      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-      "publisher": "decrypt",
-      "at": "2026-12-29T16:34:37+00:00"
-     },
-     "cat": "Geri alım / temettü",
-     "kind": "soft",
-     "why": "Açılış boşluk +%3,65, son 20 gün −%5,2, 200 günlük ortalamanın altında; haber: Geri alım / temettü",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 56.95,
-    "lastBarTs": "2026-12-30T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 4.2953,
-    "avgCost": 275.4522,
-    "costBasis": 1183.15,
-    "lastPrice": 273.205,
-    "lastPriceAt": "2026-12-30T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CRWD/"
-    },
-    "marketValue": -1173.5,
-    "exposure": 1173.5,
-    "unrealized": 9.65,
-    "unrealizedPct": 0.82,
-    "openedAt": "2026-12-30",
-    "openedTs": "2026-12-30T09:35:00-05:00",
-    "lastAddDate": "2026-12-30",
-    "stopPrice": null,
-    "extremeSinceEntry": 275.5899963378906,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #3): CRWD (CrowdStrike Holdings, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%3,37, son 20 gün +%11,9, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık. Büyüklük hesabın 0,50 katı (1.183,17 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 261.6796,
-    "exitDate": "2026-12-30",
-    "rank": 3,
-    "pick": {
-     "t": "CRWD",
-     "n": "CrowdStrike Holdings, Inc.",
-     "ex": "Q",
-     "cap": 267.21,
-     "dv": 2769.7,
-     "prevClose": 263.13,
-     "ref": 272.0,
-     "gap": 0.03371,
-     "mom": 0.11856,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.03371,
-     "headline": {
-      "title": "Yorkville Ives Backs CrowdStrike Stock for 2027 With $43.9 Billion Deal Pending",
-      "url": "https://finance.yahoo.com/technology/articles/yorkville-ives-backs-crowdstrike-stock-112647432.html",
-      "publisher": "GuruFocus.com",
-      "at": "2026-12-30T11:26:47+00:00"
-     },
-     "cat": "Büyük sözleşme / ortaklık",
-     "kind": "hard",
-     "why": "Açılış boşluk +%3,37, son 20 gün +%11,9, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.67,
-    "lastBarTs": "2026-12-30T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -584.36,
+  "cash": 2327.47,
+  "positions": [],
+  "realizedPL": -620.98,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 172.8328,
-   "commission": 94.82,
-   "fees": 5.87,
+   "slippage": 176.3528,
+   "commission": 96.92,
+   "fees": 5.99,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3506.64,
-  "shortValue": 3545.71,
-  "positionsValue": -39.07,
-  "totalValue": 2325.03,
-  "grossExposure": 7052.34,
-  "netExposure": -39.07,
-  "leverage": 3.033,
-  "maintenanceReq": 352.61,
-  "marginBuffer": 1972.42,
-  "regTInitialReq": 705.23,
-  "regTExcess": 1619.8,
-  "buyingPower": 16197.96,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2327.47,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2327.47,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2327.47,
+  "buyingPower": 23274.7,
   "marginEligible": true,
-  "closeoutMovePct": 27.97,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -674.97,
-  "totalPLPct": -22.5,
-  "twrPct": -22.5,
-  "asOf": "2026-12-30T15:45:43-05:00",
-  "benchmarkPrice": 729.49,
-  "benchmarkValue": 3018.81,
-  "benchmarkTwrPct": 0.63
+  "totalPL": -672.53,
+  "totalPLPct": -22.42,
+  "twrPct": -22.42,
+  "asOf": "2026-12-30T15:55:48-05:00",
+  "benchmarkPrice": 730.06,
+  "benchmarkValue": 3021.15,
+  "benchmarkTwrPct": 0.7
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -543,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 669.04,
-   "at": "2026-12-30T15:45:00-05:00",
-   "ddPct": -11.93,
+   "price": 670.15,
+   "at": "2026-12-30T15:55:00-05:00",
+   "ddPct": -11.78,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -593,7 +240,7 @@
     "2026-12-30"
    ]
   },
-  "lastRunAt": "2026-12-30T15:45:43-05:00",
+  "lastRunAt": "2026-12-30T15:55:48-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-30",
@@ -11982,6 +11629,246 @@
    "runId": "2026-12-30",
    "by": "bot",
    "locate": "Kolay ödünç (ETB) varsayımı: büyük, likit hisse"
+  },
+  {
+   "id": "t-20261230-07",
+   "ts": "2026-12-30T15:55:48-05:00",
+   "date": "2026-12-30",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "HDB",
+   "name": "HDB",
+   "kind": "Hisse",
+   "shares": 43.3181,
+   "quotePrice": 27.28,
+   "quoteAt": "2026-12-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 27.2664,
+   "value": 1181.13,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/HDB/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: HDB",
+     "url": "https://finance.yahoo.com/quote/HDB/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-30",
+   "by": "bot",
+   "realizedPL": -2.43,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261230-08",
+   "ts": "2026-12-30T15:55:48-05:00",
+   "date": "2026-12-30",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "SN",
+   "name": "SN",
+   "kind": "Hisse",
+   "shares": 4.7424,
+   "quotePrice": 242.75,
+   "quoteAt": "2026-12-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 242.6286,
+   "value": 1150.64,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/SN/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: SN",
+     "url": "https://finance.yahoo.com/quote/SN/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-30",
+   "by": "bot",
+   "realizedPL": -32.9,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261230-09",
+   "ts": "2026-12-30T15:55:48-05:00",
+   "date": "2026-12-30",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "RYAN",
+   "name": "RYAN",
+   "kind": "Hisse",
+   "shares": 25.0441,
+   "quotePrice": 46.84,
+   "quoteAt": "2026-12-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 46.8166,
+   "value": 1172.48,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/RYAN/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: RYAN",
+     "url": "https://finance.yahoo.com/quote/RYAN/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-30",
+   "by": "bot",
+   "realizedPL": -11.08,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261230-10",
+   "ts": "2026-12-30T15:55:48-05:00",
+   "date": "2026-12-30",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "BB",
+   "name": "BB",
+   "kind": "Hisse",
+   "shares": 85.347,
+   "quotePrice": 14.445,
+   "quoteAt": "2026-12-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 14.4522,
+   "value": 1233.45,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/BB/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: BB",
+     "url": "https://finance.yahoo.com/quote/BB/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-30",
+   "by": "bot",
+   "realizedPL": -50.63,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261230-11",
+   "ts": "2026-12-30T15:55:48-05:00",
+   "date": "2026-12-30",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "BMNR",
+   "name": "BMNR",
+   "kind": "Hisse",
+   "shares": 90.5364,
+   "quotePrice": 12.545,
+   "quoteAt": "2026-12-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 12.5513,
+   "value": 1136.35,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/BMNR/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: BMNR",
+     "url": "https://finance.yahoo.com/quote/BMNR/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-30",
+   "by": "bot",
+   "realizedPL": 46.48,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261230-12",
+   "ts": "2026-12-30T15:55:48-05:00",
+   "date": "2026-12-30",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "kind": "Hisse",
+   "shares": 4.2953,
+   "quotePrice": 271.99,
+   "quoteAt": "2026-12-30T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 272.126,
+   "value": 1168.86,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CRWD/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CRWD",
+     "url": "https://finance.yahoo.com/quote/CRWD/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-30",
+   "by": "bot",
+   "realizedPL": 13.94,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -12317,61 +12204,18 @@
   },
   {
    "date": "2026-12-30",
-   "at": "2026-12-30T15:45:43-05:00",
-   "totalValue": 2325.03,
-   "cash": 2364.1,
-   "positionsValue": -39.07,
-   "plPct": -22.5,
-   "twrPct": -22.5,
+   "at": "2026-12-30T15:55:48-05:00",
+   "totalValue": 2327.47,
+   "cash": 2327.47,
+   "positionsValue": 0.0,
+   "plPct": -22.42,
+   "twrPct": -22.42,
    "netDeposits": 3000.0,
-   "leverage": 3.033,
-   "benchmarkPrice": 729.49,
-   "benchmarkValue": 3018.81,
-   "qqqPrice": 669.04,
-   "holdings": [
-    {
-     "ticker": "HDB",
-     "side": "long",
-     "value": 1183.02,
-     "u": -0.15,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "SN",
-     "side": "long",
-     "value": 1148.8,
-     "u": -34.36,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "RYAN",
-     "side": "long",
-     "value": 1174.82,
-     "u": -8.35,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "BB",
-     "side": "short",
-     "value": -1233.26,
-     "u": -50.09,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "BMNR",
-     "side": "short",
-     "value": -1138.95,
-     "u": 44.22,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "CRWD",
-     "side": "short",
-     "value": -1173.5,
-     "u": 9.65,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 730.06,
+   "benchmarkValue": 3021.15,
+   "qqqPrice": 670.15,
+   "holdings": []
   }
  ],
  "checks": {
@@ -33938,6 +33782,91 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 3,03x, SPY −%0,92; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-30T15:50:46-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 730.18,
+    "spyChangePct": -0.83,
+    "qqqChangePct": -0.79,
+    "totalValue": 2332.22,
+    "benchmarkValue": 3021.64,
+    "leverage": 3.024,
+    "marginBuffer": 1979.57,
+    "positions": [
+     {
+      "ticker": "HDB",
+      "side": "long",
+      "price": 27.285,
+      "dayChangePct": -2.27,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "SN",
+      "side": "long",
+      "price": 243.235,
+      "dayChangePct": -1.55,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "RYAN",
+      "side": "long",
+      "price": 46.915,
+      "dayChangePct": -1.13,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BB",
+      "side": "short",
+      "price": 14.4599,
+      "dayChangePct": 11.66,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "BMNR",
+      "side": "short",
+      "price": 12.565,
+      "dayChangePct": -1.45,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CRWD",
+      "side": "short",
+      "price": 272.525,
+      "dayChangePct": 3.57,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 3,02x, SPY −%0,83; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-30T15:55:48-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 730.06,
+    "spyChangePct": -0.84,
+    "qqqChangePct": -0.68,
+    "totalValue": 2327.47,
+    "benchmarkValue": 3021.15,
+    "leverage": 0.0,
+    "marginBuffer": 2327.47,
+    "positions": [],
+    "actions": [
+     "HDB long kapatıldı (1.181,13 $)",
+     "SN long kapatıldı (1.150,64 $)",
+     "RYAN long kapatıldı (1.172,48 $)",
+     "BB short kapatıldı (1.233,45 $)",
+     "BMNR short kapatıldı (1.136,35 $)",
+     "CRWD short kapatıldı (1.168,86 $)"
+    ]
    }
   ]
  },
@@ -44651,7 +44580,7 @@
    "date": "2026-12-30",
    "at": "2026-12-30T09:35:38-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu −36,62 $ · 0/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -44661,7 +44590,8 @@
     "LONG RYAN 1.183,17 $, hedef 49,61 $ (Açılış boşluk −%1,37, son 20 gün −%3,9, 200 günlük ortalamanın üstünde).",
     "SHORT BB 1.183,17 $, hedef 13,17 $ (Açılış boşluk +%5,48, son 20 gün +%35,7, 200 günlük ortalamanın üstünde).",
     "SHORT BMNR 1.183,17 $, hedef 12,42 $ (Açılış boşluk +%3,65, son 20 gün −%5,2, 200 günlük ortalamanın altında; haber: Geri alım / temettü).",
-    "SHORT CRWD 1.183,17 $, hedef 261,68 $ (Açılış boşluk +%3,37, son 20 gün +%11,9, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık)."
+    "SHORT CRWD 1.183,17 $, hedef 261,68 $ (Açılış boşluk +%3,37, son 20 gün +%11,9, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık).",
+    "Gün sonu: 6 pozisyon kapandı (0 tanesi kâr hedefinde, 6 tanesi kapanışta); günlük işlemlerin sonucu −36,62 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -45188,8 +45118,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 100.69,
-   "shortTermRealized": -584.36,
+   "commissions": 102.91,
+   "shortTermRealized": -620.98,
    "washDisallowed": 186.12
   }
  },
@@ -45458,27 +45388,27 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 66,
+   "closed": 69,
    "wins": 31,
-   "pl": -539.76,
+   "pl": -586.17,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   },
   "dayShort": {
-   "closed": 66,
-   "wins": 34,
-   "pl": -44.6,
+   "closed": 69,
+   "wins": 36,
+   "pl": -34.81,
    "best": 74.01,
    "worst": -235.85,
-   "last": "2026-12-29"
+   "last": "2026-12-30"
   }
  },
  "scorecard": {
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-30T15:45:43-05:00",
+  "asOf": "2026-12-30T15:55:48-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -45580,20 +45510,20 @@
   "daysElapsed": 23,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -22.5,
-  "spyReturnPct": 0.63,
-  "excessPct": -23.13,
+  "returnPct": -22.42,
+  "spyReturnPct": 0.7,
+  "excessPct": -23.12,
   "maxDrawdownPct": -30.06,
   "maxDrawdownAt": "2026-12-28T09:42:06-05:00",
-  "drawdownNowPct": -26.22,
+  "drawdownNowPct": -26.14,
   "trades": {
-   "closed": 132,
-   "wins": 65,
-   "winRatePct": 49.2,
-   "avgWin": 32.79,
-   "avgLoss": -40.53,
+   "closed": 138,
+   "wins": 67,
+   "winRatePct": 48.6,
+   "avgWin": 32.71,
+   "avgLoss": -39.62,
    "profitFactor": 0.78,
-   "realizedPL": -584.36
+   "realizedPL": -620.98
   },
   "monthly": [
    {
@@ -45604,8 +45534,8 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -22.58,
-    "spyPct": -0.35,
+    "returnPct": -22.5,
+    "spyPct": -0.27,
     "excessPct": -22.23
    }
   ],
@@ -45624,7 +45554,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -23.13,
+    "value": -23.12,
     "unit": "pct"
    },
    {
