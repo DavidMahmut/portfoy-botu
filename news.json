@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-30T13:39:43-05:00",
+ "asOf": "2026-12-30T14:10:04-05:00",
  "sections": [
   {
    "ticker": "HDB",
    "name": "HDFC Bank Limited",
    "role": "long",
-   "dayChangePct": -1.99,
-   "unrealizedPct": 0.19,
+   "dayChangePct": -2.13,
+   "unrealizedPct": 0.04,
    "items": [
     {
      "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
@@ -30,9 +30,19 @@
    "ticker": "SN",
    "name": "SharkNinja, Inc.",
    "role": "long",
-   "dayChangePct": -1.51,
-   "unrealizedPct": -2.46,
+   "dayChangePct": -1.5,
+   "unrealizedPct": -2.45,
    "items": [
+    {
+     "title": "European medtech stocks: valuation map and Smith & Nephew outlook",
+     "summary": "Investing.com -- European medtech sentiment looks cautiously constructive. The evidence is mostly US-led, and no detailed European note was available in full.",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/healthcare/articles/european-medtech-stocks-valuation-map-185911972.html",
+     "at": "2026-12-30T13:59-05:00",
+     "tags": [
+      "Earnings"
+     ]
+    },
     {
      "title": "Dear SharkNinja Stock Fans, Keep an Eye on This FDA Review",
      "summary": "SharkNinja shares slid after the FDA began reviewing safety complaints tied to its CryoGlow LED face masks.",
@@ -47,8 +57,8 @@
    "ticker": "RYAN",
    "name": "Ryan Specialty Holdings, Inc.",
    "role": "long",
-   "dayChangePct": -1.41,
-   "unrealizedPct": -0.98,
+   "dayChangePct": -1.59,
+   "unrealizedPct": -1.16,
    "items": [
     {
      "title": "Here's Why Investors Should Hold Ryan Specialty Stock for Now",
@@ -66,8 +76,8 @@
    "ticker": "BB",
    "name": "BlackBerry Limited",
    "role": "short",
-   "dayChangePct": 12.68,
-   "unrealizedPct": -5.26,
+   "dayChangePct": 11.87,
+   "unrealizedPct": -4.5,
    "items": [
     {
      "title": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
@@ -113,8 +123,8 @@
    "ticker": "BMNR",
    "name": "BitMine Immersion Technologies, Inc.",
    "role": "short",
-   "dayChangePct": -0.35,
-   "unrealizedPct": 2.78,
+   "dayChangePct": -1.1,
+   "unrealizedPct": 3.51,
    "items": [
     {
      "title": "Bitmine Is Down 63% From Its January High. What Will It Take to Get Back to $34?",
@@ -157,9 +167,17 @@
    "ticker": "CRWD",
    "name": "CrowdStrike Holdings, Inc.",
    "role": "short",
-   "dayChangePct": 4.53,
-   "unrealizedPct": 0.14,
+   "dayChangePct": 4.02,
+   "unrealizedPct": 0.63,
    "items": [
+    {
+     "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
+     "summary": "Investing.com -- The cyberattack thesis has real support, but the ETF screen shows the trade is crowded. Every major cybersecurity ETF has a 14-day RSI between roughly 72 and 76. RSI above 70 is conventionally read as overbought.",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/options/articles/cybersecurity-etf-alternatives-sector-trades-184948430.html",
+     "at": "2026-12-30T13:49-05:00",
+     "tags": []
+    },
     {
      "title": "CrowdStrike sent an early warning before four state emergencies",
      "summary": "The cyber alert reached one state in early December. What followed has CrowdStrike investors asking how far this could spread.",
@@ -184,16 +202,6 @@
      "publisher": "TIKR",
      "url": "https://www.tikr.com/blog/crowdstrike-is-up-128-7-in-2026-and-michael-burry-is-short-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-37cgxxcj",
      "at": "2026-12-30T12:40-05:00",
-     "tags": [
-      "Earnings"
-     ]
-    },
-    {
-     "title": "Your Fortinet Gains Now Rest On Its Price Increases",
-     "summary": "The case for owning Fortinet stock starts with its products, the firewalls and other gear it ships, whose sales rose 37% from a year earlier in the quarter that ended in September. Part of that came from price increases Fortinet put through while it still had …",
-     "publisher": "Trefis",
-     "url": "https://www.trefis.com/stock/ftnt/articles/640273/your-fortinet-gains-now-rest-on-its-price-increases/2026-12-30",
-     "at": "2026-12-30T12:35-05:00",
      "tags": [
       "Earnings"
      ]
@@ -339,6 +347,16 @@
  ],
  "market": [
   {
+   "title": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
+   "summary": "(Updates with economic data, recent oil price movement, world markets' overview, and corporate stock",
+   "publisher": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-markets-184945804.html",
+   "at": "2026-12-30T13:49-05:00",
+   "tags": [
+    "Energy"
+   ]
+  },
+  {
    "title": "Equities Fall Intraday as Markets Await Fed Minutes",
    "summary": "US benchmark equity indexes were lower intraday ahead of the release of the minutes of the Federal R",
    "publisher": "MT Newswires",
@@ -432,18 +450,6 @@
    ]
   },
   {
-   "title": "EIA: U.S. crude stocks rise, gasoline inventories fall",
-   "summary": "Investing.com -- U.S. crude oil inventories rose by 5 million barrels to 428.3 million barrels in the week ended December 25, the Energy Information Administration (EIA) reported Wednesday. Analysts had forecast a draw of 2.1 million barrels.",
-   "publisher": "Investing.com",
-   "url": "https://finance.yahoo.com/energy/articles/eia-u-crude-stocks-rise-162819458.html",
-   "at": "2026-12-30T11:28-05:00",
-   "tags": [
-    "Earnings",
-    "Analysts",
-    "Energy"
-   ]
-  },
-  {
    "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
    "summary": "Cybersecurity stocks were among the top gainers on Wednesday after Alphabet disclosed a breach involving its Gemini AI models a day ago.",
    "publisher": "Stocktwits",
@@ -467,7 +473,7 @@
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-30T13:39:43-05:00",
+  "asOf": "2026-12-30T14:10:04-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -477,6 +483,100 @@
    "Tüm yazılar": 30
   },
   "market": [
+   {
+    "title": "GE Vernova: The Best Days Are Far From Over",
+    "url": "https://seekingalpha.com/article/4981147-ge-vernova-the-best-days-are-far-from-over",
+    "at": "2026-12-30T14:09-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SFTBY",
+     "SFTBF",
+     "SFTB:CA",
+     "GEV"
+    ],
+    "author": null
+   },
+   {
+    "title": "SpaceX: A $2 Trillion Losing Bet On The AI Bubble",
+    "url": "https://seekingalpha.com/article/4981146-spacex-a-2-trillion-losing-bet-on-the-ai-bubble",
+    "at": "2026-12-30T13:59-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "SPCX",
+     "NVDA",
+     "APO",
+     "NVDA:CA",
+     "SPCX:CA",
+     "ZAPO:CA"
+    ],
+    "author": null
+   },
+   {
+    "title": "SpaceX, Tesla employees briefly cut off from Anthropic AI models over Grok training: report",
+    "url": "https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report",
+    "at": "2026-12-30T13:58-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "IDE: Weakening Of The Data Center Thesis Could Weigh On Fund",
+    "url": "https://seekingalpha.com/article/4981145-ide-weakening-of-the-data-center-thesis-could-weigh-on-fund",
+    "at": "2026-12-30T13:57-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "ACWI",
+     "GE",
+     "SIEGY",
+     "LIN",
+     "ABBNY",
+     "RYCEF"
+    ],
+    "author": null
+   },
+   {
+    "title": "UniFirst's Share Price Action Suggests It Will Stay A Separate Company",
+    "url": "https://seekingalpha.com/article/4981144-unifirst-share-price-action-suggests-it-will-stay-separate-company",
+    "at": "2026-12-30T13:52-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "VSTS",
+     "UNF"
+    ],
+    "author": null
+   },
+   {
+    "title": "Musk says he, not Anthropic, cut off SpaceX, Tesla access to AI models",
+    "url": "https://seekingalpha.com/news/4687701-musk-says-he-not-anthropic-cut-off-spacex-tesla-access-to-ai-models",
+    "at": "2026-12-30T13:50-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "Qualys adds 6% amid cybersecurity stock rally after reported Google breach",
+    "url": "https://seekingalpha.com/news/4687702-qualys-adds-6-percent-amid-cybersecurity-stock-rally-after-reported-google-breach",
+    "at": "2026-12-30T13:49-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "How Frontier became 2026's highest-flying airline stock",
+    "url": "https://seekingalpha.com/news/4687700-how-frontier-became-2026s-highest-flying-airline-stock",
+    "at": "2026-12-30T13:43-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
+   {
+    "title": "European stocks could gain 13% in 2027: 10 Strong Buy-rated stocks to watch",
+    "url": "https://seekingalpha.com/news/4687697-european-stocks-could-gain-13-in-2027-10-strong-buy-rated-stocks-to-watch",
+    "at": "2026-12-30T13:39-05:00",
+    "kind": "news",
+    "symbols": [],
+    "author": null
+   },
    {
     "title": "Netflix: What We Can Expect From The New Chief Content Officer",
     "url": "https://seekingalpha.com/article/4981142-netflix-what-we-can-expect-from-the-new-chief-content-officer",
@@ -545,14 +645,6 @@
     "author": null
    },
    {
-    "title": "Blockchain & Bitcoin Strategy ETF declares semi-annual distribution of $0.3500",
-    "url": "https://seekingalpha.com/news/4687694-blockchain-bitcoin-strategy-etf-declares-semi-annual-distribution-of-03500",
-    "at": "2026-12-30T13:09-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
     "title": "NIE: The AI Recovery Will Drive Growth",
     "url": "https://seekingalpha.com/article/4981138-nie-the-ai-recovery-will-drive-growth",
     "at": "2026-12-30T13:09-05:00",
@@ -560,38 +652,6 @@
     "symbols": [
      "NIE"
     ],
-    "author": null
-   },
-   {
-    "title": "PureCap MSCI Consumer Discretionary ETF declares semi-annual distribution of $0.0700",
-    "url": "https://seekingalpha.com/news/4687693-purecapmsci-consumer-discretionary-etf-declares-semi-annual-distribution-of-00700",
-    "at": "2026-12-30T13:08-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "U.S. Natural Gas ETF declares semi-annual distribution of $0.4900",
-    "url": "https://seekingalpha.com/news/4687692-us-natural-gas-etf-declares-semi-annual-distribution-of-04900",
-    "at": "2026-12-30T13:07-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "PureCap MSCI Consumer Staples ETF declares semi-annual distribution of $0.4600",
-    "url": "https://seekingalpha.com/news/4687691-purecapmsci-consumer-staples-etf-declares-semi-annual-distribution-of-04600",
-    "at": "2026-12-30T13:06-05:00",
-    "kind": "news",
-    "symbols": [],
-    "author": null
-   },
-   {
-    "title": "PureCap MSCI Communication Services ETF declares semi-annual distribution of $0.1200",
-    "url": "https://seekingalpha.com/news/4687690-purecap-msci-communication-services-etf-declares-semi-annual-distribution-of-01200",
-    "at": "2026-12-30T13:05-05:00",
-    "kind": "news",
-    "symbols": [],
     "author": null
    },
    {
@@ -632,55 +692,6 @@
     "symbols": [
      "KGEI",
      "KEI:CA"
-    ],
-    "author": null
-   },
-   {
-    "title": "Cigna: Sub-1x Forward PEG, 19.8% FCF Dividend Payout, And Deep Value For 2027",
-    "url": "https://seekingalpha.com/article/4981134-cigna-sub-1x-forward-peg-19-8-percent-fcf-dividend-payout-and-deep-value-for-2027",
-    "at": "2026-12-30T12:35-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "UNH",
-     "CVS",
-     "CNC",
-     "ELV",
-     "CI"
-    ],
-    "author": null
-   },
-   {
-    "title": "CNO Financial: A Strong Quarter With Little Room For Upside",
-    "url": "https://seekingalpha.com/article/4981133-cno-financial-a-strong-quarter-with-little-room-for-upside",
-    "at": "2026-12-30T12:30-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "CNO"
-    ],
-    "author": null
-   },
-   {
-    "title": "Artios Pharma: 'Hold' IPO And Alnodesertib Further POC DDR-Targeting Approach",
-    "url": "https://seekingalpha.com/article/4981132-artios-pharma-hold-ipo-and-alnodesertib-further-poc-ddr-targeting-approach",
-    "at": "2026-12-30T12:12-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "AZN",
-     "MRK",
-     "GSK",
-     "GLAXF",
-     "MRK:CA",
-     "DDR"
-    ],
-    "author": null
-   },
-   {
-    "title": "Crexendo: This Underappreciated Growth Story Is Too Cheap To Ignore",
-    "url": "https://seekingalpha.com/article/4981131-crexendo-this-underappreciated-growth-story-is-too-cheap-to-ignore",
-    "at": "2026-12-30T12:11-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "CXDO"
     ],
     "author": null
    }
@@ -777,28 +788,28 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-30T13:39:43-05:00"
+  "lastGood": "2026-12-30T14:10:04-05:00"
  },
  "digest": {
   "date": "2026-12-30",
   "title": "Daily brief — Wednesday, December 30, 2026",
-  "generatedAt": "2026-12-30T13:39-05:00",
+  "generatedAt": "2026-12-30T14:10-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -0.86%, Nasdaq 100 -0.82%, Dow -0.82%, Russell 2000 -1.53%. VIX 16.9; 10-yr yield 5.06% (-0 bp); WTI $76.98 (-2.47%); gold $3,529 (-1.00%). "
+    "text": "S&P 500 -1.01%, Nasdaq 100 -1.02%, Dow -0.95%, Russell 2000 -1.60%. VIX 17.0; 10-yr yield 5.06% (-0 bp); WTI $76.98 (-2.47%); gold $3,529 (-1.00%). "
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $729.96) is 1.1% below its 200-day average ($737.77). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $728.83) is 1.2% below its 200-day average ($737.77). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,297.93 (-2.89% vs the previous close); cash $2,364.10; 6 positions, leverage 3.08x. Best holding today: BB +12.68%; weakest: HDB -1.99%."
+    "text": "Net value $2,317.59 (-2.06% vs the previous close); cash $2,364.10; 6 positions, leverage 3.05x. Best holding today: BB +11.87%; weakest: HDB -2.13%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Energy (8), Fed & rates (6), AI & chips (5), Earnings (5)."
+    "text": "Energy (8), Fed & rates (6), AI & chips (5), Earnings (4)."
    },
    {
     "head": "Upcoming earnings (next 3 weeks)",
@@ -806,6 +817,16 @@
    }
   ],
   "headlines": [
+   {
+    "title": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-markets-184945804.html",
+    "publisher": "MT Newswires",
+    "at": "2026-12-30T13:49-05:00",
+    "summary": "(Updates with economic data, recent oil price movement, world markets' overview, and corporate stock",
+    "tags": [
+     "Energy"
+    ]
+   },
    {
     "title": "Equities Fall Intraday as Markets Await Fed Minutes",
     "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html",
@@ -835,37 +856,26 @@
     "tags": [
      "Fed & rates"
     ]
-   },
-   {
-    "title": "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute",
-    "url": "http://www.intellinews.com/russian-flagged-tankers-carry-43-of-shadow-fleet-oil-exports-kse-institute/",
-    "publisher": "IntelliNews",
-    "at": "2026-12-30T13:06-05:00",
-    "summary": "IntelliNews summary: EU-designated tankers carried 61% of Russia’s seaborne oil in November; 460 of 625 designated ships loaded at Russian ports after designation.",
-    "tags": [
-     "Policy & politics",
-     "Energy"
-    ]
    }
   ],
   "movers": [
    {
     "ticker": "BB",
-    "changePct": 12.68,
+    "changePct": 11.87,
     "title": "Cybersecurity Stocks Gaining Attention As Quantum Risk Pulls Security Spending Forward",
     "url": "https://finance.yahoo.com/technology/articles/cybersecurity-stocks-gaining-attention-quantum-180744918.html",
     "publisher": "Simply Wall St."
    },
    {
     "ticker": "CRWD",
-    "changePct": 4.53,
-    "title": "CrowdStrike sent an early warning before four state emergencies",
-    "url": "https://www.thestreet.com/investing/crowdstrike-warning-wyoming-cyberattack-machine-keys",
-    "publisher": "TheStreet"
+    "changePct": 4.02,
+    "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
+    "url": "https://finance.yahoo.com/markets/options/articles/cybersecurity-etf-alternatives-sector-trades-184948430.html",
+    "publisher": "Investing.com"
    },
    {
     "ticker": "HDB",
-    "changePct": -1.99,
+    "changePct": -2.13,
     "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-155403147.html",
     "publisher": "MT Newswires"
