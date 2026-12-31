@@ -139,335 +139,43 @@
   }
  },
  "portfolio": {
-  "cash": 1218.79,
-  "positions": [
-   {
-    "stopMode": "day",
-    "ticker": "DAL",
-    "name": "Delta Air Lines, Inc.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 14.2107,
-    "avgCost": 81.8909,
-    "costBasis": 1163.73,
-    "lastPrice": 81.825,
-    "lastPriceAt": "2026-12-31T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/DAL/"
-    },
-    "marketValue": 1162.79,
-    "exposure": 1162.79,
-    "unrealized": -0.94,
-    "unrealizedPct": -0.08,
-    "openedAt": "2026-12-31",
-    "openedTs": "2026-12-31T09:35:00-05:00",
-    "lastAddDate": "2026-12-31",
-    "stopPrice": null,
-    "extremeSinceEntry": 81.8499984741211,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #1): DAL (Delta Air Lines, Inc.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,56, son 20 gün +%1,5, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.163,73 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 85.9854,
-    "exitDate": "2026-12-31",
-    "rank": 1,
-    "pick": {
-     "t": "DAL",
-     "n": "Delta Air Lines, Inc.",
-     "ex": "N",
-     "cap": 54.7,
-     "dv": 453.6,
-     "prevClose": 84.46,
-     "ref": 82.3,
-     "gap": -0.02557,
-     "mom": 0.01478,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02557,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,56, son 20 gün +%1,5, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.14,
-    "lastBarTs": "2026-12-31T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "LUV",
-    "name": "Southwest Airlines Company",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 27.3683,
-    "avgCost": 42.5212,
-    "costBasis": 1163.73,
-    "lastPrice": 42.25,
-    "lastPriceAt": "2026-12-31T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/LUV/"
-    },
-    "marketValue": 1156.31,
-    "exposure": 1156.31,
-    "unrealized": -7.42,
-    "unrealizedPct": -0.64,
-    "openedAt": "2026-12-31",
-    "openedTs": "2026-12-31T09:35:00-05:00",
-    "lastAddDate": "2026-12-31",
-    "stopPrice": null,
-    "extremeSinceEntry": 42.5,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #2): LUV (Southwest Airlines Company). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,43, son 20 gün −%5,4, 200 günlük ortalamanın üstünde. Büyüklük hesabın 0,50 katı (1.163,73 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 44.6473,
-    "exitDate": "2026-12-31",
-    "rank": 2,
-    "pick": {
-     "t": "LUV",
-     "n": "Southwest Airlines Company",
-     "ex": "N",
-     "cap": 20.96,
-     "dv": 220.1,
-     "prevClose": 43.765,
-     "ref": 42.7007,
-     "gap": -0.02432,
-     "mom": -0.05414,
-     "a200": true,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.02432,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk −%2,43, son 20 gün −%5,4, 200 günlük ortalamanın üstünde",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 57.82,
-    "lastBarTs": "2026-12-31T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "CCL",
-    "name": "Carnival Corporation Ltd.",
-    "kind": "Hisse",
-    "side": "long",
-    "lev": 1,
-    "shares": 39.7931,
-    "avgCost": 29.2446,
-    "costBasis": 1163.73,
-    "lastPrice": 28.935,
-    "lastPriceAt": "2026-12-31T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/CCL/"
-    },
-    "marketValue": 1151.41,
-    "exposure": 1151.41,
-    "unrealized": -12.32,
-    "unrealizedPct": -1.06,
-    "openedAt": "2026-12-31",
-    "openedTs": "2026-12-31T09:35:00-05:00",
-    "lastAddDate": "2026-12-31",
-    "stopPrice": null,
-    "extremeSinceEntry": 29.229999542236328,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (long #3): CCL (Carnival Corporation Ltd.). Seçim kuralı: Aşağı boşluk + yükselen trend (düşüşte al). Açılış boşluk −%2,38, son 20 gün +%1,1, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık. Büyüklük hesabın 0,50 katı (1.163,73 $); toplam 3x. Hisse girişten %5 yükselirse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "taxBasisAdj": 6.75,
-    "sleeve": "day",
-    "play": "dayLong",
-    "playLabel": "Günlük long",
-    "tpPrice": 30.7068,
-    "exitDate": "2026-12-31",
-    "rank": 3,
-    "pick": {
-     "t": "CCL",
-     "n": "Carnival Corporation Ltd.",
-     "ex": "N",
-     "cap": 39.85,
-     "dv": 590.6,
-     "prevClose": 30.21,
-     "ref": 29.49,
-     "gap": -0.02383,
-     "mom": 0.01104,
-     "a200": true,
-     "a50": true,
-     "pmVolume": 0.0,
-     "score": 0.02383,
-     "headline": {
-      "title": "Caribbean Travel Risks Might Change The Case For Investing In Carnival (CCL)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/caribbean-travel-risks-might-change-050959461.html",
-      "publisher": "Simply Wall St.",
-      "at": "2026-12-31T05:09:59+00:00"
-     },
-     "cat": "Büyük sözleşme / ortaklık",
-     "kind": "hard",
-     "why": "Açılış boşluk −%2,38, son 20 gün +%1,1, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 57.57,
-    "lastBarTs": "2026-12-31T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "FCX",
-    "name": "Freeport-McMoRan, Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 20.5093,
-    "avgCost": 56.7416,
-    "costBasis": 1163.73,
-    "lastPrice": 56.69,
-    "lastPriceAt": "2026-12-31T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/FCX/"
-    },
-    "marketValue": -1162.67,
-    "exposure": 1162.67,
-    "unrealized": 1.06,
-    "unrealizedPct": 0.09,
-    "openedAt": "2026-12-31",
-    "openedTs": "2026-12-31T09:35:00-05:00",
-    "lastAddDate": "2026-12-31",
-    "stopPrice": null,
-    "extremeSinceEntry": 56.77000045776367,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #1): FCX (Freeport-McMoRan, Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%11,97, son 20 gün −%4,6, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.163,73 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 53.9045,
-    "exitDate": "2026-12-31",
-    "rank": 1,
-    "pick": {
-     "t": "FCX",
-     "n": "Freeport-McMoRan, Inc.",
-     "ex": "N",
-     "cap": 72.85,
-     "dv": 661.5,
-     "prevClose": 50.02,
-     "ref": 56.0094,
-     "gap": 0.11974,
-     "mom": -0.04578,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.11974,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%11,97, son 20 gün −%4,6, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.13,
-    "lastBarTs": "2026-12-31T15:45:00-05:00"
-   },
-   {
-    "stopMode": "day",
-    "ticker": "HBM",
-    "name": "Hudbay Minerals Inc.",
-    "kind": "Hisse",
-    "side": "short",
-    "lev": 1,
-    "shares": 57.4686,
-    "avgCost": 20.2499,
-    "costBasis": 1163.73,
-    "lastPrice": 20.415,
-    "lastPriceAt": "2026-12-31T15:45:00-05:00",
-    "priceSource": {
-     "title": "Yahoo Finance 5 dk mum (15:45 ET)",
-     "url": "https://finance.yahoo.com/quote/HBM/"
-    },
-    "marketValue": -1173.22,
-    "exposure": 1173.22,
-    "unrealized": -9.49,
-    "unrealizedPct": -0.82,
-    "openedAt": "2026-12-31",
-    "openedTs": "2026-12-31T09:35:00-05:00",
-    "lastAddDate": "2026-12-31",
-    "stopPrice": null,
-    "extremeSinceEntry": 20.260000228881836,
-    "tookProfit": false,
-    "thesis": "Günlük 3+3 (short #2): HBM (Hudbay Minerals Inc.). Seçim kuralı: En büyük yukarı boşluk (sönmesine). Açılış boşluk +%10,40, son 20 gün −%7,0, 200 günlük ortalamanın altında. Büyüklük hesabın 0,50 katı (1.163,73 $); toplam 3x. Hisse girişten %5 düşerse pozisyon %15 kârla kapanır; olmazsa 15:55'te kapanışta kapanır. Zarar-kes yok.",
-    "sleeve": "day",
-    "play": "dayShort",
-    "playLabel": "Günlük short",
-    "tpPrice": 19.2374,
-    "exitDate": "2026-12-31",
-    "rank": 2,
-    "pick": {
-     "t": "HBM",
-     "n": "Hudbay Minerals Inc.",
-     "ex": "N",
-     "cap": 8.13,
-     "dv": 77.3,
-     "prevClose": 18.07,
-     "ref": 19.95,
-     "gap": 0.10404,
-     "mom": -0.06952,
-     "a200": false,
-     "a50": false,
-     "pmVolume": 0.0,
-     "score": 0.10404,
-     "headline": null,
-     "cat": null,
-     "kind": null,
-     "why": "Açılış boşluk +%10,40, son 20 gün −%7,0, 200 günlük ortalamanın altında",
-     "taken": true
-    },
-    "borrowRate": 0.0,
-    "maintReq": 58.66,
-    "lastBarTs": "2026-12-31T15:45:00-05:00"
-   }
-  ],
-  "realizedPL": -563.7,
+  "cash": 2353.99,
+  "positions": [],
+  "realizedPL": -592.23,
   "netDeposits": 3000.0,
   "costs": {
-   "slippage": 180.3926,
-   "commission": 99.37,
-   "fees": 6.12,
+   "slippage": 183.2881,
+   "commission": 101.12,
+   "fees": 6.24,
    "interest": 0.0,
    "borrow": 0.0,
    "dividendsPaid": 0.0,
    "dividendsReceived": 0.0
   },
-  "longValue": 3470.51,
-  "shortValue": 2335.89,
-  "positionsValue": 1134.62,
-  "totalValue": 2353.41,
-  "grossExposure": 5806.41,
-  "netExposure": 1134.62,
-  "leverage": 2.467,
-  "maintenanceReq": 290.32,
-  "marginBuffer": 2063.09,
-  "regTInitialReq": 580.64,
-  "regTExcess": 1772.77,
-  "buyingPower": 17727.69,
+  "longValue": 0.0,
+  "shortValue": 0.0,
+  "positionsValue": 0.0,
+  "totalValue": 2353.99,
+  "grossExposure": 0.0,
+  "netExposure": 0.0,
+  "leverage": 0.0,
+  "maintenanceReq": 0.0,
+  "marginBuffer": 2353.99,
+  "regTInitialReq": 0.0,
+  "regTExcess": 2353.99,
+  "buyingPower": 23539.9,
   "marginEligible": true,
-  "closeoutMovePct": 35.53,
+  "closeoutMovePct": null,
   "bustCount": 0,
   "paidInTotal": 3000.0,
   "lostToBusts": 0,
-  "totalPL": -646.59,
-  "totalPLPct": -21.55,
-  "twrPct": -21.55,
-  "asOf": "2026-12-31T15:45:23-05:00",
-  "benchmarkPrice": 722.84,
-  "benchmarkValue": 2991.27,
-  "benchmarkTwrPct": -0.29
+  "totalPL": -646.01,
+  "totalPLPct": -21.53,
+  "twrPct": -21.53,
+  "asOf": "2026-12-31T15:55:28-05:00",
+  "benchmarkPrice": 723.06,
+  "benchmarkValue": 2992.18,
+  "benchmarkTwrPct": -0.26
  },
  "meta": {
   "engine": "günlük 3+3 v8",
@@ -482,9 +190,9 @@
    "ath": 759.66,
    "athDate": "2026-10-06",
    "athChecked": "2026-11-25",
-   "price": 662.12,
-   "at": "2026-12-31T15:45:00-05:00",
-   "ddPct": -12.84,
+   "price": 662.78,
+   "at": "2026-12-31T15:55:00-05:00",
+   "ddPct": -12.75,
    "level": "correction",
    "triggerPrice": 607.73,
    "correctionPrice": 683.69,
@@ -533,7 +241,7 @@
     "2026-12-31"
    ]
   },
-  "lastRunAt": "2026-12-31T15:45:23-05:00",
+  "lastRunAt": "2026-12-31T15:55:28-05:00",
   "lastError": null,
   "picks": {
    "date": "2026-12-31",
@@ -12429,6 +12137,206 @@
    "holdingDays": 0,
    "taxTerm": "kısa vade",
    "play": "dayShort"
+  },
+  {
+   "id": "t-20261231-08",
+   "ts": "2026-12-31T15:55:28-05:00",
+   "date": "2026-12-31",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "DAL",
+   "name": "DAL",
+   "kind": "Hisse",
+   "shares": 14.2107,
+   "quotePrice": 81.77,
+   "quoteAt": "2026-12-31T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 81.7291,
+   "value": 1161.43,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/DAL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: DAL",
+     "url": "https://finance.yahoo.com/quote/DAL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-31",
+   "by": "bot",
+   "realizedPL": -2.69,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261231-09",
+   "ts": "2026-12-31T15:55:28-05:00",
+   "date": "2026-12-31",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "LUV",
+   "name": "LUV",
+   "kind": "Hisse",
+   "shares": 27.3683,
+   "quotePrice": 42.095,
+   "quoteAt": "2026-12-31T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 42.074,
+   "value": 1151.49,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/LUV/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: LUV",
+     "url": "https://finance.yahoo.com/quote/LUV/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-31",
+   "by": "bot",
+   "realizedPL": -12.63,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261231-10",
+   "ts": "2026-12-31T15:55:28-05:00",
+   "date": "2026-12-31",
+   "action": "SELL",
+   "side": "long",
+   "ticker": "CCL",
+   "name": "CCL",
+   "kind": "Hisse",
+   "shares": 39.7931,
+   "quotePrice": 28.995,
+   "quoteAt": "2026-12-31T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 28.9805,
+   "value": 1153.22,
+   "commission": 0.35,
+   "fees": 0.04,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/CCL/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: CCL",
+     "url": "https://finance.yahoo.com/quote/CCL/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-31",
+   "by": "bot",
+   "realizedPL": -10.9,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayLong"
+  },
+  {
+   "id": "t-20261231-11",
+   "ts": "2026-12-31T15:55:28-05:00",
+   "date": "2026-12-31",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "FCX",
+   "name": "FCX",
+   "kind": "Hisse",
+   "shares": 20.5093,
+   "quotePrice": 56.2728,
+   "quoteAt": "2026-12-31T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 56.3009,
+   "value": 1154.69,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/FCX/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: FCX",
+     "url": "https://finance.yahoo.com/quote/FCX/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-31",
+   "by": "bot",
+   "realizedPL": 8.69,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
+  },
+  {
+   "id": "t-20261231-12",
+   "ts": "2026-12-31T15:55:28-05:00",
+   "date": "2026-12-31",
+   "action": "COVER",
+   "side": "short",
+   "ticker": "HBM",
+   "name": "HBM",
+   "kind": "Hisse",
+   "shares": 57.4686,
+   "quotePrice": 20.425,
+   "quoteAt": "2026-12-31T15:55:00-05:00",
+   "slippagePct": 0.05,
+   "execPrice": 20.4352,
+   "value": 1174.38,
+   "commission": 0.35,
+   "fees": 0.0,
+   "priceSource": {
+    "title": "Yahoo Finance 5 dk mum (15:55 ET)",
+    "url": "https://finance.yahoo.com/quote/HBM/"
+   },
+   "reason": "Gün sonu (15:55): kâr hedefine ulaşmayan pozisyon kural gereği kapanışta kapatıldı.",
+   "rule": "günlük 3+3 gün sonu",
+   "sources": [
+    {
+     "title": "Yahoo Finance: HBM",
+     "url": "https://finance.yahoo.com/quote/HBM/"
+    },
+    {
+     "title": "yfinance (Yahoo Finance verileri)",
+     "url": "https://github.com/ranaroussi/yfinance"
+    }
+   ],
+   "runId": "2026-12-31",
+   "by": "bot",
+   "realizedPL": -11.0,
+   "holdingDays": 0,
+   "taxTerm": "kısa vade",
+   "play": "dayShort"
   }
  ],
  "snapshots": [
@@ -12779,54 +12687,18 @@
   },
   {
    "date": "2026-12-31",
-   "at": "2026-12-31T15:45:23-05:00",
-   "totalValue": 2353.41,
-   "cash": 1218.79,
-   "positionsValue": 1134.62,
-   "plPct": -21.55,
-   "twrPct": -21.55,
+   "at": "2026-12-31T15:55:28-05:00",
+   "totalValue": 2353.99,
+   "cash": 2353.99,
+   "positionsValue": 0.0,
+   "plPct": -21.53,
+   "twrPct": -21.53,
    "netDeposits": 3000.0,
-   "leverage": 2.467,
-   "benchmarkPrice": 722.84,
-   "benchmarkValue": 2991.27,
-   "qqqPrice": 662.1233,
-   "holdings": [
-    {
-     "ticker": "DAL",
-     "side": "long",
-     "value": 1162.79,
-     "u": -0.94,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "LUV",
-     "side": "long",
-     "value": 1156.31,
-     "u": -7.42,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "CCL",
-     "side": "long",
-     "value": 1151.41,
-     "u": -12.32,
-     "play": "dayLong"
-    },
-    {
-     "ticker": "FCX",
-     "side": "short",
-     "value": -1162.67,
-     "u": 1.06,
-     "play": "dayShort"
-    },
-    {
-     "ticker": "HBM",
-     "side": "short",
-     "value": -1173.22,
-     "u": -9.49,
-     "play": "dayShort"
-    }
-   ]
+   "leverage": 0.0,
+   "benchmarkPrice": 723.06,
+   "benchmarkValue": 2992.18,
+   "qqqPrice": 662.78,
+   "holdings": []
   }
  ],
  "checks": {
@@ -34250,6 +34122,82 @@
     ],
     "actions": [],
     "note": "Normal: kaldıraç 2,47x, SPY −%0,93; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-31T15:50:27-05:00",
+    "kind": "guard",
+    "status": "normal",
+    "spyPrice": 721.69,
+    "spyChangePct": -1.09,
+    "qqqChangePct": -1.32,
+    "totalValue": 2360.46,
+    "benchmarkValue": 2986.5,
+    "leverage": 2.455,
+    "marginBuffer": 2070.72,
+    "positions": [
+     {
+      "ticker": "DAL",
+      "side": "long",
+      "price": 81.79,
+      "dayChangePct": -3.17,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "LUV",
+      "side": "long",
+      "price": 42.195,
+      "dayChangePct": -3.58,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "CCL",
+      "side": "long",
+      "price": 28.93,
+      "dayChangePct": -4.3,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "FCX",
+      "side": "short",
+      "price": 56.365,
+      "dayChangePct": 12.66,
+      "stopPrice": null,
+      "distancePct": null
+     },
+     {
+      "ticker": "HBM",
+      "side": "short",
+      "price": 20.37,
+      "dayChangePct": 12.67,
+      "stopPrice": null,
+      "distancePct": null
+     }
+    ],
+    "actions": [],
+    "note": "Normal: kaldıraç 2,46x, SPY −%1,09; işlem gerekmedi."
+   },
+   {
+    "at": "2026-12-31T15:55:28-05:00",
+    "kind": "kapanış",
+    "status": "normal",
+    "spyPrice": 723.06,
+    "spyChangePct": -0.9,
+    "qqqChangePct": -1.02,
+    "totalValue": 2353.99,
+    "benchmarkValue": 2992.18,
+    "leverage": 0.0,
+    "marginBuffer": 2353.99,
+    "positions": [],
+    "actions": [
+     "DAL long kapatıldı (1.161,43 $)",
+     "LUV long kapatıldı (1.151,49 $)",
+     "CCL long kapatıldı (1.153,22 $)",
+     "FCX short kapatıldı (1.154,69 $)",
+     "HBM short kapatıldı (1.174,38 $)"
+    ]
    }
   ]
  },
@@ -45437,7 +45385,7 @@
    "date": "2026-12-31",
    "at": "2026-12-31T09:35:44-05:00",
    "by": "bot",
-   "headline": "3 long + 3 short açıldı (3x)",
+   "headline": "Gün sonu 28,75 $ · 1/6 hedefte · 3 long + 3 short açıldı (3x)",
    "marketSummary": "",
    "regime": null,
    "decisions": [
@@ -45447,7 +45395,8 @@
     "LONG CCL 1.163,73 $, hedef 30,71 $ (Açılış boşluk −%2,38, son 20 gün +%1,1, 200 günlük ortalamanın üstünde; haber: Büyük sözleşme / ortaklık).",
     "SHORT FCX 1.163,73 $, hedef 53,90 $ (Açılış boşluk +%11,97, son 20 gün −%4,6, 200 günlük ortalamanın altında).",
     "SHORT HBM 1.163,73 $, hedef 19,24 $ (Açılış boşluk +%10,40, son 20 gün −%7,0, 200 günlük ortalamanın altında).",
-    "SHORT MSTR 1.163,73 $, hedef 63,25 $ (Açılış boşluk +%6,11, son 20 gün −%26,9, 200 günlük ortalamanın altında; haber: Finansal sıkıntı / sulandırma)."
+    "SHORT MSTR 1.163,73 $, hedef 63,25 $ (Açılış boşluk +%6,11, son 20 gün −%26,9, 200 günlük ortalamanın altında; haber: Finansal sıkıntı / sulandırma).",
+    "Gün sonu: 6 pozisyon kapandı (1 tanesi kâr hedefinde, 5 tanesi kapanışta); günlük işlemlerin sonucu 28,75 $."
    ],
    "rejected": [],
    "watchlist": [
@@ -45980,8 +45929,8 @@
  ],
  "tax": {
   "2026": {
-   "commissions": 105.49,
-   "shortTermRealized": -563.7,
+   "commissions": 107.36,
+   "shortTermRealized": -592.23,
    "washDisallowed": 192.87
   }
  },
@@ -46250,17 +46199,17 @@
  "busts": [],
  "playStats": {
   "dayLong": {
-   "closed": 69,
+   "closed": 72,
    "wins": 31,
-   "pl": -586.17,
+   "pl": -612.39,
    "best": 73.81,
    "worst": -135.92,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "dayShort": {
-   "closed": 70,
-   "wins": 37,
-   "pl": 22.47,
+   "closed": 72,
+   "wins": 38,
+   "pl": 20.16,
    "best": 74.01,
    "worst": -235.85,
    "last": "2026-12-31"
@@ -46270,7 +46219,7 @@
   "start": "2026-11-27",
   "startAt": "2026-11-27T09:30:31-05:00",
   "end": "2027-02-27",
-  "asOf": "2026-12-31T15:45:23-05:00",
+  "asOf": "2026-12-31T15:55:28-05:00",
   "strategy": "v8",
   "history": [
    {
@@ -46372,20 +46321,20 @@
   "daysElapsed": 24,
   "daysTotal": 62,
   "finished": false,
-  "returnPct": -21.55,
-  "spyReturnPct": -0.29,
-  "excessPct": -21.26,
+  "returnPct": -21.53,
+  "spyReturnPct": -0.26,
+  "excessPct": -21.27,
   "maxDrawdownPct": -30.06,
   "maxDrawdownAt": "2026-12-28T09:42:06-05:00",
-  "drawdownNowPct": -25.32,
+  "drawdownNowPct": -25.3,
   "trades": {
-   "closed": 139,
-   "wins": 68,
-   "winRatePct": 48.9,
-   "avgWin": 33.07,
-   "avgLoss": -39.62,
-   "profitFactor": 0.8,
-   "realizedPL": -563.7
+   "closed": 144,
+   "wins": 69,
+   "winRatePct": 47.9,
+   "avgWin": 32.72,
+   "avgLoss": -38.0,
+   "profitFactor": 0.79,
+   "realizedPL": -592.23
   },
   "monthly": [
    {
@@ -46396,9 +46345,9 @@
    },
    {
     "month": "2026-12",
-    "returnPct": -21.63,
-    "spyPct": -1.26,
-    "excessPct": -20.37
+    "returnPct": -21.61,
+    "spyPct": -1.23,
+    "excessPct": -20.38
    }
   ],
   "uptime": {
@@ -46416,7 +46365,7 @@
     "key": "spy",
     "label": "SPY'ı geçmek (masraflar düşülmüş)",
     "ok": false,
-    "value": -21.26,
+    "value": -21.27,
     "unit": "pct"
    },
    {
