@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-31T15:10:07-05:00",
+ "asOf": "2026-12-31T15:25:40-05:00",
  "sections": [
   {
    "ticker": "DAL",
    "name": "Delta Air Lines, Inc.",
    "role": "long",
-   "dayChangePct": -3.66,
-   "unrealizedPct": -0.63,
+   "dayChangePct": -3.49,
+   "unrealizedPct": -0.45,
    "items": [
     {
      "title": "Cheaper Oil Is a Gift to Airlines. Here’s How Much United Airlines Stands to Gain.",
@@ -50,8 +50,8 @@
    "ticker": "LUV",
    "name": "Southwest Airlines Company",
    "role": "long",
-   "dayChangePct": -3.7,
-   "unrealizedPct": -0.9,
+   "dayChangePct": -3.68,
+   "unrealizedPct": -0.87,
    "items": [
     {
      "title": "Southwest Airlines' Quarterly Earnings Preview: What You Need to Know",
@@ -96,9 +96,17 @@
    "ticker": "CCL",
    "name": "Carnival Corporation Ltd.",
    "role": "long",
-   "dayChangePct": -4.75,
-   "unrealizedPct": -1.54,
+   "dayChangePct": null,
+   "unrealizedPct": -1.33,
    "items": [
+    {
+     "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
+     "summary": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
+     "at": "2026-12-31T15:20-05:00",
+     "tags": []
+    },
     {
      "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
      "summary": "Investing.com -- Airline and cruise stocks tumbled Thursday as oil prices jumped 6% on the last trading day of 2026, reviving fears that rising fuel bills will eat into profits on trips already booked for next year.",
@@ -127,14 +135,6 @@
      "url": "https://www.thestreet.com/travel/cuba-strikes-hit-cruise-line-stocks-as-ships-change-course",
      "at": "2026-12-30T14:56-05:00",
      "tags": []
-    },
-    {
-     "title": "Wells Fargo Spots a Surprise Opportunity in 3 Cruise Stocks",
-     "summary": "Caribbean travel uncertainty could conceal a longer-term growth opportunity.",
-     "publisher": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-spots-surprise-opportunity-154827871.html",
-     "at": "2026-12-30T10:48-05:00",
-     "tags": []
     }
    ]
   },
@@ -142,8 +142,8 @@
    "ticker": "FCX",
    "name": "Freeport-McMoRan, Inc.",
    "role": "short",
-   "dayChangePct": 13.05,
-   "unrealizedPct": 0.32,
+   "dayChangePct": 13.31,
+   "unrealizedPct": 0.09,
    "items": [
     {
      "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
@@ -192,8 +192,8 @@
    "ticker": "HBM",
    "name": "Hudbay Minerals Inc.",
    "role": "short",
-   "dayChangePct": 12.47,
-   "unrealizedPct": -0.42,
+   "dayChangePct": 13.03,
+   "unrealizedPct": -0.91,
    "items": [
     {
      "title": "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade As Base Metal Shares Surge",
@@ -346,6 +346,16 @@
    "unrealizedPct": null,
    "items": [
     {
+     "title": "3 Canadian Exporter Stocks Beyond Tariff Risk Including Teck Resources Stock",
+     "summary": "Trade headlines between Washington and Ottawa are no longer background noise, they now shape what exporters can earn and what investors might miss. As tariffs hit autos, metals and even cheese, Canadian companies that sell into non U.S. markets suddenly look v…",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-canadian-exporter-stocks-beyond-200909702.html",
+     "at": "2026-12-31T15:09-05:00",
+     "tags": [
+      "Policy & politics"
+     ]
+    },
+    {
      "title": "Can NEXA Maintain Its Zinc Production Momentum in Upcoming Quarters?",
      "summary": "Nexa Resources expects zinc production to rise in 2026 and 2027 as stronger mining output supports its growth.",
      "publisher": "Zacks",
@@ -407,6 +417,16 @@
   }
  ],
  "market": [
+  {
+   "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
+   "summary": "The US economy may be growing at just 0.8% a year, by the Atlanta Fed's latest estimate. You might expect the Fed to cut interest rates. It is raising them. In most past cases like this, stocks fell hard.",
+   "publisher": "Trefis",
+   "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
+   "at": "2026-12-31T15:05-05:00",
+   "tags": [
+    "Fed & rates"
+   ]
+  },
   {
    "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
    "summary": "By Arathy Somasekhar HOUSTON, Dec 31 (Reuters) - Oil prices rose 7% on Thursday after US President Donald Trump's top security officials met to discuss next steps in the Iran war, adding to upward",
@@ -524,20 +544,10 @@
     "Policy & politics",
     "Energy"
    ]
-  },
-  {
-   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.4%, and the actively t",
-   "publisher": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-equity-futures-132457833.html",
-   "at": "2026-12-31T08:24-05:00",
-   "tags": [
-    "Energy"
-   ]
   }
  ],
  "seekingAlpha": {
-  "asOf": "2026-12-31T15:10:07-05:00",
+  "asOf": "2026-12-31T15:25:40-05:00",
   "ok": true,
   "stale": false,
   "via": "seekingalpha.com RSS",
@@ -547,6 +557,16 @@
    "Tüm yazılar": 30
   },
   "market": [
+   {
+    "title": "American Water Works: Solid Rate Base Growth, Valuation Limits Upside (Rating Downgrade)",
+    "url": "https://seekingalpha.com/article/4981374-american-water-works-solid-rate-base-growth-valuation-limits-upside-downgrade",
+    "at": "2026-12-31T15:12-05:00",
+    "kind": "analysis",
+    "symbols": [
+     "AWK"
+    ],
+    "author": null
+   },
    {
     "title": "AbbVie: Why I Believe Pharma Is A Rock-Solid Bet For 2027",
     "url": "https://seekingalpha.com/article/4981373-abbvie-why-i-believe-pharma-is-a-rock-solid-bet-for-2027",
@@ -713,17 +733,6 @@
     "author": null
    },
    {
-    "title": "Airbnb: Delivers For Now, But Don't Sleep On The Risks -- Sell",
-    "url": "https://seekingalpha.com/article/4981360-airbnb-delivers-for-now-but-dont-sleep-on-the-risks-sell",
-    "at": "2026-12-31T13:33-05:00",
-    "kind": "analysis",
-    "symbols": [
-     "ABNB",
-     "ABNB:CA"
-    ],
-    "author": null
-   },
-   {
     "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
     "url": "https://seekingalpha.com/news/4687862-2026s-economic-takeaways-sticky-inflation-fed-hikes-declining-egg-prices",
     "at": "2026-12-31T13:19-05:00",
@@ -866,28 +875,28 @@
    "url": "https://seekingalpha.com/market-news"
   },
   "note": "Yalnızca başlık ve bağlantı. Yazıların tamamı Seeking Alpha'da; bir kısmı abonelik ister. Yatırım tavsiyesi değildir.",
-  "lastGood": "2026-12-31T15:10:07-05:00"
+  "lastGood": "2026-12-31T15:25:40-05:00"
  },
  "digest": {
   "date": "2026-12-31",
   "title": "Daily brief — Thursday, December 31, 2026",
-  "generatedAt": "2026-12-31T15:10-05:00",
+  "generatedAt": "2026-12-31T15:25-05:00",
   "bullets": [
    {
     "head": "Markets (latest session)",
-    "text": "S&P 500 -1.00%, Nasdaq 100 -1.20%, Dow -1.00%, Russell 2000 -1.14%. VIX 18.2; 10-yr yield 5.20% (+14 bp); WTI $80.98 (+6.05%); gold $3,590 (+1.60%). Bond yields jumped, which usually weighs on growth stocks."
+    "text": "S&P 500 -0.88%, Nasdaq 100 -1.03%, Dow -0.92%, Russell 2000 -0.87%. VIX 18.1; 10-yr yield 5.20% (+14 bp); WTI $80.70 (+5.68%); gold $3,588 (+1.53%). Bond yields jumped, which usually weighs on growth stocks."
    },
    {
     "head": "Trend filter",
-    "text": "The S&P 500 (SPY $722.33) is 2.1% below its 200-day average ($738.07). Basket rule: the momentum basket waits in cash until SPY is back above the average."
+    "text": "The S&P 500 (SPY $723.22) is 2.0% below its 200-day average ($738.07). Basket rule: the momentum basket waits in cash until SPY is back above the average."
    },
    {
     "head": "Our portfolio",
-    "text": "Net value $2,345.70 (+0.78% vs the previous close); cash $1,218.79; 5 positions, leverage 2.47x. Best holding today: FCX +13.05%; weakest: CCL -4.75%."
+    "text": "Net value $2,342.01 (+0.62% vs the previous close); cash $1,218.79; 5 positions, leverage 2.48x. Best holding today: FCX +13.31%; weakest: LUV -3.68%."
    },
    {
     "head": "Themes in today's headlines",
-    "text": "Energy (11), Policy & politics (11), Fed & rates (7), Earnings (4)."
+    "text": "Policy & politics (12), Energy (10), Fed & rates (8), Earnings (4)."
    },
    {
     "head": "Upcoming earnings (next 3 weeks)",
@@ -895,6 +904,16 @@
    }
   ],
   "headlines": [
+   {
+    "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
+    "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
+    "publisher": "Trefis",
+    "at": "2026-12-31T15:05-05:00",
+    "summary": "The US economy may be growing at just 0.8% a year, by the Atlanta Fed's latest estimate.",
+    "tags": [
+     "Fed & rates"
+    ]
+   },
    {
     "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
     "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
@@ -926,39 +945,29 @@
      "Fed & rates",
      "AI & chips"
     ]
-   },
-   {
-    "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
-    "publisher": "TipRanks",
-    "at": "2026-12-31T14:06-05:00",
-    "summary": "President Donald Trump signed the Connected Vehicle Security Act of 2026 (H.R.",
-    "tags": [
-     "Policy & politics"
-    ]
    }
   ],
   "movers": [
    {
     "ticker": "FCX",
-    "changePct": 13.05,
+    "changePct": 13.31,
     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
     "publisher": "Motley Fool"
    },
    {
     "ticker": "HBM",
-    "changePct": 12.47,
+    "changePct": 13.03,
     "title": "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade As Base Metal Shares Surge",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-flat-153445309.html",
     "publisher": "MT Newswires"
    },
    {
-    "ticker": "CCL",
-    "changePct": -4.75,
-    "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html",
-    "publisher": "Investing.com"
+    "ticker": "LUV",
+    "changePct": -3.68,
+    "title": "Southwest Airlines' Quarterly Earnings Preview: What You Need to Know",
+    "url": "https://www.barchart.com/story/news/9475642/southwest-airlines-quarterly-earnings-preview-what-you-need-to-know",
+    "publisher": "Barchart"
    }
   ],
   "note": "Generated automatically from market data, the bot's ledger and the headline feeds (rule-based, no AI). Not investment advice."
